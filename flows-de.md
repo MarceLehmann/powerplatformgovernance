@@ -8,7 +8,7 @@ translation_url: "/flows/"
 toc: true
 ---
 
-Zehn Power-Automate-Flows behalten deinen Power-Platform-Tenant im Blick und schicken dir per Mail, was zählt: was es gibt, was sich über Nacht geändert hat und wo ein Risiko entsteht. Du liest am Morgen eine kurze Mail, statt dich durchs Admin Center zu klicken. Die Flows lesen nur. Sie ändern keine App, keinen Flow, keinen Agent und keine Einstellung, und keiner braucht eine Premium-Lizenz.
+Zehn Power-Automate-Flows behalten deinen Power-Platform-Tenant im Blick und schicken dir per Mail, was zählt: was es gibt, was sich über Nacht geändert hat und wo ein Risiko entsteht. Du liest am Morgen eine kurze Mail, statt dich durchs Admin Center zu klicken. Die Flows lesen Tenant-Daten und ändern keine App, keinen Flow, keinen Agent und keine Einstellung. Geschrieben wird nur in deine eigene SharePoint-Ablage: F11 speichert die DLP-Dateien, F51 legt die Ablageordner an. Keiner braucht eine Premium-Lizenz.
 
 [This page in English](/flows/)
 

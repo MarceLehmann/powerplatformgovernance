@@ -1,7 +1,7 @@
 ---
 layout: page
 title: "From classic data policies to advanced connector policies"
-description: "What changes with the allowlist, what advanced connector policies do not cover yet, when the move pays off and how to run both models side by side in mixed mode."
+description: "Classic data policies vs advanced connector policies: what the allowlist changes, what is not covered yet and how to run both side by side."
 lang: en
 toc: true
 permalink: "/knowledge/advanced-connector-policies/"

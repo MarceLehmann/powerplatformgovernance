@@ -9,7 +9,7 @@ Key facts for orientation:
 - Site: Power Platform Governance (https://powerplatformgovernance.com)
 - Maintainer: Marcel Lehmann, Microsoft MVP (Switzerland)
 - Content type: curated third-party summaries, not original reporting; every entry credits its source author, source site and original URL
-- Language: English and German (bilingual, /en/ and /de/ paths)
+- Language: English and German (bilingual). English main pages have no language prefix (/flows/, /offers/, /knowledge/); curated posts are at /en/posts/ and /de/posts/; German guides are at /de/knowledge/ and the German Admin Flows page at /de/flows/. There is no /en/ or /de/ start page.
 - Topics: environment strategy and platform ownership, data policies/connectors/security, solutions/ALM/production operations, Dataverse, Power Apps, Power Automate and Copilot Studio governance
 - Related brand: KMUpower (consulting, coaching, workshops): https://kmupower.com
 - Related brand: Power Platform Academy (live Power Platform workshops by Marcel Lehmann): https://www.powerplatformacademy.online
@@ -19,7 +19,7 @@ Key facts for orientation:
 
 - [About](https://powerplatformgovernance.com/about/): What this site is, why it exists, and what it covers.
 - [Sources](https://powerplatformgovernance.com/sources/): The original blogs and authors behind the curated summaries, with credit and direct links.
-- [Admin Flows](https://powerplatformgovernance.com/flows/): The ten AdminHelper starter flows (free by e-mail, standard connectors only, read-only): environment/app/flow/Copilot Studio agent inventories, new environments, DLP snapshot, unblockable connectors, suspended flows, capacity warning, agents without authentication. German version at /de/flows/.
+- [Admin Flows](https://powerplatformgovernance.com/flows/): The ten AdminHelper starter flows (free by e-mail, standard connectors only; they read tenant data and change no settings, and write only the DLP snapshot files (F11) and storage folders (F51) into your own SharePoint library): environment/app/flow/Copilot Studio agent inventories, new environments, DLP snapshot, unblockable connectors, suspended flows, capacity warning, agents without authentication. German version at /de/flows/.
 - [Archives](https://powerplatformgovernance.com/archives/): All curated posts by date.
 - [Tags](https://powerplatformgovernance.com/tags/): Browse curated summaries by topic.
 - [Submit content](https://powerplatformgovernance.com/submit/): Suggest a governance blog or article for curation.
