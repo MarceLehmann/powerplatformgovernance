@@ -8,7 +8,7 @@ translation_url: "/flows/"
 toc: true
 ---
 
-Zehn Power-Automate-Flows behalten deinen Power-Platform-Tenant im Blick und schicken dir per Mail, was zählt: was es gibt, was sich über Nacht geändert hat und wo ein Risiko entsteht. Du liest am Morgen eine kurze Mail, statt dich durchs Admin Center zu klicken. Die Flows lesen nur. Sie ändern keine App, keinen Flow, keinen Agent und keine Einstellung, und keiner braucht eine Premium-Lizenz.
+Zehn Power-Automate-Flows behalten deinen Power-Platform-Tenant im Blick und schicken dir per Mail, was zählt: was es gibt, was sich über Nacht geändert hat und wo ein Risiko entsteht. Du liest am Morgen eine kurze Mail, statt dich durchs Admin Center zu klicken. Die Flows lesen Tenant-Daten und ändern keine App, keinen Flow, keinen Agenten und keine Einstellung. F11 speichert die DLP-Dateien in deiner eigenen SharePoint-Bibliothek. Der zusätzliche Einrichtungs-Flow F51 legt dort die Ablageordner an. Keiner braucht eine Premium-Lizenz.
 
 [This page in English](/flows/)
 
@@ -18,7 +18,7 @@ Diese Seite beschreibt AdminHelper Version 2.1.1 (November 2026).
 
 ## Was in deinem Postfach landet
 
-| Du willst wissen | Flows | Wann sie schreiben |
+| Du willst wissen | Flows | Wann sie dir mailen |
 |---|---|---|
 | Was es im Tenant gibt | F01 Umgebungen, F17 Apps, F24 Flows, F31 Agents | jeden Morgen |
 | Was sich seit gestern geändert hat | F02 neue Umgebungen, F11 DLP-Policies, F15 suspendierte Flows | nur bei einer Änderung |
@@ -86,7 +86,7 @@ Jeder Flow prüft, ob er die Liste vollständig gelesen hat, bevor er meldet. Br
 
 **Was du bekommst:** eine Mail mit den Agents, die keine Authentifizierung haben oder deren Authentifizierung sich nicht lesen lässt. Veröffentlichte Agents stehen zuoberst. Kein Befund, keine Mail.
 
-**Warum es zählt:** Einen Agent mit «Keine Authentifizierung» kann jeder nutzen, der den Link hat. Weisst du, welche Agents das sind, kannst du entscheiden, ob eine Datenrichtlinie die Anmeldung für alle Agents vorschreiben soll.
+**Warum es zählt:** Einen Agenten mit «Keine Authentifizierung» kann jeder nutzen, der den Link hat. Weisst du, welche Agents das sind, kannst du entscheiden, ob eine Datenrichtlinie die Anmeldung für alle Agents vorschreiben soll.
 
 ### Einrichtungs-Helfer: F00 und F51
 
