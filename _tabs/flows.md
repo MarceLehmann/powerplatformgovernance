@@ -10,7 +10,7 @@ toc: true
 description: "Ten free AdminHelper flows e-mail you what exists in your Power Platform tenant, what changed overnight and where a risk appeared."
 ---
 
-Ten Power Automate flows that watch your Power Platform tenant and send you what matters by e-mail: what exists, what changed overnight and where a risk has appeared. You read a short mail in the morning instead of clicking through the admin center. The flows read tenant data and change no app, flow, agent or setting. They write only to your own SharePoint library: F11 saves the DLP snapshot files, F51 creates the storage folders. None of them needs a Premium licence.
+Ten Power Automate flows that watch your Power Platform tenant and send you what matters by e-mail: what exists, what changed overnight and where a risk has appeared. You read a short mail in the morning instead of clicking through the admin center. The flows read tenant data and change no app, flow, agent or setting. F11 saves the DLP snapshot files to your own SharePoint library. The additional setup flow F51 creates the storage folders there. None of them needs a Premium licence.
 
 [Diese Seite auf Deutsch](/de/flows/)
 

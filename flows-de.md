@@ -8,7 +8,7 @@ translation_url: "/flows/"
 toc: true
 ---
 
-Zehn Power-Automate-Flows behalten deinen Power-Platform-Tenant im Blick und schicken dir per Mail, was zählt: was es gibt, was sich über Nacht geändert hat und wo ein Risiko entsteht. Du liest am Morgen eine kurze Mail, statt dich durchs Admin Center zu klicken. Die Flows lesen Tenant-Daten und ändern keine App, keinen Flow, keinen Agenten und keine Einstellung. Geschrieben wird nur in deine eigene SharePoint-Bibliothek: F11 speichert die DLP-Dateien, F51 legt die Ablageordner an. Keiner braucht eine Premium-Lizenz.
+Zehn Power-Automate-Flows behalten deinen Power-Platform-Tenant im Blick und schicken dir per Mail, was zählt: was es gibt, was sich über Nacht geändert hat und wo ein Risiko entsteht. Du liest am Morgen eine kurze Mail, statt dich durchs Admin Center zu klicken. Die Flows lesen Tenant-Daten und ändern keine App, keinen Flow, keinen Agenten und keine Einstellung. F11 speichert die DLP-Dateien in deiner eigenen SharePoint-Bibliothek. Der zusätzliche Einrichtungs-Flow F51 legt dort die Ablageordner an. Keiner braucht eine Premium-Lizenz.
 
 [This page in English](/flows/)
 
@@ -86,7 +86,7 @@ Jeder Flow prüft, ob er die Liste vollständig gelesen hat, bevor er meldet. Br
 
 **Was du bekommst:** eine Mail mit den Agents, die keine Authentifizierung haben oder deren Authentifizierung sich nicht lesen lässt. Veröffentlichte Agents stehen zuoberst. Kein Befund, keine Mail.
 
-**Warum es zählt:** Einen Agent mit «Keine Authentifizierung» kann jeder nutzen, der den Link hat. Weisst du, welche Agents das sind, kannst du entscheiden, ob eine Datenrichtlinie die Anmeldung für alle Agents vorschreiben soll.
+**Warum es zählt:** Einen Agenten mit «Keine Authentifizierung» kann jeder nutzen, der den Link hat. Weisst du, welche Agents das sind, kannst du entscheiden, ob eine Datenrichtlinie die Anmeldung für alle Agents vorschreiben soll.
 
 ### Einrichtungs-Helfer: F00 und F51
 
