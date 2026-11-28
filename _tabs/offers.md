@@ -22,7 +22,7 @@ Start with the free Starter Kit. If you want more: Standard (CHF 49), Full (CHF 
 
 ### Starter Kit: free
 
-*10 flows, standard connectors only.* You get the list of all environments, apps, flows and Copilot agents by e-mail. The flows change nothing in your platform and only write into your own SharePoint library. Details are on the [Admin Flows page](/flows/).
+*10 flows, standard connectors only.* You get the list of all environments, apps, flows and Copilot agents by e-mail. The flows change nothing in your platform. They write only to your own SharePoint library: F11 saves the DLP snapshot files, F51 creates the storage folders. Details are on the [Admin Flows page](/flows/).
 
 After the first run you have:
 
@@ -32,7 +32,7 @@ After the first run you have:
 - a warning before storage runs short
 - a list of agents that can be reached without sign-in
 
-Good fit if you want to know how things look before you pay anything. The flows change no environments, apps, flows or agents. The only thing they write is into your own SharePoint library: the DLP snapshot files (F11) and the storage folders (F51).
+Good fit if you want to know how things look before you pay anything. The flows change no environments, apps, flows or agents. They write only to your own SharePoint library: F11 saves the DLP snapshot files, F51 creates the storage folders.
 
 <p><a class="btn btn-primary" href="https://kmupower.com/vorlagen#adminhelper-starter">Get the free Starter Kit on kmupower.com (page in German)</a></p>
 
