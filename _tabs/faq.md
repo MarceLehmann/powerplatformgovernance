@@ -19,7 +19,7 @@ No. We write an independent short summary and a governance takeaway, and link di
 
 ### How do you choose what to feature?
 
-Every candidate goes through an automated relevance check before it is summarized: it has to be substantially about Power Platform governance, security, compliance, DLP, environments, ALM, ownership, CoE, Dataverse, Power Apps, Power Automate or Copilot Studio administration, with enough original content to summarize responsibly. Generic AI news or marketing does not pass.
+Every candidate goes through an automated relevance check before it is summarized: it has to be substantially about Power Platform governance, security, compliance, DLP, environments, ALM, ownership, CoE, Dataverse, Power Apps, Power Automate or Copilot Studio administration. Articles about the Microsoft 365 services around the Power Platform, such as SharePoint, Intune or Entra ID, also qualify when they are about how these services are governed or secured alongside it. The article needs enough original content to summarize responsibly. Generic AI news or marketing does not pass.
 
 ### Is this affiliated with Microsoft?
 
