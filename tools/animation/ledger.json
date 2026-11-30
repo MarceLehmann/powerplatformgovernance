@@ -1324,5 +1324,10 @@
     "gif": false,
     "reason": "This is a governance and change announcement about a retiring setting and its replacement, not a concrete 3 to 5 stage procedure stated in the post.",
     "at": "2026-11-27"
+  },
+  "c194c8546579857fbb6e969f": {
+    "gif": false,
+    "reason": "This is mainly a governance summary and product capability overview, and the exact onboarding and management stages are not described as a concrete 3 to 5 step procedure in the text.",
+    "at": "2026-11-30"
   }
 }
