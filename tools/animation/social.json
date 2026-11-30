@@ -1182,5 +1182,11 @@
     "text": "Microsoft replaces the hide-it setting for Copilot usage-based billing experiences\n\nMicrosoft is retiring the AI experiences enabled by usage-based billing setting that kept Cowork and Code hidden from users without a spending policy. The replacement, Access to usage-based billing experiences, keeps the experiences discoverable and lets admins choose whether users can request inclusion in a spending policy or see more information. The change is covered in message center post MC1479277.\n\nSource: Bright Ideas Agency\n\nFull summary: https://powerplatformgovernance.com/en/posts/microsoft-replaces-the-hide-it-setting-for-copilot-usage-based-3d58732f/\n\n#PowerPlatformGovernanceDaily",
     "bufferPostId": "6b09cf7e117f51b3fb93f4ab",
     "dueAt": "2026-11-28T08:00:00.000Z"
+  },
+  "c194c8546579857fbb6e969f": {
+    "status": "expired",
+    "day": "2026-11-29",
+    "title": "Governing Shadow Agents From Any Platform With Microsoft Agent 365",
+    "expiredAt": "2026-11-30"
   }
 }
