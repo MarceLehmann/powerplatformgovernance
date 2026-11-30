@@ -1,0 +1,39 @@
+{
+ "title": "ALM Weg mit Git und Pipelines",
+ "subtitle": "Git fuer gemeinsame Entwicklung, Pipelines fuer Promotion, andere Tools fuer andere Mandanten.",
+ "steps": [
+  {
+   "product": "generic",
+   "icon": "link",
+   "productLabel": "Git",
+   "title": "Dev Umgebungen an ein Repo anbinden",
+   "actions": [
+    "Entwicklungsumgebungen",
+    "Git-Repository"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "arrow",
+   "productLabel": "Pipelines",
+   "title": "Verwaltete Loesung befoerdern",
+   "actions": [
+    "Pipelines",
+    "verwaltete Loesung"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "cloud",
+   "productLabel": "GitHub Actions",
+   "title": "Andere Tools ueber Mandanten",
+   "actions": [
+    "GitHub Actions",
+    "Azure DevOps"
+   ]
+  }
+ ],
+ "punchline": [
+  "Pipelines bleiben Standard"
+ ]
+}

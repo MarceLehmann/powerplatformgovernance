@@ -43,6 +43,12 @@ faq:
 - question: Ist der ALM Accelerator für Power Platform abgekündigt?
   answer: Ja. Die Dokumentation trägt auf jeder Seite einen Abkündigungshinweis, und
     als Nachfolger gelten Pipelines mit Quellcodeintegration oder Erweiterungen.
+animation:
+  video: /assets/img/animations/37a2eb439324b35920770761-de.mp4
+  poster: /assets/img/animations/37a2eb439324b35920770761-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ablauf mit Entwicklungsumgebungen an einem Git-Repository, Pipelines zum Weiterbefördern der verwalteten Loesung und mandantenuebergreifenden Lieferungen mit GitHub Actions oder Azure DevOps."
 ---
 
 ## TL;DR

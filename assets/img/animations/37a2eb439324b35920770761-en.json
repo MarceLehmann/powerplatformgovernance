@@ -1,0 +1,42 @@
+{
+ "title": "ALM path with Git and Pipelines",
+ "subtitle": "Use Git for shared development, Pipelines for promotion, and other tools for cross tenant delivery.",
+ "steps": [
+  {
+   "product": "generic",
+   "icon": "link",
+   "productLabel": "Git",
+   "title": "Connect dev environments to one repo",
+   "actions": [
+    "development environments",
+    "Git repository"
+   ],
+   "evidence": "Connect the development environments to one Git repository"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "arrow",
+   "productLabel": "Pipelines",
+   "title": "Promote the managed solution",
+   "actions": [
+    "Pipelines",
+    "managed solution"
+   ],
+   "evidence": "let Pipelines promote the managed solution"
+  },
+  {
+   "product": "generic",
+   "icon": "cloud",
+   "productLabel": "GitHub Actions",
+   "title": "Use other tools across tenants",
+   "actions": [
+    "GitHub Actions",
+    "Azure DevOps"
+   ],
+   "evidence": "Pipelines cannot deploy across tenants, so Microsoft recommends Azure DevOps or GitHub Actions"
+  }
+ ],
+ "punchline": [
+  "Pipelines stay default"
+ ]
+}

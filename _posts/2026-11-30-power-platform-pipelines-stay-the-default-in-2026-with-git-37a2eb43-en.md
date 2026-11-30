@@ -43,6 +43,12 @@ faq:
 - question: Is the ALM Accelerator for Power Platform deprecated?
   answer: Yes. Its documentation carries a deprecation note on every page, no new
     features and no issue reviews, with Pipelines named as the path forward.
+animation:
+  video: /assets/img/animations/37a2eb439324b35920770761-en.mp4
+  poster: /assets/img/animations/37a2eb439324b35920770761-en.poster.webp
+  width: 800
+  height: 450
+  alt: "Sequence showing development environments connected to one Git repository, Pipelines promoting the managed solution, and cross tenant deliveries handled with GitHub Actions or Azure DevOps."
 ---
 
 ## TL;DR

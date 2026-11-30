@@ -1329,5 +1329,15 @@
     "gif": false,
     "reason": "This is mainly a governance summary and product capability overview, and the exact onboarding and management stages are not described as a concrete 3 to 5 step procedure in the text.",
     "at": "2026-11-30"
+  },
+  "37a2eb439324b35920770761": {
+    "gif": true,
+    "reason": "The post states a concrete 3 stage ALM path: connect development environments to one Git repository, then let Pipelines promote the managed solution, with cross tenant delivery handled by GitHub Actions or Azure DevOps.",
+    "at": "2026-11-30",
+    "evidence": [
+      "Connect the development environments to one Git repository",
+      "let Pipelines promote the managed solution",
+      "Pipelines cannot deploy across tenants, so Microsoft recommends Azure DevOps or GitHub Actions"
+    ]
   }
 }
