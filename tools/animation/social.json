@@ -1188,5 +1188,14 @@
     "day": "2026-11-29",
     "title": "Governing Shadow Agents From Any Platform With Microsoft Agent 365",
     "expiredAt": "2026-11-30"
+  },
+  "37a2eb439324b35920770761": {
+    "status": "queued",
+    "day": "2026-11-30",
+    "kind": "video",
+    "title": "Power Platform Pipelines stay the default in 2026, with Git integration and GitHub Actions widening the path",
+    "text": "Power Platform Pipelines stay the default in 2026, with Git integration and GitHub Actions widening the path\n\nThe 2025 rule of counting development environments no longer decides the ALM tool. Git integration lets multiple developers work in separate development environments against one repository, with Pipelines promoting the managed solution. GitHub Actions now match the Azure DevOps Build Tools. Pipelines remain the default unless the target is another tenant, and Git integration makes development environments managed with licence requirements.\n\nSource: Karlex\n\nFull summary: https://powerplatformgovernance.com/en/posts/power-platform-pipelines-stay-the-default-in-2026-with-git-37a2eb43/\n\n#PowerPlatformGovernanceDaily",
+    "bufferPostId": "6b0dc3e60ed57c27225eb723",
+    "dueAt": "2026-12-01T08:00:00.000Z"
   }
 }
