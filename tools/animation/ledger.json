@@ -1339,5 +1339,10 @@
       "let Pipelines promote the managed solution",
       "Pipelines cannot deploy across tenants, so Microsoft recommends Azure DevOps or GitHub Actions"
     ]
+  },
+  "94aeed795c8f4f732afe555d": {
+    "gif": false,
+    "reason": "The post is a comparison and governance summary of harness types and costs, not a concrete 3 to 5 stage procedure.",
+    "at": "2026-12-01"
   }
 }
