@@ -116,7 +116,8 @@ However, no method of transmission over the internet is 100% secure, and we cann
 
 - **Analytics data**: GoatCounter only stores aggregate counts (see above), which cannot be linked to a person; the in-memory visit marker (site, IP address and User-Agent) is discarded after at most 8 hours
 - **Content suggestions**: Retained as long as needed to review and, if published, attribute the curated summary; you may request deletion at any time (see "Your Rights" below)
-- **E-mail correspondence and bookings**: Kept as long as needed for the purpose, then deleted. Statutory retention duties (for example 10 years for accounting records, Art. 958f Swiss Code of Obligations) remain reserved.
+- **E-mails from contact enquiries**: Kept for 12 months.
+- **Other e-mail correspondence and bookings**: Kept as long as needed for the purpose, then deleted. Statutory retention duties (for example 10 years for accounting records, Art. 958f Swiss Code of Obligations) remain reserved.
 - **MCP server operational logs**: 30 days (see above)
 - **Server logs at GitHub/Fastly**: Retention is set by these providers, not by us
 
