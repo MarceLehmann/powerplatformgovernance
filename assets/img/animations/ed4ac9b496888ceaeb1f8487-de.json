@@ -1,0 +1,42 @@
+{
+ "title": "Drei lesende Dezember-Checks",
+ "subtitle": "Den Freeze fuer Analyse nutzen: Owner, Freigaben und Agent-Inventar.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "user",
+   "productLabel": "Admin",
+   "title": "Owner in Workspaces zaehlen",
+   "actions": [
+    "Owner-Zaehlungen",
+    "Team",
+    "Site und Gruppe"
+   ]
+  },
+  {
+   "product": "sharepoint",
+   "icon": "link",
+   "productLabel": "SharePoint",
+   "title": "Breite Freigaben auflisten",
+   "actions": [
+    "Sites fuer alle",
+    "Anyone-Links",
+    "Freigabeberichte"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "table",
+   "productLabel": "Copilot Studio",
+   "title": "Agents und Ersteller erfassen",
+   "actions": [
+    "Copilot Studio",
+    "SharePoint",
+    "Teams-Agents"
+   ]
+  }
+ ],
+ "punchline": [
+  "Risiken schnell finden"
+ ]
+}

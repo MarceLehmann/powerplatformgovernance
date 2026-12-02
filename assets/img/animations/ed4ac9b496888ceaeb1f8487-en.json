@@ -1,0 +1,45 @@
+{
+ "title": "Three December read-only checks",
+ "subtitle": "Use the freeze for discovery: owners, sharing, and agent inventory.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "user",
+   "productLabel": "Admin",
+   "title": "Count owners across workspaces",
+   "actions": [
+    "owner counts",
+    "Team",
+    "site and group"
+   ],
+   "evidence": "count owners on every Team, site and group"
+  },
+  {
+   "product": "sharepoint",
+   "icon": "link",
+   "productLabel": "SharePoint",
+   "title": "List broad sharing and links",
+   "actions": [
+    "sites shared with everyone",
+    "Anyone links",
+    "sharing reports"
+   ],
+   "evidence": "list sites shared with everyone and active Anyone links"
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "table",
+   "productLabel": "Copilot Studio",
+   "title": "Inventory agents and makers",
+   "actions": [
+    "Copilot Studio",
+    "SharePoint",
+    "Teams agents"
+   ],
+   "evidence": "inventory Copilot Studio, SharePoint and Teams agents and their makers."
+  }
+ ],
+ "punchline": [
+  "Surface risks fast"
+ ]
+}

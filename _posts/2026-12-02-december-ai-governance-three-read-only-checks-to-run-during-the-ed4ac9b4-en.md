@@ -47,6 +47,12 @@ faq:
   answer: Count every Copilot Studio, SharePoint and Teams agent, note who built it
     and whether that person still works for you, then give each agent an owner and
     a status you keep current.
+animation:
+  video: /assets/img/animations/ed4ac9b496888ceaeb1f8487-en.mp4
+  poster: /assets/img/animations/ed4ac9b496888ceaeb1f8487-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A 3 step sequence shows December read-only checks: count owners across Teams, sites and groups, list org-wide sharing and active Anyone links, then inventory agents and makers across Copilot Studio, SharePoint and Teams."
 ---
 
 ## TL;DR

@@ -1,0 +1,54 @@
+{
+ "title": "Dataverse docs to Databricks safely",
+ "subtitle": "Trigger on new Dataverse documents, upload by HTTP, use a scoped service principal, then verify tables.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "file",
+   "productLabel": "Dataverse",
+   "title": "Document lands in Dataverse",
+   "actions": [
+    "document lands in Dataverse"
+   ],
+   "evidence": "triggers when a document lands in Dataverse"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Upload the file by HTTP",
+   "actions": [
+    "Power Automate flow",
+    "HTTP"
+   ],
+   "evidence": "uploads the file to a Databricks volume by HTTP"
+  },
+  {
+   "product": "generic",
+   "icon": "key",
+   "productLabel": "Databricks",
+   "title": "Switch to service principal",
+   "actions": [
+    "service principal",
+    "one folder",
+    "write permission"
+   ],
+   "evidence": "switched to a service principal allowed only to write to one folder"
+  },
+  {
+   "product": "generic",
+   "icon": "check",
+   "productLabel": "Genie Code",
+   "title": "Verify extracted tables by hand",
+   "actions": [
+    "Genie Code",
+    "checked by hand"
+   ],
+   "evidence": "which the author checked by hand before trusting them."
+  }
+ ],
+ "punchline": [
+  "Damage stays contained",
+  "Check AI tables by hand"
+ ]
+}

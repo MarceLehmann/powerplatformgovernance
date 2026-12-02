@@ -1344,5 +1344,31 @@
     "gif": false,
     "reason": "The post is a comparison and governance summary of harness types and costs, not a concrete 3 to 5 stage procedure.",
     "at": "2026-12-01"
+  },
+  "a925bc4ca7c36ef5c8bfc847": {
+    "gif": false,
+    "reason": "The post gives governance advice and investigation areas, but it does not state a concrete 3 to 5 stage procedure in order.",
+    "at": "2026-12-02"
+  },
+  "ed4ac9b496888ceaeb1f8487": {
+    "gif": true,
+    "reason": "The post names three concrete read-only checks that can be shown as a 3 step sequence.",
+    "at": "2026-12-02",
+    "evidence": [
+      "count owners on every Team, site and group",
+      "list sites shared with everyone and active Anyone links",
+      "inventory Copilot Studio, SharePoint and Teams agents and their makers."
+    ]
+  },
+  "f136c05ca10bee976f4d4ef1": {
+    "gif": true,
+    "reason": "The post describes a concrete 4 stage pipeline from trigger to upload to credential change to manual verification.",
+    "at": "2026-12-02",
+    "evidence": [
+      "triggers when a document lands in Dataverse",
+      "uploads the file to a Databricks volume by HTTP",
+      "switched to a service principal allowed only to write to one folder",
+      "which the author checked by hand before trusting them."
+    ]
   }
 }

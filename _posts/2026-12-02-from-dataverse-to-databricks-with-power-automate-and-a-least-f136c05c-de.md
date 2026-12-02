@@ -40,6 +40,12 @@ faq:
 - question: Muss ich Tabellen prüfen, die Genie Code in Databricks erstellt hat?
   answer: Ja. Der Autor verglich die extrahierten Zahlen selbst und rät, KI-Ergebnisse
     stets nachzuprüfen, bevor man ihnen vertraut.
+animation:
+  video: /assets/img/animations/f136c05ca10bee976f4d4ef1-de.mp4
+  poster: /assets/img/animations/f136c05ca10bee976f4d4ef1-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ein Ablauf in vier Schritten zeigt ein Dokument in Dataverse als Ausloeser fuer Power Automate, den HTTP Upload in ein Databricks Volume, den Wechsel zu einem eingeschraenkten Service Principal und die manuelle Pruefung der Tabellen."
 ---
 
 ## TL;DR

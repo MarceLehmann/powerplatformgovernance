@@ -46,6 +46,12 @@ faq:
   answer: Zuerst alle Copilot Studio-, SharePoint- und Teams-Agents zählen und festhalten,
     wer sie gebaut hat und ob diese Person noch angestellt ist; dann erhält jeder
     Agent einen Owner und einen gepflegten Status.
+animation:
+  video: /assets/img/animations/ed4ac9b496888ceaeb1f8487-de.mp4
+  poster: /assets/img/animations/ed4ac9b496888ceaeb1f8487-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Eine Abfolge mit 3 Schritten zeigt lesende Dezember-Checks: Owner in Teams, Sites und Gruppen zaehlen, organisationsweite Freigaben und aktive Anyone-Links auflisten, dann Agents und Ersteller in Copilot Studio, SharePoint und Teams erfassen."
 ---
 
 ## TL;DR

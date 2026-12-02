@@ -1,0 +1,50 @@
+{
+ "title": "Dataverse Dokumente sicher nach Databricks",
+ "subtitle": "Bei neuen Dataverse Dokumenten ausloesen, per HTTP hochladen, Service Principal nutzen, dann Tabellen pruefen.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "file",
+   "productLabel": "Dataverse",
+   "title": "Dokument landet in Dataverse",
+   "actions": [
+    "Dokument landet in Dataverse"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Datei per HTTP hochladen",
+   "actions": [
+    "Power Automate Flow",
+    "HTTP"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "key",
+   "productLabel": "Databricks",
+   "title": "Auf Service Principal umstellen",
+   "actions": [
+    "Service Principal",
+    "ein Ordner",
+    "Schreibberechtigung"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "check",
+   "productLabel": "Genie Code",
+   "title": "Tabellen von Hand pruefen",
+   "actions": [
+    "Genie Code",
+    "von Hand geprueft"
+   ]
+  }
+ ],
+ "punchline": [
+  "Schaden bleibt begrenzt",
+  "KI Tabellen von Hand pruefen"
+ ]
+}
