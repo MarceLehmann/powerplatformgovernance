@@ -1203,5 +1203,32 @@
     "day": "2026-11-30",
     "title": "Copilot Studio harness types: Standard, Microsoft Copilot, Customer Conversation and their costs",
     "expiredAt": "2026-12-01"
+  },
+  "f136c05ca10bee976f4d4ef1": {
+    "status": "queued",
+    "day": "2026-12-02",
+    "kind": "video",
+    "title": "From Dataverse to Databricks with Power Automate and a least-privilege service principal",
+    "text": "From Dataverse to Databricks with Power Automate and a least-privilege service principal\n\nDocuments stored in Dataverse reached Databricks through a Power Automate flow that uploads each file by HTTP. The author first ran the flow on a personal login, then switched to a service principal allowed only to write to one folder, keeping damage small if something breaks. Genie Code turned the documents into Unity Catalog tables, which the author checked by hand before trusting them.\n\nSource: MVPTreff\n\nFull summary: https://powerplatformgovernance.com/en/posts/from-dataverse-to-databricks-with-power-automate-and-a-least-f136c05c/\n\n#PowerPlatformGovernanceDaily #Dataverse #PowerAutomate",
+    "bufferPostId": "6b1068e4f47ac10e30238dc1",
+    "dueAt": "2026-12-03T08:00:00.000Z"
+  },
+  "ed4ac9b496888ceaeb1f8487": {
+    "status": "queued",
+    "day": "2026-12-02",
+    "kind": "video",
+    "title": "December AI governance: three read-only checks to run during the Christmas change freeze",
+    "text": "December AI governance: three read-only checks to run during the Christmas change freeze\n\nThe Christmas change freeze stops deployments, not discovery. December suits three read-only checks: count owners on every Team, site and group; list sites shared with everyone and active Anyone links; inventory Copilot Studio, SharePoint and Teams agents and their makers. Copilot answers only from access the tenant already grants, so oversharing and ownerless agents surface fast.\n\nSource: Rencore Blog\n\nFull summary: https://powerplatformgovernance.com/en/posts/december-ai-governance-three-read-only-checks-to-run-during-the-ed4ac9b4/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
+    "bufferPostId": "6b1068e5ca8d3b6043f1f811",
+    "dueAt": "2026-12-03T11:00:00.000Z"
+  },
+  "a925bc4ca7c36ef5c8bfc847": {
+    "status": "queued",
+    "day": "2026-12-02",
+    "kind": "image",
+    "title": "Understanding AI Agent Access Rights in the Enterprise",
+    "text": "Understanding AI Agent Access Rights in the Enterprise\n\nAI agents take on tasks with their own identities, and the visible permission list alone does not explain every way they can reach data. Tools, connections and policies also shape real access. Nicole Enders traces agent identities across Copilot Studio, Microsoft Entra and Agent 365 and shares investigation assignments for auditing agent access and clarifying responsibility in your own tenant.\n\nSource: MVPTreff\n\nFull summary: https://powerplatformgovernance.com/en/posts/understanding-ai-agent-access-rights-in-the-enterprise-a925bc4c/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
+    "bufferPostId": "6b1068e65cd4c1a29d21b944",
+    "dueAt": "2026-12-03T14:00:00.000Z"
   }
 }
