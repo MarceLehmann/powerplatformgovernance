@@ -1230,5 +1230,14 @@
     "text": "Understanding AI Agent Access Rights in the Enterprise\n\nAI agents take on tasks with their own identities, and the visible permission list alone does not explain every way they can reach data. Tools, connections and policies also shape real access. Nicole Enders traces agent identities across Copilot Studio, Microsoft Entra and Agent 365 and shares investigation assignments for auditing agent access and clarifying responsibility in your own tenant.\n\nSource: MVPTreff\n\nFull summary: https://powerplatformgovernance.com/en/posts/understanding-ai-agent-access-rights-in-the-enterprise-a925bc4c/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
     "bufferPostId": "6b1068e65cd4c1a29d21b944",
     "dueAt": "2026-12-03T14:00:00.000Z"
+  },
+  "d00d50958b789c5b431d8db5": {
+    "status": "queued",
+    "day": "2026-12-03",
+    "kind": "image",
+    "title": "Power Pages Authentication: Sign-In Is Only the Start",
+    "text": "Power Pages Authentication: Sign-In Is Only the Start\n\nPower Pages authentication covers more than the sign-in screen: it determines who can see the site, distinguishes signing in from being allowed in, compares sign-in options, and explains what occurs after sign-in, including mistakes that can leave the site open.\n\nSource: M365.FM\n\nFull summary: https://powerplatformgovernance.com/en/posts/power-pages-authentication-sign-in-is-only-the-start-d00d5095/\n\n#PowerPlatformGovernanceDaily #PowerApps",
+    "bufferPostId": "6b11ba0937ed7aeaecd206d3",
+    "dueAt": "2026-12-04T08:00:00.000Z"
   }
 }
