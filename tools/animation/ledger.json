@@ -1370,5 +1370,10 @@
       "switched to a service principal allowed only to write to one folder",
       "which the author checked by hand before trusting them."
     ]
+  },
+  "d00d50958b789c5b431d8db5": {
+    "gif": false,
+    "reason": "The post explains concepts and governance checks around authentication and access, but it does not state a concrete 3 to 5 stage procedure.",
+    "at": "2026-12-03"
   }
 }
