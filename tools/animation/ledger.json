@@ -1375,5 +1375,15 @@
     "gif": false,
     "reason": "The post explains concepts and governance checks around authentication and access, but it does not state a concrete 3 to 5 stage procedure.",
     "at": "2026-12-03"
+  },
+  "1cf4909978d2ea27ba96df44": {
+    "gif": false,
+    "reason": "This post is governance advice about reviewing a default setting, not a concrete 3 to 5 stage procedure stated in the text.",
+    "at": "2026-12-04"
+  },
+  "64af93e73c0560d1323898e2": {
+    "gif": false,
+    "reason": "The post is a governance and compliance review that lists assessment areas and responsibilities, but it does not state a concrete 3 to 5 stage procedure.",
+    "at": "2026-12-04"
   }
 }
