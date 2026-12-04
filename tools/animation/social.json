@@ -1239,5 +1239,23 @@
     "text": "Power Pages Authentication: Sign-In Is Only the Start\n\nPower Pages authentication covers more than the sign-in screen: it determines who can see the site, distinguishes signing in from being allowed in, compares sign-in options, and explains what occurs after sign-in, including mistakes that can leave the site open.\n\nSource: M365.FM\n\nFull summary: https://powerplatformgovernance.com/en/posts/power-pages-authentication-sign-in-is-only-the-start-d00d5095/\n\n#PowerPlatformGovernanceDaily #PowerApps",
     "bufferPostId": "6b11ba0937ed7aeaecd206d3",
     "dueAt": "2026-12-04T08:00:00.000Z"
+  },
+  "64af93e73c0560d1323898e2": {
+    "status": "queued",
+    "day": "2026-12-04",
+    "kind": "image",
+    "title": "Is Microsoft 365 Copilot GDPR Compliant? EU Data Boundary and Processing",
+    "text": "Is Microsoft 365 Copilot GDPR Compliant? EU Data Boundary and Processing\n\nMicrosoft 365 Copilot is assessed through its EU Data Boundary, data residency, and processing of prompts and responses. The review covers Microsoft’s commitments in product terms and the DPA, responsibilities that remain with the controller, and questions a data protection officer may ask before approving use.\n\nSource: M365.FM | Microsoft 365, Azure Cloud, Power Platform & AI\n\nFull summary: https://powerplatformgovernance.com/en/posts/is-microsoft-365-copilot-gdpr-compliant-eu-data-boundary-and-64af93e7/\n\n#PowerPlatformGovernanceDaily",
+    "bufferPostId": "6b1309f71925655da3b4359b",
+    "dueAt": "2026-12-05T08:00:00.000Z"
+  },
+  "1cf4909978d2ea27ba96df44": {
+    "status": "queued",
+    "day": "2026-12-04",
+    "kind": "image",
+    "title": "Copilot usage-based billing now spans 11 services: check your spending policy defaults",
+    "text": "Copilot usage-based billing now spans 11 services: check your spending policy defaults\n\nCopilot spending policies in a Microsoft 365 tenant now list 11 services that admins can switch to usage-based billing. Since September, the default adds new agents and services automatically, as announced in Message center post MC1470425. Admins who want to review each new service first can turn off Allow new agents and services as they become available in every policy.\n\nSource: Bright Ideas Agency Blog\n\nFull summary: https://powerplatformgovernance.com/en/posts/copilot-usage-based-billing-now-spans-11-services-check-your-spending-1cf49099/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
+    "bufferPostId": "6b1309f81925655da3b435f8",
+    "dueAt": "2026-12-05T11:00:00.000Z"
   }
 }
