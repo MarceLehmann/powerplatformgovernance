@@ -1257,5 +1257,23 @@
     "text": "Copilot usage-based billing now spans 11 services: check your spending policy defaults\n\nCopilot spending policies in a Microsoft 365 tenant now list 11 services that admins can switch to usage-based billing. Since September, the default adds new agents and services automatically, as announced in Message center post MC1470425. Admins who want to review each new service first can turn off Allow new agents and services as they become available in every policy.\n\nSource: Bright Ideas Agency Blog\n\nFull summary: https://powerplatformgovernance.com/en/posts/copilot-usage-based-billing-now-spans-11-services-check-your-spending-1cf49099/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
     "bufferPostId": "6b1309f81925655da3b435f8",
     "dueAt": "2026-12-05T11:00:00.000Z"
+  },
+  "6987535ee2382c3e894d1df5": {
+    "status": "queued",
+    "day": "2026-12-05",
+    "kind": "video",
+    "title": "Copilot Credit Transparency: see which agents drain your Copilot credit budget",
+    "text": "Copilot Credit Transparency: see which agents drain your Copilot credit budget\n\nRagnar Heil built Copilot Credit Transparency, a local dashboard that makes Copilot Studio credit consumption analysable. Download the GitHub repository, run a PowerShell script that pulls usage data, import the CSV, and analyse top agents, features, Power Platform environments, billing, anomalies and estimated costs. That visibility lets teams catch cost drivers early and weigh credit spend against the business value each agent delivers.\n\nSource: MVPTreff\n\nFull summary: https://powerplatformgovernance.com/en/posts/copilot-credit-transparency-see-which-agents-drain-your-copilot-6987535e/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
+    "bufferPostId": "6b145b7e6f7991d6c5d0e7fb",
+    "dueAt": "2026-12-06T08:00:00.000Z"
+  },
+  "0534da9818cf0bfcbf9e19fa": {
+    "status": "queued",
+    "day": "2026-12-05",
+    "kind": "video",
+    "title": "Gate Documents Before AI Builder: A Cheap Pre-Check That Saves Credits",
+    "text": "Gate Documents Before AI Builder: A Cheap Pre-Check That Saves Credits\n\nAI Builder document processing bills every page, so signature images, blank scans and terms appendices burn credits. Add a free Power Automate pre-check before the model: an extension allowlist, a size range near 20 KB to 20 MB, and a keyword match on the file name. Only files passing all gates reach the model; skips are logged.\n\nSource: PowerPlatformTip\n\nFull summary: https://powerplatformgovernance.com/en/posts/gate-documents-before-ai-builder-a-cheap-pre-check-that-saves-credits-0534da98/\n\n#PowerPlatformGovernanceDaily #PowerAutomate",
+    "bufferPostId": "6b145b7f1c202fc1dc1250a7",
+    "dueAt": "2026-12-06T11:00:00.000Z"
   }
 }
