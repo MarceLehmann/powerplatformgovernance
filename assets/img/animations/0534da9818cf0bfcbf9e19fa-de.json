@@ -1,0 +1,50 @@
+{
+ "title": "Dateien vor AI Builder vorpruefen",
+ "subtitle": "Nach Endung, Groesse und Schluesselwort filtern, damit nur gueltige Rechnungen das Modell erreichen.",
+ "steps": [
+  {
+   "product": "powerautomate",
+   "icon": "filter",
+   "productLabel": "Power Automate",
+   "title": "Erlaubte Dateiendung pruefen",
+   "actions": [
+    "Bedingung",
+    "Zuladeliste fuer Endungen"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "filter",
+   "productLabel": "Power Automate",
+   "title": "Dateigroessenbereich pruefen",
+   "actions": [
+    "Bedingung",
+    "Groessenbereich"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "search",
+   "productLabel": "Power Automate",
+   "title": "Rechnungs Schluesselwort abgleichen",
+   "actions": [
+    "Bedingung",
+    "Schluesselwortabgleich"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "arrow",
+   "productLabel": "Power Automate",
+   "title": "Treffer senden, Skips protokollieren",
+   "actions": [
+    "AI Builder Aktion",
+    "Skips protokollieren"
+   ]
+  }
+ ],
+ "punchline": [
+  "Weniger unnuetze Modellaufrufe",
+  "Uebersprungenes protokolliert"
+ ]
+}

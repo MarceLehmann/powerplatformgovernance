@@ -41,6 +41,12 @@ faq:
   answer: Keep the extension and size gates, but run the keyword match on a cheap
     text extract from a thumbnail or first-page OCR pass instead of the file name.
 publisher_disclosure: Both publications are edited by Marcel Lehmann.
+animation:
+  video: /assets/img/animations/0534da9818cf0bfcbf9e19fa-en.mp4
+  poster: /assets/img/animations/0534da9818cf0bfcbf9e19fa-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A Power Automate pre-check filters attachments by extension, size and keyword, then sends only passing files to AI Builder while skipped files are logged."
 ---
 
 ## TL;DR

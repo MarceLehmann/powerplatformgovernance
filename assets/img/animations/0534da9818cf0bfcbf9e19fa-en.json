@@ -1,0 +1,54 @@
+{
+ "title": "Pre-check files before AI Builder",
+ "subtitle": "Filter by extension, size and keyword so only valid invoices reach the model.",
+ "steps": [
+  {
+   "product": "powerautomate",
+   "icon": "filter",
+   "productLabel": "Power Automate",
+   "title": "Check allowed file extension",
+   "actions": [
+    "Condition",
+    "extension allowlist"
+   ],
+   "evidence": "Add three Condition gates before the AI Builder action: extension allowlist, size range and a keyword match."
+  },
+  {
+   "product": "powerautomate",
+   "icon": "filter",
+   "productLabel": "Power Automate",
+   "title": "Check file size range",
+   "actions": [
+    "Condition",
+    "size range"
+   ],
+   "evidence": "Add three Condition gates before the AI Builder action: extension allowlist, size range and a keyword match."
+  },
+  {
+   "product": "powerautomate",
+   "icon": "search",
+   "productLabel": "Power Automate",
+   "title": "Match invoice keyword",
+   "actions": [
+    "Condition",
+    "keyword match"
+   ],
+   "evidence": "Add three Condition gates before the AI Builder action: extension allowlist, size range and a keyword match."
+  },
+  {
+   "product": "powerautomate",
+   "icon": "arrow",
+   "productLabel": "Power Automate",
+   "title": "Send passes, log skips",
+   "actions": [
+    "AI Builder action",
+    "log skipped attachments"
+   ],
+   "evidence": "Only files passing all gates reach the model; skips are logged."
+  }
+ ],
+ "punchline": [
+  "Fewer junk model calls",
+  "Skipped files are logged"
+ ]
+}

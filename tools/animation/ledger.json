@@ -1385,5 +1385,27 @@
     "gif": false,
     "reason": "The post is a governance and compliance review that lists assessment areas and responsibilities, but it does not state a concrete 3 to 5 stage procedure.",
     "at": "2026-12-04"
+  },
+  "6987535ee2382c3e894d1df5": {
+    "gif": true,
+    "reason": "The post gives a clear 4 stage workflow: download the repository, run the PowerShell script, import the CSV, then analyse the results.",
+    "at": "2026-12-05",
+    "evidence": [
+      "Download the GitHub repository, run a PowerShell script that pulls usage data, import the CSV, and analyse",
+      "run a PowerShell script that pulls usage data, import the CSV, and analyse top agents, features, Power Platform",
+      "pulls usage data, import the CSV, and analyse top agents, features, Power Platform environments, billing",
+      "analyse top agents, features, Power Platform environments, billing, anomalies and estimated costs."
+    ]
+  },
+  "0534da9818cf0bfcbf9e19fa": {
+    "gif": true,
+    "reason": "The post describes a clear 4 stage gate sequence before AI Builder processing.",
+    "at": "2026-12-05",
+    "evidence": [
+      "Add three Condition gates before the AI Builder action: extension allowlist, size range and a keyword match.",
+      "Add three Condition gates before the AI Builder action: extension allowlist, size range and a keyword match.",
+      "Add three Condition gates before the AI Builder action: extension allowlist, size range and a keyword match.",
+      "Only files passing all gates reach the model; skips are logged."
+    ]
   }
 }

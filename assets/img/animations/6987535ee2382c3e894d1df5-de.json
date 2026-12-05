@@ -1,0 +1,49 @@
+{
+ "title": "Copilot Credit-Verbrauch analysieren",
+ "subtitle": "Dashboard-Daten holen, CSV importieren und Kostentreiber nach Agent und Umgebung pru00fcfen.",
+ "steps": [
+  {
+   "product": "generic",
+   "icon": "cloud",
+   "productLabel": "GitHub",
+   "title": "Dashboard-Repository holen",
+   "actions": [
+    "GitHub-Repo laden"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "play",
+   "productLabel": "PowerShell",
+   "title": "Nutzungsdaten als CSV abrufen",
+   "actions": [
+    "PowerShell-Skript ausfuehren",
+    "Nutzungsdaten abrufen"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "file",
+   "productLabel": "CSV",
+   "title": "Nutzungs-CSV importieren",
+   "actions": [
+    "CSV importieren"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "search",
+   "productLabel": "Copilot Studio",
+   "title": "Agenten und Kostenmuster analysieren",
+   "actions": [
+    "Top-Agenten",
+    "Anomalien",
+    "Geschaetzte Kosten"
+   ]
+  }
+ ],
+ "punchline": [
+  "Kostentreiber frueh finden",
+  "Verbrauch gegen Wert stellen"
+ ]
+}

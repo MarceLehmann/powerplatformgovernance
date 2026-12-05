@@ -45,6 +45,12 @@ faq:
     günstigen Textauszug aus Thumbnail oder erster OCR-Seite prüfen statt gegen den
     Dateinamen.
 publisher_disclosure: Beide Publikationen werden von Marcel Lehmann herausgegeben.
+animation:
+  video: /assets/img/animations/0534da9818cf0bfcbf9e19fa-de.mp4
+  poster: /assets/img/animations/0534da9818cf0bfcbf9e19fa-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Eine Power Automate Vorpruefung filtert Anhaenge nach Endung, Groesse und Schluesselwort, dann gehen nur passende Dateien an AI Builder und Uebersprungenes wird protokolliert."
 ---
 
 ## TL;DR

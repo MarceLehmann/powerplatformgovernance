@@ -38,6 +38,12 @@ faq:
   answer: 'Not automatically: an agent that automates an elaborate business process
     and saves substantial time can justify its credit spend through delivered business
     value.'
+animation:
+  video: /assets/img/animations/6987535ee2382c3e894d1df5-en.mp4
+  poster: /assets/img/animations/6987535ee2382c3e894d1df5-en.poster.webp
+  width: 800
+  height: 450
+  alt: "Sequence shows getting the GitHub repository, running a PowerShell script to pull usage data, importing the CSV, and analysing agents, environments, anomalies, and costs in the dashboard."
 ---
 
 ## TL;DR

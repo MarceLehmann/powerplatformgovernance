@@ -1,0 +1,53 @@
+{
+ "title": "Analyse Copilot credit consumption",
+ "subtitle": "Get the dashboard data, import the CSV, and review cost drivers by agent and environment.",
+ "steps": [
+  {
+   "product": "generic",
+   "icon": "cloud",
+   "productLabel": "GitHub",
+   "title": "Get the dashboard repository",
+   "actions": [
+    "Download the GitHub repo"
+   ],
+   "evidence": "Download the GitHub repository, run a PowerShell script that pulls usage data, import the CSV, and analyse"
+  },
+  {
+   "product": "generic",
+   "icon": "play",
+   "productLabel": "PowerShell",
+   "title": "Pull usage data to CSV",
+   "actions": [
+    "run a PowerShell script",
+    "pulls usage data"
+   ],
+   "evidence": "run a PowerShell script that pulls usage data, import the CSV, and analyse top agents, features, Power Platform"
+  },
+  {
+   "product": "generic",
+   "icon": "file",
+   "productLabel": "CSV",
+   "title": "Import the usage CSV",
+   "actions": [
+    "import the CSV"
+   ],
+   "evidence": "pulls usage data, import the CSV, and analyse top agents, features, Power Platform environments, billing"
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "search",
+   "productLabel": "Copilot Studio",
+   "title": "Analyse agents and cost patterns",
+   "actions": [
+    "top agents",
+    "anomalies",
+    "estimated costs"
+   ],
+   "evidence": "analyse top agents, features, Power Platform environments, billing, anomalies and estimated costs."
+  }
+ ],
+ "punchline": [
+  "Catch cost drivers early",
+  "Compare spend to value"
+ ]
+}

@@ -39,6 +39,12 @@ faq:
 - question: Lohnt sich ein KI-Agent, der viele Copilot Credits verbraucht?
   answer: Ja, wenn er einen aufwendigen Geschäftsprozess automatisiert und deutlich
     Zeit spart; entscheidend ist der Geschäftswert, nicht die Zahl der Credits allein.
+animation:
+  video: /assets/img/animations/6987535ee2382c3e894d1df5-de.mp4
+  poster: /assets/img/animations/6987535ee2382c3e894d1df5-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Die Abfolge zeigt: GitHub-Repository holen, PowerShell-Skript fuer Nutzungsdaten ausfuehren, CSV importieren und dann Agenten, Umgebungen, Anomalien und Kosten im Dashboard analysieren."
 ---
 
 ## TL;DR
