@@ -1275,5 +1275,14 @@
     "text": "Gate Documents Before AI Builder: A Cheap Pre-Check That Saves Credits\n\nAI Builder document processing bills every page, so signature images, blank scans and terms appendices burn credits. Add a free Power Automate pre-check before the model: an extension allowlist, a size range near 20 KB to 20 MB, and a keyword match on the file name. Only files passing all gates reach the model; skips are logged.\n\nSource: PowerPlatformTip\n\nFull summary: https://powerplatformgovernance.com/en/posts/gate-documents-before-ai-builder-a-cheap-pre-check-that-saves-credits-0534da98/\n\n#PowerPlatformGovernanceDaily #PowerAutomate",
     "bufferPostId": "6b145b7f1c202fc1dc1250a7",
     "dueAt": "2026-12-06T11:00:00.000Z"
+  },
+  "16f2013fe60deb2a21f21cb8": {
+    "status": "queued",
+    "day": "2026-12-06",
+    "kind": "image",
+    "title": "Discovery Sessions for Large-Enterprise Power Platform: A Structured Framework",
+    "text": "Discovery Sessions for Large-Enterprise Power Platform: A Structured Framework\n\nStructure enterprise Power Platform discovery as focused workshops: business context, process, data and integration, security and compliance, platform architecture and governance, then prioritization. Define business outcomes before designing screens, prepare stakeholder maps and existing material, separate quick wins from strategic builds, and produce a prioritized backlog, solution blueprint, risk register and delivery roadmap.\n\nSource: Ecellors\n\nFull summary: https://powerplatformgovernance.com/en/posts/discovery-sessions-for-large-enterprise-power-platform-a-structured-16f2013f/\n\n#PowerPlatformGovernanceDaily",
+    "bufferPostId": "6b15acf6d2f760b733954e9a",
+    "dueAt": "2026-12-07T08:00:00.000Z"
   }
 }
