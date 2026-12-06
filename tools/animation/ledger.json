@@ -1407,5 +1407,10 @@
       "Add three Condition gates before the AI Builder action: extension allowlist, size range and a keyword match.",
       "Only files passing all gates reach the model; skips are logged."
     ]
+  },
+  "16f2013fe60deb2a21f21cb8": {
+    "gif": false,
+    "reason": "The post presents a six session framework and governance advice, which is more than five stages and not suitable for a short step by step GIF.",
+    "at": "2026-12-06"
   }
 }
