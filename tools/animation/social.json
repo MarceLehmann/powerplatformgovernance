@@ -1299,5 +1299,23 @@
     "text": "Easy to build is not safe to run: Power Conference 2026 on agent governance by default\n\nAt Power Conference 2026 in Prague, Microsoft's Emma Cooper argued that easy to build is not safe to run. Demos showed Copilot Cowork triaging an underwriter inbox, a Copilot Studio agent team drafted in about eleven minutes, and the Copilot Managed Runtime, generally available since Ignite, governing apps from any build tool, with cascading spend limits and budgets.\n\nSource: Karlex\n\nFull summary: https://powerplatformgovernance.com/en/posts/easy-to-build-is-not-safe-to-run-power-conference-2026-on-agent-7e129eba/\n\n#PowerPlatformGovernanceDaily #CopilotStudio #Dataverse",
     "bufferPostId": "6b1658ea85735df213a0a78a",
     "dueAt": "2026-12-07T11:00:00.000Z"
+  },
+  "6271e167721de2c51763038d": {
+    "status": "queued",
+    "day": "2026-12-07",
+    "kind": "video",
+    "title": "Copilot Studio Cost Management Gets a Boost: Spending Policies Now Extend to Agents",
+    "text": "Copilot Studio Cost Management Gets a Boost: Spending Policies Now Extend to Agents\n\nResource-based spending policies for Copilot Studio agents are arriving via Copilot cost management, per Microsoft message center item MC1530368. Admins can assign Copilot Credits and spending limits to specific agents, specific environments, or all environments. Creating a policy is the opt-in, and removing it hands control back to the Power Platform admin center. Where both apply, the Microsoft 365 admin center policy wins.\n\nSource: Bright Ideas Agency\n\nFull summary: https://powerplatformgovernance.com/en/posts/copilot-studio-cost-management-gets-a-boost-spending-policies-now-6271e167/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
+    "bufferPostId": "6b16fe7d57a09a31f305b05a",
+    "dueAt": "2026-12-08T08:00:00.000Z"
+  },
+  "ef7b3438e800ab0c6f147e59": {
+    "status": "queued",
+    "day": "2026-12-07",
+    "kind": "video",
+    "title": "Power Automate Approvals: First to Respond Plus Timeout Escalation",
+    "text": "Power Automate Approvals: First to Respond Plus Timeout Escalation\n\nIn Power Automate, choose the Approve/Reject, First to respond approval type and list all eligible approvers in Assigned to, separated by semicolons or as a Microsoft 365 group, so the first decision completes the request. Set a Timeout in ISO 8601 format such as P2D and branch an escalation step on has timed out via Configure run after.\n\nSource: PowerPlatformTip\n\nFull summary: https://powerplatformgovernance.com/en/posts/power-automate-approvals-first-to-respond-plus-timeout-escalation-ef7b3438/\n\n#PowerPlatformGovernanceDaily #PowerAutomate",
+    "bufferPostId": "6b16fe7d26c4a332f53163ba",
+    "dueAt": "2026-12-08T11:00:00.000Z"
   }
 }
