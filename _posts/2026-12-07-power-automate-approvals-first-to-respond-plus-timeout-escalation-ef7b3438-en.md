@@ -42,6 +42,12 @@ faq:
   answer: The timeout only stops the flow from waiting; the request stays open in
     the Approvals center, so a late answer can be recorded without reaching the flow.
 publisher_disclosure: Both publications are edited by Marcel Lehmann.
+animation:
+  video: /assets/img/animations/ef7b3438e800ab0c6f147e59-en.mp4
+  poster: /assets/img/animations/ef7b3438e800ab0c6f147e59-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A 3 step flow shows choosing First to respond, adding all approvers in Assigned to, and using Timeout with Configure run after to escalate if nobody answers."
 ---
 
 ## TL;DR

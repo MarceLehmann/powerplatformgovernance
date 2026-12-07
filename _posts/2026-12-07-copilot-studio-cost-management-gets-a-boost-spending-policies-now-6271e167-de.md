@@ -41,6 +41,12 @@ faq:
     Apps abdecken?
   answer: Noch nicht. Der Geltungsbereich richtet sich derzeit nach Agent oder Umgebung;
     eine lösungsweite Gruppierung gemischter Assets wird laut Quelle noch nicht unterstützt.
+animation:
+  video: /assets/img/animations/6271e167721de2c51763038d-de.mp4
+  poster: /assets/img/animations/6271e167721de2c51763038d-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Eine Abfolge in drei Schritten zeigt das Erstellen einer ressourcenbasierten Ausgabenrichtlinie, das Zuweisen von Credits und Limits an Agenten oder Umgebungen und das Entfernen der Richtlinie. Gelten beide, gewinnt das Microsoft 365 Admin Center."
 ---
 
 ## TL;DR

@@ -1,0 +1,41 @@
+{
+ "title": "Erste Antwort mit Eskalation",
+ "subtitle": "Richten Sie eine Sammelgenehmigung ein und eskalieren Sie bei Timeout.",
+ "steps": [
+  {
+   "product": "powerautomate",
+   "icon": "check",
+   "productLabel": "Power Automate",
+   "title": "First to respond auswaehlen",
+   "actions": [
+    "Approve/Reject",
+    "First to respond"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "user",
+   "productLabel": "Power Automate",
+   "title": "Alle Genehmiger eintragen",
+   "actions": [
+    "Assigned to",
+    "Microsoft 365 group"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "bell",
+   "productLabel": "Power Automate",
+   "title": "Timeout setzen und eskalieren",
+   "actions": [
+    "Timeout",
+    "\"Configure run after\"",
+    "has timed out"
+   ]
+  }
+ ],
+ "punchline": [
+  "Erste Entscheidung zaehlt",
+  "Timeout loest Eskalation aus"
+ ]
+}

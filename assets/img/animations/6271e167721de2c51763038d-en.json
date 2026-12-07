@@ -1,0 +1,43 @@
+{
+ "title": "Manage Copilot Studio spend scope",
+ "subtitle": "Create a policy, assign scope, and remove it to hand control back.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "gear",
+   "productLabel": "Microsoft 365 admin",
+   "title": "Create the spending policy",
+   "actions": [
+    "Create policy",
+    "Opt in"
+   ],
+   "evidence": "Creating a policy is the opt-in, and removing it hands control back to the Power Platform admin center."
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "filter",
+   "productLabel": "Copilot Studio",
+   "title": "Assign agents or environments",
+   "actions": [
+    "Assign Copilot Credits",
+    "Set spending limits"
+   ],
+   "evidence": "Admins can assign Copilot Credits and spending limits to specific agents, specific environments, or all environments."
+  },
+  {
+   "product": "admin",
+   "icon": "arrow",
+   "productLabel": "Power Platform admin",
+   "title": "Remove policy or apply precedence",
+   "actions": [
+    "Remove policy",
+    "Policy wins"
+   ],
+   "evidence": "Where both apply, the Microsoft 365 admin center policy wins."
+  }
+ ],
+ "punchline": [
+  "Per agent or environment",
+  "Microsoft 365 wins"
+ ]
+}

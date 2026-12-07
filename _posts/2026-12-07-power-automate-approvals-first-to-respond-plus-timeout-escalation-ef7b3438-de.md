@@ -45,6 +45,12 @@ faq:
   answer: Der Timeout beendet nur das Warten des Flows, die Anfrage bleibt im Genehmigungscenter
     offen, sodass eine späte Antwort noch eingehen kann, ohne Ihren Flow zu erreichen.
 publisher_disclosure: Beide Publikationen werden von Marcel Lehmann herausgegeben.
+animation:
+  video: /assets/img/animations/ef7b3438e800ab0c6f147e59-de.mp4
+  poster: /assets/img/animations/ef7b3438e800ab0c6f147e59-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ein 3 Schritt Ablauf zeigt First to respond auswaehlen, alle Genehmiger in Assigned to eintragen und Timeout mit \"Configure run after\" fuer Eskalation nutzen, wenn niemand antwortet."
 ---
 
 ## TL;DR

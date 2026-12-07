@@ -1,0 +1,44 @@
+{
+ "title": "First response approval with escalation",
+ "subtitle": "Set one of many approval, then escalate when the approval times out.",
+ "steps": [
+  {
+   "product": "powerautomate",
+   "icon": "check",
+   "productLabel": "Power Automate",
+   "title": "Choose First to respond",
+   "actions": [
+    "Approve/Reject",
+    "First to respond"
+   ],
+   "evidence": "choose the Approve/Reject - First to respond approval type"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "user",
+   "productLabel": "Power Automate",
+   "title": "Add all approvers",
+   "actions": [
+    "Assigned to",
+    "Microsoft 365 group"
+   ],
+   "evidence": "list all eligible approvers in Assigned to, separated by semicolons or as a Microsoft 365 group"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "bell",
+   "productLabel": "Power Automate",
+   "title": "Set timeout and escalate",
+   "actions": [
+    "Timeout",
+    "Configure run after",
+    "has timed out"
+   ],
+   "evidence": "Set a Timeout in ISO 8601 format such as P2D and branch an escalation step on has timed out via Configure run after."
+  }
+ ],
+ "punchline": [
+  "First decision completes",
+  "Timeout triggers escalation"
+ ]
+}

@@ -43,6 +43,12 @@ faq:
     apps?
   answer: Not yet. Scoping currently works per agent or per environment; grouping
     mixed agents, workflows and apps under one policy is not yet supported.
+animation:
+  video: /assets/img/animations/6271e167721de2c51763038d-en.mp4
+  poster: /assets/img/animations/6271e167721de2c51763038d-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A three step sequence shows creating a resource based spending policy, assigning credits and limits to agents or environments, and removing it to return control to Power Platform admin center. If both apply, Microsoft 365 admin center wins."
 ---
 
 ## TL;DR

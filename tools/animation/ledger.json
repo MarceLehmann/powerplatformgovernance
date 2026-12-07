@@ -1433,5 +1433,30 @@
       "review the drafted diff",
       "apply it as a draft after a clean dry run."
     ]
+  },
+  "a2154c2f50f24ebf87d5ace2": {
+    "gif": false,
+    "reason": "This post is a comparison and governance advice list without a concrete 3 to 5 stage procedure stated in the text.",
+    "at": "2026-12-07"
+  },
+  "6271e167721de2c51763038d": {
+    "gif": true,
+    "reason": "The post states a clear 3 stage policy sequence: create policy to opt in, scope it to agents or environments, and remove it to return control while Microsoft 365 admin center takes precedence if both apply.",
+    "at": "2026-12-07",
+    "evidence": [
+      "Creating a policy is the opt-in, and removing it hands control back to the Power Platform admin center.",
+      "Admins can assign Copilot Credits and spending limits to specific agents, specific environments, or all environments.",
+      "Where both apply, the Microsoft 365 admin center policy wins."
+    ]
+  },
+  "ef7b3438e800ab0c6f147e59": {
+    "gif": true,
+    "reason": "The post gives a clear 3 stage setup path: choose approval type, assign approvers, then add timeout based escalation.",
+    "at": "2026-12-07",
+    "evidence": [
+      "choose the Approve/Reject - First to respond approval type",
+      "list all eligible approvers in Assigned to, separated by semicolons or as a Microsoft 365 group",
+      "Set a Timeout in ISO 8601 format such as P2D and branch an escalation step on has timed out via Configure run after."
+    ]
   }
 }

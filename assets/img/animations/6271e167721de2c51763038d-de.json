@@ -1,0 +1,40 @@
+{
+ "title": "Copilot Studio Ausgaben steuern",
+ "subtitle": "Richtlinie erstellen, Geltung zuweisen und zur Kontrolle zurueckgeben.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "gear",
+   "productLabel": "Microsoft 365 Admin",
+   "title": "Ausgabenrichtlinie erstellen",
+   "actions": [
+    "Richtlinie erstellen",
+    "Opt-in"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "filter",
+   "productLabel": "Copilot Studio",
+   "title": "Agenten oder Umgebungen zuweisen",
+   "actions": [
+    "Copilot Credits zuweisen",
+    "Ausgabenlimits setzen"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "arrow",
+   "productLabel": "Power Platform Admin",
+   "title": "Richtlinie entfernen oder Vorrang",
+   "actions": [
+    "Richtlinie entfernen",
+    "Richtlinie gewinnt"
+   ]
+  }
+ ],
+ "punchline": [
+  "Pro Agent oder Umgebung",
+  "Microsoft 365 gewinnt"
+ ]
+}
