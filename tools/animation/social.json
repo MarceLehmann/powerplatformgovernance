@@ -1284,5 +1284,20 @@
     "text": "Discovery Sessions for Large-Enterprise Power Platform: A Structured Framework\n\nStructure enterprise Power Platform discovery as focused workshops: business context, process, data and integration, security and compliance, platform architecture and governance, then prioritization. Define business outcomes before designing screens, prepare stakeholder maps and existing material, separate quick wins from strategic builds, and produce a prioritized backlog, solution blueprint, risk register and delivery roadmap.\n\nSource: Ecellors\n\nFull summary: https://powerplatformgovernance.com/en/posts/discovery-sessions-for-large-enterprise-power-platform-a-structured-16f2013f/\n\n#PowerPlatformGovernanceDaily",
     "bufferPostId": "6b15acf6d2f760b733954e9a",
     "dueAt": "2026-12-07T08:00:00.000Z"
+  },
+  "f57183a0f004d1d941bfb6c8": {
+    "status": "expired",
+    "day": "2026-12-06",
+    "title": "Copilot Studio Evals: Automated Agent Testing Without Manual Re-Testing",
+    "expiredAt": "2026-12-07"
+  },
+  "7e129eba83f139962c467eeb": {
+    "status": "queued",
+    "day": "2026-12-07",
+    "kind": "video",
+    "title": "Easy to build is not safe to run: Power Conference 2026 on agent governance by default",
+    "text": "Easy to build is not safe to run: Power Conference 2026 on agent governance by default\n\nAt Power Conference 2026 in Prague, Microsoft's Emma Cooper argued that easy to build is not safe to run. Demos showed Copilot Cowork triaging an underwriter inbox, a Copilot Studio agent team drafted in about eleven minutes, and the Copilot Managed Runtime, generally available since Ignite, governing apps from any build tool, with cascading spend limits and budgets.\n\nSource: Karlex\n\nFull summary: https://powerplatformgovernance.com/en/posts/easy-to-build-is-not-safe-to-run-power-conference-2026-on-agent-7e129eba/\n\n#PowerPlatformGovernanceDaily #CopilotStudio #Dataverse",
+    "bufferPostId": "6b1658ea85735df213a0a78a",
+    "dueAt": "2026-12-07T11:00:00.000Z"
   }
 }
