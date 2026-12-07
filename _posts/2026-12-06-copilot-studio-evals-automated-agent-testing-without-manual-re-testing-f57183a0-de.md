@@ -37,6 +37,12 @@ faq:
     testen?
   answer: Nein, einmal eingerichtet laufen die Evals per Knopfdruck, weshalb der Autor
     sie dem manuellen Nachtesten vorzieht.
+animation:
+  video: /assets/img/animations/f57183a0f004d1d941bfb6c8-de.mp4
+  poster: /assets/img/animations/f57183a0f004d1d941bfb6c8-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ein Ablauf mit vier Schritten zeigt Copilot Studio Evals: Testfragen hinzufügen, erwartete Ergebnisse festlegen, Antworten mit Gradern bewerten und die Evals dann per Knopfdruck ausfuehren."
 ---
 
 ## TL;DR

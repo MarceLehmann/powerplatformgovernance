@@ -1,0 +1,40 @@
+{
+ "title": "Agent-Anweisungen sicher aendern",
+ "subtitle": "Einen Copilot Studio Agent aus VS Code mit Pruefung und Probelauf aktualisieren.",
+ "steps": [
+  {
+   "product": "copilotstudio",
+   "icon": "link",
+   "productLabel": "Copilot Studio",
+   "title": "CLI mit MCP-Server verbinden",
+   "actions": [
+    "GitHub Copilot CLI",
+    "Copilot Studio MCP server"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "search",
+   "productLabel": "VS Code",
+   "title": "Den entworfenen Diff pruefen",
+   "actions": [
+    "pruefen",
+    "entworfener Diff"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "check",
+   "productLabel": "Copilot Studio",
+   "title": "Als Entwurf anwenden",
+   "actions": [
+    "sauberer Probelauf",
+    "als Entwurf anwenden"
+   ]
+  }
+ ],
+ "punchline": [
+  "Sichere Aenderungen",
+  "an Anweisungen"
+ ]
+}

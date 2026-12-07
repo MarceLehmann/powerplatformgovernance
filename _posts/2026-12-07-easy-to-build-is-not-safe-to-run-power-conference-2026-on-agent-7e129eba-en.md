@@ -44,6 +44,12 @@ faq:
     Code?
   answer: Connect GitHub Copilot CLI to the Copilot Studio MCP server, review the
     drafted diff, and apply it as a draft after a clean dry run.
+animation:
+  video: /assets/img/animations/7e129eba83f139962c467eeb-en.mp4
+  poster: /assets/img/animations/7e129eba83f139962c467eeb-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A 3 step sequence shows how to change a Copilot Studio agent safely from VS Code by connecting GitHub Copilot CLI to the MCP server, reviewing the drafted diff, and applying it as a draft after a clean dry run."
 ---
 
 ## TL;DR

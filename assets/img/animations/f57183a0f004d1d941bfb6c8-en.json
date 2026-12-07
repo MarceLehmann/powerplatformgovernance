@@ -1,0 +1,52 @@
+{
+ "title": "Set up Copilot Studio evals",
+ "subtitle": "Define tests and graders, then run evals with one click instead of manual re-testing.",
+ "steps": [
+  {
+   "product": "copilotstudio",
+   "icon": "chat",
+   "productLabel": "Copilot Studio",
+   "title": "Add test questions",
+   "actions": [
+    "test questions"
+   ],
+   "evidence": "Evals in Copilot Studio are a set of test questions an agent must answer"
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "check",
+   "productLabel": "Copilot Studio",
+   "title": "Define expected results",
+   "actions": [
+    "expected results"
+   ],
+   "evidence": "each compared against an expected result."
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "filter",
+   "productLabel": "Copilot Studio",
+   "title": "Choose graders",
+   "actions": [
+    "same meaning",
+    "specific keywords",
+    "custom tests"
+   ],
+   "evidence": "Graders score the answers in different ways: checking for the same meaning, for specific keywords, or through custom tests."
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "play",
+   "productLabel": "Copilot Studio",
+   "title": "Run evals with one click",
+   "actions": [
+    "run evals"
+   ],
+   "evidence": "Once set up, evals run at the click of a button, so agents no longer need to be re-tested manually."
+  }
+ ],
+ "punchline": [
+  "No manual re-testing",
+  "Run with one click"
+ ]
+}

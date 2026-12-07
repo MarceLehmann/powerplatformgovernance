@@ -36,6 +36,12 @@ faq:
 - question: Do I still have to test my Copilot Studio agent by hand after every change?
   answer: No, once evals are set up they run at the click of a button, which is why
     the author recommends them over manual re-testing.
+animation:
+  video: /assets/img/animations/f57183a0f004d1d941bfb6c8-en.mp4
+  poster: /assets/img/animations/f57183a0f004d1d941bfb6c8-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A four step flow shows Copilot Studio evals: add test questions, define expected results, score answers with graders, then run the evals with one click instead of manual re-testing."
 ---
 
 ## TL;DR

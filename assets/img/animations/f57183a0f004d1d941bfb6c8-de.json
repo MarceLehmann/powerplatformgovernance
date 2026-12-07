@@ -1,0 +1,48 @@
+{
+ "title": "Copilot Studio Evals einrichten",
+ "subtitle": "Tests und Grader festlegen und Evals dann per Knopfdruck statt manuell ausfuehren.",
+ "steps": [
+  {
+   "product": "copilotstudio",
+   "icon": "chat",
+   "productLabel": "Copilot Studio",
+   "title": "Testfragen hinzufuegen",
+   "actions": [
+    "Testfragen"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "check",
+   "productLabel": "Copilot Studio",
+   "title": "Erwartete Ergebnisse festlegen",
+   "actions": [
+    "erwartete Ergebnisse"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "filter",
+   "productLabel": "Copilot Studio",
+   "title": "Grader auswaehlen",
+   "actions": [
+    "gleiche Bedeutung",
+    "bestimmte Stichwoerter",
+    "eigene Tests"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "play",
+   "productLabel": "Copilot Studio",
+   "title": "Evals per Knopfdruck ausfuehren",
+   "actions": [
+    "Evals ausfuehren"
+   ]
+  }
+ ],
+ "punchline": [
+  "Kein manuelles Nachtesten",
+  "Per Knopfdruck ausfuehren"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "title": "Safely change agent instructions",
+ "subtitle": "Update a Copilot Studio agent from VS Code with review and a dry run.",
+ "steps": [
+  {
+   "product": "copilotstudio",
+   "icon": "link",
+   "productLabel": "Copilot Studio",
+   "title": "Connect CLI to MCP server",
+   "actions": [
+    "GitHub Copilot CLI",
+    "Copilot Studio MCP server"
+   ],
+   "evidence": "Connect GitHub Copilot CLI to the Copilot Studio MCP server"
+  },
+  {
+   "product": "generic",
+   "icon": "search",
+   "productLabel": "VS Code",
+   "title": "Review the drafted diff",
+   "actions": [
+    "review",
+    "drafted diff"
+   ],
+   "evidence": "review the drafted diff"
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "check",
+   "productLabel": "Copilot Studio",
+   "title": "Apply it as a draft",
+   "actions": [
+    "clean dry run",
+    "apply as draft"
+   ],
+   "evidence": "apply it as a draft after a clean dry run."
+  }
+ ],
+ "punchline": [
+  "Safer instruction changes"
+ ]
+}

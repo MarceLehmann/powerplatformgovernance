@@ -45,6 +45,12 @@ faq:
     GitHub Copilot?
   answer: GitHub Copilot CLI verbindet sich mit dem Copilot Studio MCP Server, zeigt
     den Entwurf als Diff und speichert nach sauberem Probelauf nur als Entwurf.
+animation:
+  video: /assets/img/animations/7e129eba83f139962c467eeb-de.mp4
+  poster: /assets/img/animations/7e129eba83f139962c467eeb-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Eine 3-Schritt-Sequenz zeigt, wie ein Copilot Studio Agent aus VS Code sicher geaendert wird: GitHub Copilot CLI mit dem MCP-Server verbinden, den entworfenen Diff pruefen und nach sauberem Probelauf als Entwurf anwenden."
 ---
 
 ## TL;DR

@@ -1412,5 +1412,26 @@
     "gif": false,
     "reason": "The post presents a six session framework and governance advice, which is more than five stages and not suitable for a short step by step GIF.",
     "at": "2026-12-06"
+  },
+  "f57183a0f004d1d941bfb6c8": {
+    "gif": true,
+    "reason": "The post describes a clear 4 stage setup and run sequence: define test questions, compare to expected results, add graders, then run evals with one click.",
+    "at": "2026-12-07",
+    "evidence": [
+      "Evals in Copilot Studio are a set of test questions an agent must answer",
+      "each compared against an expected result.",
+      "Graders score the answers in different ways: checking for the same meaning, for specific keywords, or through custom tests.",
+      "Once set up, evals run at the click of a button, so agents no longer need to be re-tested manually."
+    ]
+  },
+  "7e129eba83f139962c467eeb": {
+    "gif": true,
+    "reason": "The FAQ states a concrete 3 stage procedure for changing a Copilot Studio agent's instructions safely from VS Code.",
+    "at": "2026-12-07",
+    "evidence": [
+      "Connect GitHub Copilot CLI to the Copilot Studio MCP server",
+      "review the drafted diff",
+      "apply it as a draft after a clean dry run."
+    ]
   }
 }
