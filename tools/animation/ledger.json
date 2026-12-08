@@ -1458,5 +1458,10 @@
       "list all eligible approvers in Assigned to, separated by semicolons or as a Microsoft 365 group",
       "Set a Timeout in ISO 8601 format such as P2D and branch an escalation step on has timed out via Configure run after."
     ]
+  },
+  "7cb750402578be51aad549e5": {
+    "gif": false,
+    "reason": "This post is a security findings summary and governance advice, not a concrete 3 to 5 stage procedure stated in order.",
+    "at": "2026-12-08"
   }
 }
