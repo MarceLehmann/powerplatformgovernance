@@ -1332,5 +1332,23 @@
     "text": "Live prompt injection attacks on a Copilot Studio agent: what held and what did not\n\nAt Power Conference 2026 a Copilot Studio job application agent rejected poisoned CVs, fake hiring-manager claims and attempts to list other candidates; a write-only flow, restricted connectors and platform filters did the protecting. The chosen model still leaked reasoning and instruction fragments.\n\nSource: Karlex\n\nFull summary: https://powerplatformgovernance.com/en/posts/live-prompt-injection-attacks-on-a-copilot-studio-agent-what-held-and-7cb75040/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
     "bufferPostId": "6b17a813e9a01f6c1ca9c5c8",
     "dueAt": "2026-12-08T14:00:00.000Z"
+  },
+  "2afbba1d790f079dd0fb0092": {
+    "status": "queued",
+    "day": "2026-12-08",
+    "kind": "video",
+    "title": "Office Scripts and ALM in Power Automate: Resolve Script IDs Dynamically with Environment Variables",
+    "text": "Office Scripts and ALM in Power Automate: Resolve Script IDs Dynamically with Environment Variables\n\nFlows that run Office Scripts belong in a solution with two environment variables: site URL and script name including its extension. Two SharePoint HTTP calls then resolve the document library driveId and the scriptId at runtime, and the Run a script action receives that dynamic scriptId. Hardcoded IDs disappear, so deployments between environments work without pre-running the flow.\n\nSource: Veronique's Blog\n\nFull summary: https://powerplatformgovernance.com/en/posts/office-scripts-and-alm-in-power-automate-resolve-script-ids-2afbba1d/\n\n#PowerPlatformGovernanceDaily #PowerAutomate",
+    "bufferPostId": "6b184ff856c11c3c1a4024f4",
+    "dueAt": "2026-12-09T08:00:00.000Z"
+  },
+  "6837edf2edf9986391306f4b": {
+    "status": "queued",
+    "day": "2026-12-08",
+    "kind": "video",
+    "title": "Reclaim Microsoft 365 licenses from disabled users with Graph API and PowerShell",
+    "text": "Reclaim Microsoft 365 licenses from disabled users with Graph API and PowerShell\n\nDisabled Microsoft Entra accounts often keep their Microsoft 365 licenses, wasting subscription spend. Filter licensed disabled users with Get-MgUser using assignedLicenses and accountEnabled, then remove each SkuId with Set-MgUserLicense. Prefer LicenseAssignment.ReadWrite.All and LicenseAssignment.Read.All over broad permissions, and schedule the cleanup so assignments stay accurate and costs stay down.\n\nSource: Microsoft 365 and Power Platform Community Blog\n\nFull summary: https://powerplatformgovernance.com/en/posts/reclaim-microsoft-365-licenses-from-disabled-users-with-graph-api-and-6837edf2/\n\n#PowerPlatformGovernanceDaily",
+    "bufferPostId": "6b184ff9a80e1f4a25cde96c",
+    "dueAt": "2026-12-09T11:00:00.000Z"
   }
 }
