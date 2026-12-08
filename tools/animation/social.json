@@ -1317,5 +1317,20 @@
     "text": "Power Automate Approvals: First to Respond Plus Timeout Escalation\n\nIn Power Automate, choose the Approve/Reject, First to respond approval type and list all eligible approvers in Assigned to, separated by semicolons or as a Microsoft 365 group, so the first decision completes the request. Set a Timeout in ISO 8601 format such as P2D and branch an escalation step on has timed out via Configure run after.\n\nSource: PowerPlatformTip\n\nFull summary: https://powerplatformgovernance.com/en/posts/power-automate-approvals-first-to-respond-plus-timeout-escalation-ef7b3438/\n\n#PowerPlatformGovernanceDaily #PowerAutomate",
     "bufferPostId": "6b16fe7d26c4a332f53163ba",
     "dueAt": "2026-12-08T11:00:00.000Z"
+  },
+  "a2154c2f50f24ebf87d5ace2": {
+    "status": "expired",
+    "day": "2026-12-07",
+    "title": "Cross-tenant Microsoft 365 governance tools compared: AvePoint, CoreView, Lighthouse, Rencore",
+    "expiredAt": "2026-12-08"
+  },
+  "7cb750402578be51aad549e5": {
+    "status": "queued",
+    "day": "2026-12-08",
+    "kind": "image",
+    "title": "Live prompt injection attacks on a Copilot Studio agent: what held and what did not",
+    "text": "Live prompt injection attacks on a Copilot Studio agent: what held and what did not\n\nAt Power Conference 2026 a Copilot Studio job application agent rejected poisoned CVs, fake hiring-manager claims and attempts to list other candidates; a write-only flow, restricted connectors and platform filters did the protecting. The chosen model still leaked reasoning and instruction fragments.\n\nSource: Karlex\n\nFull summary: https://powerplatformgovernance.com/en/posts/live-prompt-injection-attacks-on-a-copilot-studio-agent-what-held-and-7cb75040/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
+    "bufferPostId": "6b17a813e9a01f6c1ca9c5c8",
+    "dueAt": "2026-12-08T14:00:00.000Z"
   }
 }
