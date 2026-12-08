@@ -44,6 +44,12 @@ faq:
   answer: Sammeln Sie die SkuIds der zugewiesenen Lizenzen und übergeben Sie sie an
     Set-MgUserLicense als RemoveLicenses mit leerer AddLicenses Liste; planen Sie
     das Skript regelmässig ein.
+animation:
+  video: /assets/img/animations/6837edf2edf9986391306f4b-de.mp4
+  poster: /assets/img/animations/6837edf2edf9986391306f4b-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ein Ablauf mit drei Schritten zeigt das Filtern lizenzierter deaktivierter Entra-Benutzer mit \"Get-MgUser\", das Entfernen ihrer SkuIds mit \"Set-MgUserLicense\" und die regelmaessige Planung der Bereinigung."
 ---
 
 ## TL;DR

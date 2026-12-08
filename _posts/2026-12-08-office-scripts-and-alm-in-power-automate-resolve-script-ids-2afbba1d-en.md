@@ -42,6 +42,12 @@ faq:
 - question: How do I find the driveId of a SharePoint document library in Power Automate?
   answer: Use an HTTP request to SharePoint that returns all library driveIds, then
     a Filter array keyed on the library name to keep the one hosting your scripts.
+animation:
+  video: /assets/img/animations/2afbba1d790f079dd0fb0092-en.mp4
+  poster: /assets/img/animations/2afbba1d790f079dd0fb0092-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A Power Automate flow uses environment variables for site URL and script name, calls SharePoint to get the library driveId and scriptId, then passes the scriptId into Run a script."
 ---
 
 ## TL;DR

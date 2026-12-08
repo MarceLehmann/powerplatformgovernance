@@ -44,6 +44,12 @@ faq:
   answer: Führe eine HTTP-Anfrage an SharePoint aus, die alle driveIds der Bibliotheken
     liefert, und filtere das Ergebnis mit einem Filter-Array nach dem Namen deiner
     Bibliothek.
+animation:
+  video: /assets/img/animations/2afbba1d790f079dd0fb0092-de.mp4
+  poster: /assets/img/animations/2afbba1d790f079dd0fb0092-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ein Power Automate Flow nutzt Umgebungsvariablen fuer Site-URL und Scriptname, ruft SharePoint fuer driveId und scriptId auf und uebergibt dann die scriptId an Run a script."
 ---
 
 ## TL;DR

@@ -1,0 +1,54 @@
+{
+ "title": "Office Script IDs zur Laufzeit finden",
+ "subtitle": "Mit Umgebungsvariablen und SharePoint HTTP-Aufrufen feste IDs vermeiden.",
+ "steps": [
+  {
+   "product": "powerautomate",
+   "icon": "gear",
+   "productLabel": "Power Automate",
+   "title": "Umgebungsvariablen hinzufuegen",
+   "actions": [
+    "Solution",
+    "Site-URL",
+    "Scriptname"
+   ]
+  },
+  {
+   "product": "sharepoint",
+   "icon": "cloud",
+   "productLabel": "SharePoint",
+   "title": "Library driveId abrufen",
+   "actions": [
+    "HTTP-Anfrage",
+    "driveIds",
+    "Filter-Array"
+   ]
+  },
+  {
+   "product": "sharepoint",
+   "icon": "search",
+   "productLabel": "SharePoint",
+   "title": "Die scriptId ermitteln",
+   "actions": [
+    "HTTP-Aufrufe",
+    "scriptId",
+    "zur Laufzeit"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "play",
+   "productLabel": "Power Automate",
+   "title": "scriptId an Run a script geben",
+   "actions": [
+    "Run a script",
+    "Script-Parameter",
+    "zurueckgegebene id"
+   ]
+  }
+ ],
+ "punchline": [
+  "Feste IDs entfallen",
+  "Deployments funktionieren"
+ ]
+}

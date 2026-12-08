@@ -1463,5 +1463,26 @@
     "gif": false,
     "reason": "This post is a security findings summary and governance advice, not a concrete 3 to 5 stage procedure stated in order.",
     "at": "2026-12-08"
+  },
+  "2afbba1d790f079dd0fb0092": {
+    "gif": true,
+    "reason": "The post gives a concrete four stage runtime sequence: set environment variables, fetch driveId, fetch scriptId, then pass it to Run a script.",
+    "at": "2026-12-08",
+    "evidence": [
+      "environment variables: site URL and script name including its extension.",
+      "Use an HTTP request to SharePoint that returns all library driveIds, then a Filter array keyed on the library name",
+      "Two SharePoint HTTP calls then resolve the document library driveId and the scriptId at runtime",
+      "reference the returned id in the action's Script parameter."
+    ]
+  },
+  "6837edf2edf9986391306f4b": {
+    "gif": true,
+    "reason": "The post gives a clear 3 stage automation sequence: find licensed disabled users, remove each assigned SkuId, then schedule the script.",
+    "at": "2026-12-08",
+    "evidence": [
+      "Filter licensed disabled users with Get-MgUser using assignedLicenses and accountEnabled",
+      "then remove each SkuId with Set-MgUserLicense.",
+      "then schedule the script to run regularly."
+    ]
   }
 }

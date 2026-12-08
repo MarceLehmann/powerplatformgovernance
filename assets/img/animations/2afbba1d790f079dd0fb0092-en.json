@@ -1,0 +1,58 @@
+{
+ "title": "Resolve Office Script IDs at runtime",
+ "subtitle": "Use environment variables and SharePoint HTTP calls to avoid hardcoded IDs.",
+ "steps": [
+  {
+   "product": "powerautomate",
+   "icon": "gear",
+   "productLabel": "Power Automate",
+   "title": "Add environment variables",
+   "actions": [
+    "solution",
+    "site URL",
+    "script name"
+   ],
+   "evidence": "environment variables: site URL and script name including its extension."
+  },
+  {
+   "product": "sharepoint",
+   "icon": "cloud",
+   "productLabel": "SharePoint",
+   "title": "Fetch the library driveId",
+   "actions": [
+    "HTTP request",
+    "driveIds",
+    "Filter array"
+   ],
+   "evidence": "Use an HTTP request to SharePoint that returns all library driveIds, then a Filter array keyed on the library name"
+  },
+  {
+   "product": "sharepoint",
+   "icon": "search",
+   "productLabel": "SharePoint",
+   "title": "Resolve the scriptId",
+   "actions": [
+    "HTTP calls",
+    "scriptId",
+    "at runtime"
+   ],
+   "evidence": "Two SharePoint HTTP calls then resolve the document library driveId and the scriptId at runtime"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "play",
+   "productLabel": "Power Automate",
+   "title": "Pass scriptId to Run a script",
+   "actions": [
+    "Run a script",
+    "Script parameter",
+    "returned id"
+   ],
+   "evidence": "reference the returned id in the action's Script parameter."
+  }
+ ],
+ "punchline": [
+  "Hardcoded IDs disappear",
+  "Deployments work"
+ ]
+}

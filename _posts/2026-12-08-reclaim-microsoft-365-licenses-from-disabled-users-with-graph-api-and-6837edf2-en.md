@@ -41,6 +41,12 @@ faq:
   answer: Collect each disabled user's assigned SkuIds and pass them to Set-MgUserLicense
     as RemoveLicenses with an empty AddLicenses list, then schedule the script to
     run regularly.
+animation:
+  video: /assets/img/animations/6837edf2edf9986391306f4b-en.mp4
+  poster: /assets/img/animations/6837edf2edf9986391306f4b-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A three step flow shows filtering disabled licensed Entra users with Get-MgUser, removing their SkuIds with Set-MgUserLicense, and scheduling the cleanup to run regularly."
 ---
 
 ## TL;DR

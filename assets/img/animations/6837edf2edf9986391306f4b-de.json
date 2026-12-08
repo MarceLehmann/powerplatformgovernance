@@ -1,0 +1,42 @@
+{
+ "title": "Lizenzen deaktivierter Benutzer holen",
+ "subtitle": "Lizenzierte deaktivierte Benutzer finden, SkuIds entfernen und die Bereinigung regelmaessig planen.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "filter",
+   "productLabel": "Microsoft Entra",
+   "title": "Lizenzierte deaktivierte Benutzer finden",
+   "actions": [
+    "\"Get-MgUser\"",
+    "assignedLicenses/$count ne 0",
+    "accountEnabled eq false"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "key",
+   "productLabel": "Microsoft Entra",
+   "title": "Jede zugewiesene SkuId entfernen",
+   "actions": [
+    "\"Set-MgUserLicense\"",
+    "RemoveLicenses",
+    "AddLicenses"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "calendar",
+   "productLabel": "PowerShell",
+   "title": "Bereinigungsskript planen",
+   "actions": [
+    "Skript planen",
+    "regelmaessig ausfuehren"
+   ]
+  }
+ ],
+ "punchline": [
+  "Zuweisungen bleiben aktuell",
+  "Kosten bleiben tiefer"
+ ]
+}

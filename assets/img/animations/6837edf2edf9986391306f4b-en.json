@@ -1,0 +1,45 @@
+{
+ "title": "Reclaim licenses from disabled users",
+ "subtitle": "Find disabled licensed users, remove assigned SkuIds, then schedule regular cleanup.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "filter",
+   "productLabel": "Microsoft Entra",
+   "title": "Find licensed disabled users",
+   "actions": [
+    "Get-MgUser",
+    "assignedLicenses/$count ne 0",
+    "accountEnabled eq false"
+   ],
+   "evidence": "Filter licensed disabled users with Get-MgUser using assignedLicenses and accountEnabled"
+  },
+  {
+   "product": "admin",
+   "icon": "key",
+   "productLabel": "Microsoft Entra",
+   "title": "Remove each assigned SkuId",
+   "actions": [
+    "Set-MgUserLicense",
+    "RemoveLicenses",
+    "AddLicenses"
+   ],
+   "evidence": "then remove each SkuId with Set-MgUserLicense."
+  },
+  {
+   "product": "generic",
+   "icon": "calendar",
+   "productLabel": "PowerShell",
+   "title": "Schedule the cleanup script",
+   "actions": [
+    "schedule the script",
+    "run regularly"
+   ],
+   "evidence": "then schedule the script to run regularly."
+  }
+ ],
+ "punchline": [
+  "Assignments stay accurate",
+  "Costs stay down"
+ ]
+}
