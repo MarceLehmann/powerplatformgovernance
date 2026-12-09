@@ -1350,5 +1350,11 @@
     "text": "Reclaim Microsoft 365 licenses from disabled users with Graph API and PowerShell\n\nDisabled Microsoft Entra accounts often keep their Microsoft 365 licenses, wasting subscription spend. Filter licensed disabled users with Get-MgUser using assignedLicenses and accountEnabled, then remove each SkuId with Set-MgUserLicense. Prefer LicenseAssignment.ReadWrite.All and LicenseAssignment.Read.All over broad permissions, and schedule the cleanup so assignments stay accurate and costs stay down.\n\nSource: Microsoft 365 and Power Platform Community Blog\n\nFull summary: https://powerplatformgovernance.com/en/posts/reclaim-microsoft-365-licenses-from-disabled-users-with-graph-api-and-6837edf2/\n\n#PowerPlatformGovernanceDaily",
     "bufferPostId": "6b184ff9a80e1f4a25cde96c",
     "dueAt": "2026-12-09T11:00:00.000Z"
+  },
+  "6b87e58b55310486d9843265": {
+    "status": "expired",
+    "day": "2026-12-08",
+    "title": "Ground a Copilot Studio Agent on SharePoint - Secure, Current, Permission-Trimmed",
+    "expiredAt": "2026-12-09"
   }
 }
