@@ -1,0 +1,54 @@
+{
+ "title": "Ground agent on SharePoint",
+ "subtitle": "Add the source, describe it, filter it, then force document only answers.",
+ "steps": [
+  {
+   "product": "copilotstudio",
+   "icon": "link",
+   "productLabel": "Copilot Studio",
+   "title": "Add SharePoint knowledge source",
+   "actions": [
+    "Add SharePoint"
+   ],
+   "evidence": "Add SharePoint as a knowledge source"
+  },
+  {
+   "product": "sharepoint",
+   "icon": "file",
+   "productLabel": "SharePoint",
+   "title": "Enter the site or library URL",
+   "actions": [
+    "site URL",
+    "library URL"
+   ],
+   "evidence": "enter the site or library URL"
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "doc",
+   "productLabel": "Copilot Studio",
+   "title": "Describe source and add filters",
+   "actions": [
+    "description",
+    "Title",
+    "Author"
+   ],
+   "evidence": "write a detailed description that drives generative orchestration, and optionally filter by Title, Author or Modified on"
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "check",
+   "productLabel": "Copilot Studio",
+   "title": "Turn off open web answers",
+   "actions": [
+    "Web Search",
+    "ungrounded responses"
+   ],
+   "evidence": "Turn off Web Search and ungrounded responses to force answers from documents only."
+  }
+ ],
+ "punchline": [
+  "Permission trimmed answers",
+  "Documents only"
+ ]
+}

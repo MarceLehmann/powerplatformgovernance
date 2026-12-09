@@ -44,6 +44,12 @@ faq:
     permissions so the agent reads on behalf of the signed-in user. No authentication
     retrieves nothing.
 publisher_disclosure: Both publications are edited by Marcel Lehmann.
+animation:
+  video: /assets/img/animations/6b87e58b55310486d9843265-en.mp4
+  poster: /assets/img/animations/6b87e58b55310486d9843265-en.poster.webp
+  width: 800
+  height: 450
+  alt: "Sequence shows adding SharePoint as a knowledge source in Copilot Studio, entering the site or library URL, adding a detailed description and optional filters, then turning off Web Search and ungrounded answers."
 ---
 
 ## TL;DR

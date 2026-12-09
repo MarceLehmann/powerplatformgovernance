@@ -43,6 +43,12 @@ faq:
     Berechtigungen, damit der Agent im Namen der angemeldeten Person liest. Ohne Authentifizierung
     ruft er nichts ab.
 publisher_disclosure: Beide Publikationen werden von Marcel Lehmann herausgegeben.
+animation:
+  video: /assets/img/animations/6b87e58b55310486d9843265-de.mp4
+  poster: /assets/img/animations/6b87e58b55310486d9843265-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Die Abfolge zeigt, wie in Copilot Studio SharePoint als Wissensquelle hinzugefuegt, die URL eingetragen, eine Beschreibung mit Filtern gesetzt und Websuche sowie nicht fundierte Antworten ausgeschaltet werden."
 ---
 
 ## TL;DR

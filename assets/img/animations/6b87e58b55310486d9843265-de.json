@@ -1,0 +1,50 @@
+{
+ "title": "Agent auf SharePoint grounden",
+ "subtitle": "Quelle hinzufuegen, beschreiben, filtern und nur Dokumentantworten erzwingen.",
+ "steps": [
+  {
+   "product": "copilotstudio",
+   "icon": "link",
+   "productLabel": "Copilot Studio",
+   "title": "SharePoint als Wissensquelle hinzufuegen",
+   "actions": [
+    "SharePoint hinzufuegen"
+   ]
+  },
+  {
+   "product": "sharepoint",
+   "icon": "file",
+   "productLabel": "SharePoint",
+   "title": "URL der Site oder Bibliothek eingeben",
+   "actions": [
+    "Site-URL",
+    "Bibliotheks-URL"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "doc",
+   "productLabel": "Copilot Studio",
+   "title": "Quelle beschreiben und filtern",
+   "actions": [
+    "Beschreibung",
+    "Titel",
+    "Autor"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "check",
+   "productLabel": "Copilot Studio",
+   "title": "Antworten aus dem Web ausschalten",
+   "actions": [
+    "Web Search",
+    "nicht fundierte Antworten"
+   ]
+  }
+ ],
+ "punchline": [
+  "Antworten nach Rechten",
+  "Nur aus Dokumenten"
+ ]
+}

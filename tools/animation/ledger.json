@@ -1484,5 +1484,16 @@
       "then remove each SkuId with Set-MgUserLicense.",
       "then schedule the script to run regularly."
     ]
+  },
+  "6b87e58b55310486d9843265": {
+    "gif": true,
+    "reason": "The post gives a concrete 4 stage setup path in Copilot Studio for grounding an agent on SharePoint.",
+    "at": "2026-12-09",
+    "evidence": [
+      "Add SharePoint as a knowledge source",
+      "enter the site or library URL",
+      "write a detailed description that drives generative orchestration, and optionally filter by Title, Author or Modified on",
+      "Turn off Web Search and ungrounded responses to force answers from documents only."
+    ]
   }
 }
