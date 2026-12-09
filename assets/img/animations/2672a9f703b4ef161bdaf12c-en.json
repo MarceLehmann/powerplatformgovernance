@@ -1,0 +1,45 @@
+{
+ "title": "Share app through one group",
+ "subtitle": "Enable the Team group, share the app, then grant list access through the same group.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "shield",
+   "productLabel": "Microsoft 365 Group",
+   "title": "Enable security on the Team group",
+   "actions": [
+    "Update-MgGroup",
+    "SecurityEnabled",
+    "Group.ReadWrite.All"
+   ],
+   "evidence": "Enable it with Update-MgGroup (requires group ownership and admin-consented Group.ReadWrite.All),"
+  },
+  {
+   "product": "powerapps",
+   "icon": "user",
+   "productLabel": "Power Apps",
+   "title": "Share the canvas app with the group",
+   "actions": [
+    "sharing panel",
+    "share the app",
+    "group"
+   ],
+   "evidence": "share the canvas app and set SharePoint list permissions through that single group."
+  },
+  {
+   "product": "sharepoint",
+   "icon": "key",
+   "productLabel": "SharePoint",
+   "title": "Grant SharePoint list permission",
+   "actions": [
+    "SharePoint list permission",
+    "target SharePoint list",
+    "grant"
+   ],
+   "evidence": "grant the group the SharePoint list permission."
+  }
+ ],
+ "punchline": [
+  "One group drives access"
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "title": "App ueber eine Gruppe teilen",
+ "subtitle": "Team Gruppe aktivieren, App teilen und Listen Zugriff ueber dieselbe Gruppe vergeben.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "shield",
+   "productLabel": "Microsoft 365 Gruppe",
+   "title": "Sicherheit der Team Gruppe aktivieren",
+   "actions": [
+    "Update-MgGroup",
+    "SecurityEnabled",
+    "Group.ReadWrite.All"
+   ]
+  },
+  {
+   "product": "powerapps",
+   "icon": "user",
+   "productLabel": "Power Apps",
+   "title": "Canvas App mit der Gruppe teilen",
+   "actions": [
+    "Freigabebereich",
+    "App teilen",
+    "Gruppe"
+   ]
+  },
+  {
+   "product": "sharepoint",
+   "icon": "key",
+   "productLabel": "SharePoint",
+   "title": "SharePoint Listenrecht vergeben",
+   "actions": [
+    "SharePoint Listenberechtigung",
+    "Ziel Liste",
+    "vergeben"
+   ]
+  }
+ ],
+ "punchline": [
+  "Eine Gruppe steuert Zugriff"
+ ]
+}

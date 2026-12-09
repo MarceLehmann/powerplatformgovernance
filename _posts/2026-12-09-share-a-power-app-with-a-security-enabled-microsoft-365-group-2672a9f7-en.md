@@ -46,6 +46,12 @@ faq:
     The flag only makes the group selectable for app sharing and able to receive security
     tokens.
 publisher_disclosure: Both publications are edited by Marcel Lehmann.
+animation:
+  video: /assets/img/animations/2672a9f703b4ef161bdaf12c-en.mp4
+  poster: /assets/img/animations/2672a9f703b4ef161bdaf12c-en.poster.webp
+  width: 800
+  height: 450
+  alt: "Three steps show how to use one Microsoft 365 group for access: enable security on the Team group with Update-MgGroup, share the canvas app with that group, then grant the same group SharePoint list permission."
 ---
 
 ## TL;DR

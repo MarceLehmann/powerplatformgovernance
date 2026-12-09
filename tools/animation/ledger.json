@@ -1495,5 +1495,15 @@
       "write a detailed description that drives generative orchestration, and optionally filter by Title, Author or Modified on",
       "Turn off Web Search and ungrounded responses to force answers from documents only."
     ]
+  },
+  "2672a9f703b4ef161bdaf12c": {
+    "gif": true,
+    "reason": "The post states a clear 3 stage setup sequence: enable security on the group, share the app with the group, then grant SharePoint list permission to that group.",
+    "at": "2026-12-09",
+    "evidence": [
+      "Enable it with Update-MgGroup (requires group ownership and admin-consented Group.ReadWrite.All),",
+      "share the canvas app and set SharePoint list permissions through that single group.",
+      "grant the group the SharePoint list permission."
+    ]
   }
 }

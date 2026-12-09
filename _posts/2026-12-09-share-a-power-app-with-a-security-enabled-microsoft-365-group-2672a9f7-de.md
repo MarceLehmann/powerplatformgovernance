@@ -47,6 +47,12 @@ faq:
     365. Der Flag macht die Gruppe nur für die App-Freigabe wählbar und fähig, Sicherheitstoken
     zu empfangen.
 publisher_disclosure: Beide Publikationen werden von Marcel Lehmann herausgegeben.
+animation:
+  video: /assets/img/animations/2672a9f703b4ef161bdaf12c-de.mp4
+  poster: /assets/img/animations/2672a9f703b4ef161bdaf12c-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Drei Schritte zeigen den Zugriff ueber eine Microsoft 365 Gruppe: Sicherheit der Team Gruppe mit Update-MgGroup aktivieren, die Canvas App mit dieser Gruppe teilen und derselben Gruppe die SharePoint Listenberechtigung erteilen."
 ---
 
 ## TL;DR
