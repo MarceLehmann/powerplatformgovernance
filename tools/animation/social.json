@@ -1356,5 +1356,14 @@
     "day": "2026-12-08",
     "title": "Ground a Copilot Studio Agent on SharePoint - Secure, Current, Permission-Trimmed",
     "expiredAt": "2026-12-09"
+  },
+  "2672a9f703b4ef161bdaf12c": {
+    "status": "queued",
+    "day": "2026-12-09",
+    "kind": "video",
+    "title": "Share a Power App with a Security-Enabled Microsoft 365 Group, PowerPlatformTip 188",
+    "text": "Share a Power App with a Security-Enabled Microsoft 365 Group, PowerPlatformTip 188\n\nA Microsoft 365 group created through Teams has SecurityEnabled set to False, so it cannot be picked in the Power Apps sharing panel. Enable it with Update-MgGroup (requires group ownership and admin-consented Group.ReadWrite.All), share the app with the group, and grant the group the SharePoint list permission. Membership then drives app and list access; Dataverse roles need an Entra group team.\n\nSource: PowerPlatformTip\n\nFull summary: https://powerplatformgovernance.com/en/posts/share-a-power-app-with-a-security-enabled-microsoft-365-group-2672a9f7/\n\n#PowerPlatformGovernanceDaily #PowerApps #Dataverse",
+    "bufferPostId": "6b19a17408e9220ac46c6644",
+    "dueAt": "2026-12-10T08:00:00.000Z"
   }
 }
