@@ -1510,5 +1510,15 @@
     "gif": false,
     "reason": "The post is a feature summary and governance advice, not a concrete 3 to 5 stage procedure stated in order.",
     "at": "2026-12-10"
+  },
+  "bc7f78b35f9dcd7d0e7f0441": {
+    "gif": false,
+    "reason": "The post is governance advice and a recap, not a concrete 3 to 5 stage procedure explicitly described in order.",
+    "at": "2026-12-10"
+  },
+  "b1cf1c97af2d0990c267aed8": {
+    "gif": false,
+    "reason": "This post gives governance advice and security patterns, but it does not state one concrete 3 to 5 stage procedure to depict without inventing steps.",
+    "at": "2026-12-10"
   }
 }
