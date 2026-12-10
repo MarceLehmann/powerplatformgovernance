@@ -1505,5 +1505,10 @@
       "share the canvas app and set SharePoint list permissions through that single group.",
       "grant the group the SharePoint list permission."
     ]
+  },
+  "82eb3338647cc13d71de0a4e": {
+    "gif": false,
+    "reason": "The post is a feature summary and governance advice, not a concrete 3 to 5 stage procedure stated in order.",
+    "at": "2026-12-10"
   }
 }
