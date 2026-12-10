@@ -1365,5 +1365,11 @@
     "text": "Share a Power App with a Security-Enabled Microsoft 365 Group, PowerPlatformTip 188\n\nA Microsoft 365 group created through Teams has SecurityEnabled set to False, so it cannot be picked in the Power Apps sharing panel. Enable it with Update-MgGroup (requires group ownership and admin-consented Group.ReadWrite.All), share the app with the group, and grant the group the SharePoint list permission. Membership then drives app and list access; Dataverse roles need an Entra group team.\n\nSource: PowerPlatformTip\n\nFull summary: https://powerplatformgovernance.com/en/posts/share-a-power-app-with-a-security-enabled-microsoft-365-group-2672a9f7/\n\n#PowerPlatformGovernanceDaily #PowerApps #Dataverse",
     "bufferPostId": "6b19a17408e9220ac46c6644",
     "dueAt": "2026-12-10T08:00:00.000Z"
+  },
+  "82eb3338647cc13d71de0a4e": {
+    "status": "expired",
+    "day": "2026-12-09",
+    "title": "Model-driven apps join the Power Apps inventory, and flows get new automation actions",
+    "expiredAt": "2026-12-10"
   }
 }
