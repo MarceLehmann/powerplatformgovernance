@@ -1371,5 +1371,23 @@
     "day": "2026-12-09",
     "title": "Model-driven apps join the Power Apps inventory, and flows get new automation actions",
     "expiredAt": "2026-12-10"
+  },
+  "bc7f78b35f9dcd7d0e7f0441": {
+    "status": "queued",
+    "day": "2026-12-10",
+    "kind": "image",
+    "title": "Governance was everywhere at ESPC26: reports, Agent 365, owners and costs",
+    "text": "Governance was everywhere at ESPC26: reports, Agent 365, owners and costs\n\nFour days of ESPC26 conversations showed visitors want governance that acts, not just reports. Agent 365 secures agents through Entra Agent ID, Conditional Access, Purview and Defender, while the agent inventory ships with E3 and E5 and policy enforcement needs Agent 365 licenses for interacting users. Oversharing, missing owners and guest lifecycle remain the biggest gaps, and costs need department-level breakdown.\n\nSource: Rencore Blog\n\nFull summary: https://powerplatformgovernance.com/en/posts/governance-was-everywhere-at-espc26-reports-agent-365-owners-and-costs-bc7f78b3/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
+    "bufferPostId": "6b1af3aa852692b83dfee118",
+    "dueAt": "2026-12-11T08:00:00.000Z"
+  },
+  "b1cf1c97af2d0990c267aed8": {
+    "status": "queued",
+    "day": "2026-12-10",
+    "kind": "image",
+    "title": "Grounding is not access control: Copilot Studio security lessons from a production agent book",
+    "text": "Grounding is not access control: Copilot Studio security lessons from a production agent book\n\nHugo Herrera's Microsoft agent book ranks Copilot Studio, Microsoft Foundry and Agent Framework by one rule: start at the lowest tier that fits and move up only on a structural limit. Its demo shows a grounded, cited agent leaking another customer's data; instructions failed in 8 of 18 persuasion attempts, so verification must sit inside lookup flows, and pinned lab versions lag current releases.\n\nSource: AIDevMe\n\nFull summary: https://powerplatformgovernance.com/en/posts/grounding-is-not-access-control-copilot-studio-security-lessons-from-b1cf1c97/\n\n#PowerPlatformGovernanceDaily #CopilotStudio #Dataverse",
+    "bufferPostId": "6b1af3aa7542fe63e3b8afe4",
+    "dueAt": "2026-12-11T11:00:00.000Z"
   }
 }
