@@ -1389,5 +1389,14 @@
     "text": "Grounding is not access control: Copilot Studio security lessons from a production agent book\n\nHugo Herrera's Microsoft agent book ranks Copilot Studio, Microsoft Foundry and Agent Framework by one rule: start at the lowest tier that fits and move up only on a structural limit. Its demo shows a grounded, cited agent leaking another customer's data; instructions failed in 8 of 18 persuasion attempts, so verification must sit inside lookup flows, and pinned lab versions lag current releases.\n\nSource: AIDevMe\n\nFull summary: https://powerplatformgovernance.com/en/posts/grounding-is-not-access-control-copilot-studio-security-lessons-from-b1cf1c97/\n\n#PowerPlatformGovernanceDaily #CopilotStudio #Dataverse",
     "bufferPostId": "6b1af3aa7542fe63e3b8afe4",
     "dueAt": "2026-12-11T11:00:00.000Z"
+  },
+  "42a8d24ff63143b2a4ab5b67": {
+    "status": "queued",
+    "day": "2026-12-11",
+    "kind": "image",
+    "title": "Seven real AI projects on Power Platform: what broke, what they cost, who owns them",
+    "text": "Seven real AI projects on Power Platform: what broke, what they cost, who owns them\n\nSeven AI projects on Power Automate, AI Builder and Copilot Studio all reached production, each hitting a wall with data, process or people, not the model. A study advice agent cost 27 euros per run by pulling a whole Dynamics dataset into memory; a Dataverse table for the selection cut it to 27 cents. Licenses were rarely the problem, unpredictable credits were.\n\nSource: Karlex\n\nFull summary: https://powerplatformgovernance.com/en/posts/seven-real-ai-projects-on-power-platform-what-broke-what-they-cost-42a8d24f/\n\n#PowerPlatformGovernanceDaily #CopilotStudio #PowerAutomate",
+    "bufferPostId": "6b1b9e68623bb28540510dee",
+    "dueAt": "2026-12-11T14:00:00.000Z"
   }
 }
