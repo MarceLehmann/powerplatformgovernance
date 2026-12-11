@@ -44,6 +44,12 @@ faq:
     Premium or Power Apps Premium. A SharePoint version of the pattern runs on standard
     connectors.
 publisher_disclosure: Both publications are edited by Marcel Lehmann.
+animation:
+  video: /assets/img/animations/d855eae2da6a4f161d5cf292-en.mp4
+  poster: /assets/img/animations/d855eae2da6a4f161d5cf292-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A Dataverse row uses a Yes/No column as an on demand trigger: add the column, filter the modified row trigger to Yes, run the flow logic in a Scope, then reset the column to No."
 ---
 
 ## TL;DR

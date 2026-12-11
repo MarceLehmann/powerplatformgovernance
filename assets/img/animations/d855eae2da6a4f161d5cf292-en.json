@@ -1,0 +1,55 @@
+{
+ "title": "Use a Yes/No column to run a flow",
+ "subtitle": "Set the flag to Yes, run on that change only, then reset it to No.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "table",
+   "productLabel": "Dataverse",
+   "title": "Add a Yes/No trigger column",
+   "actions": [
+    "Yes/No column",
+    "Start Flow",
+    "default No"
+   ],
+   "evidence": "Add a Yes/No column such as Start Flow, default No."
+  },
+  {
+   "product": "powerautomate",
+   "icon": "filter",
+   "productLabel": "Power Automate",
+   "title": "Filter the trigger to Yes only",
+   "actions": [
+    "modified-row trigger",
+    "only that column",
+    "startflow eq true"
+   ],
+   "evidence": "Trigger the flow on the Dataverse modified-row trigger with only that column selected and filter rows to startflow eq true."
+  },
+  {
+   "product": "powerautomate",
+   "icon": "play",
+   "productLabel": "Power Automate",
+   "title": "Run the flow logic in a Scope",
+   "actions": [
+    "Scope"
+   ],
+   "evidence": "The flow runs its logic in a Scope"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "check",
+   "productLabel": "Power Automate",
+   "title": "Reset the flag to No",
+   "actions": [
+    "set it back to No",
+    "failure-path update"
+   ],
+   "evidence": "then sets the column back to No, with a failure-path update doing the same."
+  }
+ ],
+ "punchline": [
+  "No reset loop",
+  "Ready for next request"
+ ]
+}

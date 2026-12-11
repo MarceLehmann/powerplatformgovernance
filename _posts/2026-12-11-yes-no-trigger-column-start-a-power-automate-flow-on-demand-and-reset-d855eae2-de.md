@@ -44,6 +44,12 @@ faq:
     Automate Premium oder Power Apps Premium. Die Variante über SharePoint läuft mit
     Standard-Connectors.
 publisher_disclosure: Beide Publikationen werden von Marcel Lehmann herausgegeben.
+animation:
+  video: /assets/img/animations/d855eae2da6a4f161d5cf292-de.mp4
+  poster: /assets/img/animations/d855eae2da6a4f161d5cf292-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Eine Dataverse-Zeile nutzt eine Ja/Nein-Spalte als gezielten Trigger: Spalte anlegen, den Trigger fuer geaenderte Zeilen auf Ja filtern, die Flow-Logik in einem Scope ausfuehren und danach die Spalte auf Nein zuruecksetzen."
 ---
 
 ## TL;DR

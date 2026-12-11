@@ -1525,5 +1525,16 @@
     "gif": false,
     "reason": "The post is a governance summary with examples and advice, not a single explicit 3 to 5 stage procedure stated in order.",
     "at": "2026-12-11"
+  },
+  "d855eae2da6a4f161d5cf292": {
+    "gif": true,
+    "reason": "The post gives a clear 4 stage procedure: add a Yes/No column, configure the filtered Dataverse trigger, run logic in a Scope, then reset the flag to No.",
+    "at": "2026-12-11",
+    "evidence": [
+      "Add a Yes/No column such as Start Flow, default No.",
+      "Trigger the flow on the Dataverse modified-row trigger with only that column selected and filter rows to startflow eq true.",
+      "The flow runs its logic in a Scope",
+      "then sets the column back to No, with a failure-path update doing the same."
+    ]
   }
 }

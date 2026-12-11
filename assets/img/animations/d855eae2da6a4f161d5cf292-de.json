@@ -1,0 +1,51 @@
+{
+ "title": "Ja/Nein-Spalte startet einen Flow",
+ "subtitle": "Flagge auf Ja setzen, nur diese Aenderung ausfuehren, dann auf Nein zuruecksetzen.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "table",
+   "productLabel": "Dataverse",
+   "title": "Ja/Nein-Triggerspalte anlegen",
+   "actions": [
+    "Ja/Nein-Spalte",
+    "Start Flow",
+    "Standard Nein"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "filter",
+   "productLabel": "Power Automate",
+   "title": "Trigger nur auf Ja filtern",
+   "actions": [
+    "modified-row trigger",
+    "nur diese Spalte",
+    "startflow eq true"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "play",
+   "productLabel": "Power Automate",
+   "title": "Flow-Logik im Scope ausfuehren",
+   "actions": [
+    "Scope"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "check",
+   "productLabel": "Power Automate",
+   "title": "Flagge auf Nein zuruecksetzen",
+   "actions": [
+    "auf No zuruecksetzen",
+    "Update im Fehlerpfad"
+   ]
+  }
+ ],
+ "punchline": [
+  "Keine Reset-Schleife",
+  "Bereit fuer naechste Anfrage"
+ ]
+}
