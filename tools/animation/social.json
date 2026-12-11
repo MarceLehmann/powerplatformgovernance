@@ -1398,5 +1398,14 @@
     "text": "Seven real AI projects on Power Platform: what broke, what they cost, who owns them\n\nSeven AI projects on Power Automate, AI Builder and Copilot Studio all reached production, each hitting a wall with data, process or people, not the model. A study advice agent cost 27 euros per run by pulling a whole Dynamics dataset into memory; a Dataverse table for the selection cut it to 27 cents. Licenses were rarely the problem, unpredictable credits were.\n\nSource: Karlex\n\nFull summary: https://powerplatformgovernance.com/en/posts/seven-real-ai-projects-on-power-platform-what-broke-what-they-cost-42a8d24f/\n\n#PowerPlatformGovernanceDaily #CopilotStudio #PowerAutomate",
     "bufferPostId": "6b1b9e68623bb28540510dee",
     "dueAt": "2026-12-11T14:00:00.000Z"
+  },
+  "d855eae2da6a4f161d5cf292": {
+    "status": "queued",
+    "day": "2026-12-11",
+    "kind": "video",
+    "title": "Yes/No trigger column: start a Power Automate flow on demand and reset the flag",
+    "text": "Yes/No trigger column: start a Power Automate flow on demand and reset the flag\n\nAdd a Yes/No column such as Start Flow, default No. Trigger the flow on the Dataverse modified-row trigger with only that column selected and filter rows to startflow eq true. The flow runs its logic in a Scope, then sets the column back to No, with a failure-path update doing the same. Filtering to Yes prevents the reset from looping the flow.\n\nSource: PowerPlatformTip\n\nFull summary: https://powerplatformgovernance.com/en/posts/yes-no-trigger-column-start-a-power-automate-flow-on-demand-and-reset-d855eae2/\n\n#PowerPlatformGovernanceDaily #PowerAutomate #Dataverse",
+    "bufferPostId": "6b1c44baa005c256b608ae40",
+    "dueAt": "2026-12-12T08:00:00.000Z"
   }
 }
