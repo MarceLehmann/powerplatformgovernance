@@ -1536,5 +1536,15 @@
       "The flow runs its logic in a Scope",
       "then sets the column back to No, with a failure-path update doing the same."
     ]
+  },
+  "b0cf5ec6877281304961ec02": {
+    "gif": false,
+    "reason": "The post gives governance advice and FAQs, but it does not state one concrete 3 to 5 stage procedure that can be shown without inventing steps.",
+    "at": "2026-12-12"
+  },
+  "b22c1aa0466323a4ede9621a": {
+    "gif": false,
+    "reason": "The post describes a validation flow, but the named sequence has six stages, which exceeds the 3 to 5 stage limit.",
+    "at": "2026-12-12"
   }
 }
