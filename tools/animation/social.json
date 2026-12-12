@@ -1419,5 +1419,14 @@
     "day": "2026-12-11",
     "title": "Copilot Studio dev environments: pick, provision and validate before you build",
     "expiredAt": "2026-12-12"
+  },
+  "8111bf503688d686214a5a62": {
+    "status": "queued",
+    "day": "2026-12-12",
+    "kind": "video",
+    "title": "Dynamics 365 Knowledge Article Review, Approval and Publishing Workflows Explained",
+    "text": "Dynamics 365 Knowledge Article Review, Approval and Publishing Workflows Explained\n\nDynamics 365 Customer Service moves knowledge articles through Draft, Review, Approved, Published and Expired stages using a Business Process Flow on the Dataverse KnowledgeArticle table. Reviewers verify accuracy and compliance, Power Automate can start approvals on a Needs Review status change, and publishing requires Publish and Update privileges, since a Business Process Flow never replaces server-side authorization.\n\nSource: Softchief Technologies\n\nFull summary: https://powerplatformgovernance.com/en/posts/dynamics-365-knowledge-article-review-approval-and-publishing-8111bf50/\n\n#PowerPlatformGovernanceDaily #Dataverse #PowerAutomate",
+    "bufferPostId": "6b1d966a669944ad5fede88f",
+    "dueAt": "2026-12-13T08:00:00.000Z"
   }
 }
