@@ -1,0 +1,59 @@
+{
+ "title": "Lebenszyklus von Wissensartikeln",
+ "subtitle": "So laufen Artikel durch Pruefung, Freigabe und Veroeffentlichung.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "doc",
+   "productLabel": "Dataverse",
+   "title": "Start in Draft",
+   "actions": [
+    "KnowledgeArticle-Tabelle",
+    "Geschaeftsprozessfluss"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "search",
+   "productLabel": "Dataverse",
+   "title": "In Review senden",
+   "actions": [
+    "Needs Review",
+    "Statusgrund"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Freigabe ausfuehren",
+   "actions": [
+    "Knowledge Article table",
+    "Needs Review"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "key",
+   "productLabel": "Admin",
+   "title": "Mit noetigen Rechten publizieren",
+   "actions": [
+    "Publish",
+    "Update"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "check",
+   "productLabel": "Dataverse",
+   "title": "Published, dann Expired",
+   "actions": [
+    "Published",
+    "Expired"
+   ]
+  }
+ ],
+ "punchline": [
+  "Serverseitige Autorisierung"
+ ]
+}

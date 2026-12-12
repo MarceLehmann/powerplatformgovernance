@@ -44,6 +44,12 @@ faq:
   answer: No, KBArticle, KBArticleTemplate and KBArticleComment are deprecated. Build
     on the KnowledgeArticle table, which supports versions, translations and the full
     article lifecycle.
+animation:
+  video: /assets/img/animations/8111bf503688d686214a5a62-en.mp4
+  poster: /assets/img/animations/8111bf503688d686214a5a62-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A five step flow shows a knowledge article moving through Draft, Review, Approved, Published and Expired in Dynamics 365 Customer Service."
 ---
 
 ## TL;DR

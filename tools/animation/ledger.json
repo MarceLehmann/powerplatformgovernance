@@ -1546,5 +1546,17 @@
     "gif": false,
     "reason": "The post describes a validation flow, but the named sequence has six stages, which exceeds the 3 to 5 stage limit.",
     "at": "2026-12-12"
+  },
+  "8111bf503688d686214a5a62": {
+    "gif": true,
+    "reason": "The post describes a concrete 5 stage lifecycle for knowledge articles from Draft to Expired.",
+    "at": "2026-12-12",
+    "evidence": [
+      "moves knowledge articles through Draft, Review, Approved, Published and Expired stages",
+      "Power Automate can start approvals on a Needs Review status change",
+      "The When a row is added, modified or deleted trigger on the Knowledge Article table, filtered so it fires only when the status reason changes to Needs Review.",
+      "publishing requires Publish and Update privileges",
+      "moves knowledge articles through Draft, Review, Approved, Published and Expired stages"
+    ]
   }
 }

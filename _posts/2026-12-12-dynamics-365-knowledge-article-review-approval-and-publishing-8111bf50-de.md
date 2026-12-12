@@ -45,6 +45,12 @@ faq:
   answer: Nein, KBArticle, KBArticleTemplate und KBArticleComment sind veraltet. Bauen
     Sie auf der Tabelle KnowledgeArticle auf, die Versionen, Übersetzungen und den
     ganzen Lebenszyklus unterstützt.
+animation:
+  video: /assets/img/animations/8111bf503688d686214a5a62-de.mp4
+  poster: /assets/img/animations/8111bf503688d686214a5a62-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ein Ablauf mit fuenf Schritten zeigt, wie ein Wissensartikel in Dynamics 365 Customer Service durch Draft, Review, Approved, Published und Expired laeuft."
 ---
 
 ## TL;DR

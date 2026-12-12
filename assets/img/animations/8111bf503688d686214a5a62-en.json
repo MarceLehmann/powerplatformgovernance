@@ -1,0 +1,64 @@
+{
+ "title": "Knowledge article lifecycle",
+ "subtitle": "Track how articles move through review, approval and publishing stages.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "doc",
+   "productLabel": "Dataverse",
+   "title": "Start in Draft",
+   "actions": [
+    "KnowledgeArticle table",
+    "Business Process Flow"
+   ],
+   "evidence": "moves knowledge articles through Draft, Review, Approved, Published and Expired stages"
+  },
+  {
+   "product": "dataverse",
+   "icon": "search",
+   "productLabel": "Dataverse",
+   "title": "Send to Review",
+   "actions": [
+    "Needs Review",
+    "status reason"
+   ],
+   "evidence": "Power Automate can start approvals on a Needs Review status change"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Run approval",
+   "actions": [
+    "Knowledge Article table",
+    "Needs Review"
+   ],
+   "evidence": "The When a row is added, modified or deleted trigger on the Knowledge Article table, filtered so it fires only when the status reason changes to Needs Review."
+  },
+  {
+   "product": "admin",
+   "icon": "key",
+   "productLabel": "Admin",
+   "title": "Publish with required privileges",
+   "actions": [
+    "Publish",
+    "Update"
+   ],
+   "evidence": "publishing requires Publish and Update privileges"
+  },
+  {
+   "product": "dataverse",
+   "icon": "check",
+   "productLabel": "Dataverse",
+   "title": "Reach Published then Expired",
+   "actions": [
+    "Published",
+    "Expired"
+   ],
+   "evidence": "moves knowledge articles through Draft, Review, Approved, Published and Expired stages"
+  }
+ ],
+ "punchline": [
+  "Server side auth still applies"
+ ]
+}
