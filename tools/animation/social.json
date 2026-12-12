@@ -1407,5 +1407,17 @@
     "text": "Yes/No trigger column: start a Power Automate flow on demand and reset the flag\n\nAdd a Yes/No column such as Start Flow, default No. Trigger the flow on the Dataverse modified-row trigger with only that column selected and filter rows to startflow eq true. The flow runs its logic in a Scope, then sets the column back to No, with a failure-path update doing the same. Filtering to Yes prevents the reset from looping the flow.\n\nSource: PowerPlatformTip\n\nFull summary: https://powerplatformgovernance.com/en/posts/yes-no-trigger-column-start-a-power-automate-flow-on-demand-and-reset-d855eae2/\n\n#PowerPlatformGovernanceDaily #PowerAutomate #Dataverse",
     "bufferPostId": "6b1c44baa005c256b608ae40",
     "dueAt": "2026-12-12T08:00:00.000Z"
+  },
+  "b0cf5ec6877281304961ec02": {
+    "status": "expired",
+    "day": "2026-12-11",
+    "title": "Can AI answer from SharePoint lists? Why live reads with user identity beat copied indexes",
+    "expiredAt": "2026-12-12"
+  },
+  "b22c1aa0466323a4ede9621a": {
+    "status": "expired",
+    "day": "2026-12-11",
+    "title": "Copilot Studio dev environments: pick, provision and validate before you build",
+    "expiredAt": "2026-12-12"
   }
 }
