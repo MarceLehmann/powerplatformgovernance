@@ -1,0 +1,26 @@
+/* Message Center: Liste und Detailseite. Schlicht, an das Chirpy-Theme angelehnt, keine Verlaeufe, keine Kacheln. */
+.mc-filters { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; align-items: end; margin: 1rem 0 1.5rem; }
+.mc-filters[hidden] { display: none; }
+.mc-filters label { display: flex; flex-direction: column; font-size: .85rem; color: var(--text-muted-color); gap: .2rem; }
+.mc-filters select { min-width: 10rem; padding: .3rem .5rem; border: 1px solid var(--main-border-color); border-radius: .25rem; background: var(--card-bg); color: var(--text-color); }
+.mc-filters .mc-check { flex-direction: row; align-items: center; gap: .4rem; }
+.mc-count { font-size: .85rem; color: var(--text-muted-color); }
+.mc-h { margin-top: 2rem; }
+.mc-list { list-style: none; margin: 0; padding: 0; }
+.mc-row { display: grid; grid-template-columns: 8.5rem 1fr; gap: 0 1rem; padding: .9rem 0 .9rem .9rem; border-top: 1px solid var(--main-border-color); border-left: 3px solid transparent; }
+.mc-row[hidden] { display: none; }
+.mc-row.mc-imp-hoch { border-left-color: #b3261e; }
+.mc-row.mc-imp-mittel { border-left-color: #b26a00; }
+.mc-when { font-size: .85rem; color: var(--text-muted-color); }
+.mc-when .mc-label { display: block; font-size: .75rem; }
+.mc-title { font-weight: 600; font-size: 1.05rem; }
+.mc-meta { font-size: .8rem; color: var(--text-muted-color); margin-top: .15rem; }
+.mc-what { margin: .35rem 0 0; font-size: .92rem; }
+.mc-imp { font-weight: 600; }
+.mc-imp-hoch.mc-imp, .mc-meta .mc-imp-hoch { color: #b3261e; }
+.mc-imp-mittel.mc-imp, .mc-meta .mc-imp-mittel { color: #8a5300; }
+.mc-facts { display: flex; flex-wrap: wrap; gap: .5rem 2rem; margin: 1rem 0 0; }
+.mc-facts dt { font-size: .75rem; font-weight: 400; color: var(--text-muted-color); }
+.mc-facts dd { margin: 0; font-weight: 600; }
+.mc-note { font-size: .85rem; color: var(--text-muted-color); margin-top: 1.5rem; }
+@media (max-width: 600px) { .mc-row { grid-template-columns: 1fr; } .mc-when { margin-bottom: .2rem; } }

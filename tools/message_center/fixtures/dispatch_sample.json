@@ -1,0 +1,105 @@
+{
+ "event_type": "message-center-publication",
+ "client_payload": {
+  "schema": 1,
+  "run_id": "fixture-0001",
+  "items": [
+   {
+    "id": "MC1518036",
+    "source": "message-center",
+    "source_url": "https://admin.microsoft.com/AdminPortal/home#/MessageCenter/:/messages/MC1518036",
+    "title_original": "Microsoft Copilot - Admin controls to manage Business Applications in Work IQ",
+    "products": [
+     "Microsoft Copilot (Power Platform)"
+    ],
+    "category": "stayInformed",
+    "tags": [
+     "New feature"
+    ],
+    "start_date": "2026-10-20",
+    "last_modified": "2026-10-20T23:03:58.673Z",
+    "action_required_by": null,
+    "importance": "niedrig",
+    "review": {
+     "model": "gpt-62-astra",
+     "passed": true,
+     "notes": ""
+    },
+    "title_de": "Work IQ: Public Preview der Admin-Einstellungen für Business Applications",
+    "title_en": "Work IQ admin settings for Business Applications enter public preview",
+    "who_de": "Die Meldung betrifft AI-Admins, Platform- und Environment-Admins sowie Maker.",
+    "who_en": "This update affects AI admins, platform and environment admins, and makers.",
+    "what_de": "Die Public Preview startet bis zum 17. November 2026 und ermöglicht Work IQ, Daten aus Business Applications neben Microsoft-365-Produktivitätsdaten für AI-Funktionen zu nutzen. AI-Admins steuern die Verfügbarkeit für Copilot und über Work IQ MCP, Platform- und Environment-Admins wählen die Environments, und Maker legen fest, welche Apps und Daten darin teilnehmen. Bestehende Berechtigungen bleiben unverändert.",
+    "what_en": "By November 17, 2026, the public preview will let Work IQ use Business Applications data alongside Microsoft 365 productivity data in AI experiences. AI admins control availability in Copilot and through Work IQ MCP, platform and environment admins select environments, and makers choose which apps and data to include within them. Existing permissions stay unchanged.",
+    "how_de": "Du musst nicht sofort handeln. Prüfe die bestehenden Berechtigungen für Daten aus Business Applications und kläre, welche AI-Funktionen darauf zugreifen sollen. Wähle bei Bedarf die passenden Environments im Power Platform admin center aus und stimme mit den Makern ab, welche Apps und Daten einbezogen werden sollen.",
+    "how_en": "No immediate action is required. Review current permissions for Business Applications data and decide which AI experiences should have access. If needed, select environments in the Power Platform admin center and agree with makers on which apps and data to include.",
+    "importance_reason_de": "Die Meldung dient zur Information über die Public Preview und erfordert keine sofortige Aktion.",
+    "importance_reason_en": "This notice is for awareness of the public preview and does not require immediate action."
+   },
+   {
+    "id": "MC1515917",
+    "source": "message-center",
+    "source_url": "https://admin.microsoft.com/AdminPortal/home#/MessageCenter/:/messages/MC1515917",
+    "title_original": "Database Hub in Fabric: Default enablement and admin opt-out",
+    "products": [
+     "Power BI"
+    ],
+    "category": "planForChange",
+    "tags": [
+     "Feature update",
+     "Admin impact"
+    ],
+    "start_date": "2026-10-19",
+    "last_modified": "2026-10-19T23:09:25.463Z",
+    "action_required_by": "2026-11-17",
+    "importance": "mittel",
+    "review": {
+     "model": "gpt-62-astra",
+     "passed": true,
+     "notes": ""
+    },
+    "title_de": "Fabric aktiviert Database Hub standardmässig",
+    "title_en": "Fabric will turn on Database Hub by default",
+    "who_de": "Betroffen sind Fabric Tenant-Admins sowie Datenbankteams und andere Nutzer mit Zugriff auf unterstützte Datenbankressourcen.",
+    "who_en": "This affects Fabric tenant admins, database teams, and other users with access to supported database resources.",
+    "what_de": "Microsoft aktiviert Database Hub in Fabric am 17. November 2026 standardmässig. Berechtigte Nutzer können dort unterstützte Datenbanken und verfügbare Erkenntnisse einsehen. Die Aktivierung verschiebt oder verändert keine Datenbanken und vergibt keine zusätzlichen Berechtigungen.",
+    "what_en": "Microsoft will turn on Database Hub in Fabric by default on November 17, 2026. Users can see supported databases and available findings within their existing permissions. The change does not move or modify databases or grant new permissions.",
+    "how_de": "Wenn Database Hub verfügbar sein soll, musst du nichts tun. Falls nicht, suche nach der Aktivierung am 17. November 2026 im Fabric Admin Portal unter «Tenant settings» nach «Database Hub» und deaktiviere die Einstellung. Du kannst anhand der Dokumentation prüfen, ob die Funktion zu deinen Governance- und Betriebsanforderungen passt.",
+    "how_en": "No action is needed if you want Database Hub available. If not, wait until it turns on on November 17, 2026, then open Tenant settings in the Fabric admin portal, search for Database Hub, and turn it off. You can also use the documentation to check whether it meets your governance and operational needs.",
+    "importance_reason_de": "Plane die automatische Aktivierung ein, damit du bei Bedarf die Einstellung danach deaktivieren kannst.",
+    "importance_reason_en": "Plan for the default rollout so you can turn off the setting afterward if needed."
+   },
+   {
+    "id": "LEARN-deprecation-of-data-export-preview",
+    "source": "learn",
+    "source_url": "https://learn.microsoft.com/en-us/power-platform/important-changes-coming#deprecation-of-data-export-preview",
+    "title_original": "Deprecation of data export (preview)",
+    "products": [
+     "Power Platform"
+    ],
+    "tags": [
+     "Retirement"
+    ],
+    "start_date": "2026-11-23",
+    "last_modified": "2026-11-23T16:38:45Z",
+    "action_required_by": "2026-12-01",
+    "importance": "hoch",
+    "review": {
+     "model": "gpt-62-astra",
+     "passed": true,
+     "notes": ""
+    },
+    "title_de": "Inventory-Export der Power Platform endet",
+    "title_en": "Power Platform inventory export is ending",
+    "who_de": "Betroffen bist du als Power-Platform-Admin, wenn du Inventory-Daten über Data Export (Preview) exportierst.",
+    "who_en": "This affects Power Platform admins who use the preview export for inventory.",
+    "what_de": "Microsoft stellt Data Export (Preview) im Power Platform Admin Center schrittweise ein. Nach dem 1. Dezember 2026 endet der Export von Inventory-Daten, bereits exportierte Daten bleiben im Data Lake. Usage- und Environment-Exporte laufen vorerst weiter und werden später mit Vorankündigung eingestellt.",
+    "what_en": "Microsoft is retiring the admin center's preview export feature in stages. Inventory exports stop after December 1, 2026, but existing exports stay in the data lake. Usage and environment exports continue for now, and Microsoft will give notice before retiring them.",
+    "how_de": "Vergleiche Data Export mit der Power Platform Inventory API, bevor du migrierst. Wechsle bis zum 1. Dezember 2026 zur API, wenn du weiterhin Inventory-Daten beziehen willst.",
+    "how_en": "Compare the preview export with the Power Platform inventory API before migrating. Switch to the API by December 1, 2026, if you still need inventory data.",
+    "importance_reason_de": "Wechsle fristgerecht zur API, damit du nach der Abschaltung weiterhin Inventory-Daten erhältst.",
+    "importance_reason_en": "Switch by the deadline to keep receiving inventory data after the export ends."
+   }
+  ]
+ }
+}

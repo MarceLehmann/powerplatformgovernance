@@ -1,0 +1,250 @@
+{
+ "MC1385583": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "1f68dbab424e8fd7",
+  "last_modified": "2026-12-02T19:17:45.41Z",
+  "reason": "Review durchgefallen: «The update leaves all existing labels and retention settings unchanged» ist zu weit gefasst. Die Quelle sagt «Existing retention labels and retention settings are not changed». Die Aussage gilt für bestehende Retention Labels, nicht für Labels jeder Art. Die deutsche Fassung grenzt dies korrekt ein.",
+  "title_original": "(Updated) Microsoft Purview | Data Lifecycle Management - Power Automate integration with records management"
+ },
+ "MC1444064": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "3cc6897e05331aee",
+  "last_modified": "2026-08-13T01:20:13.337Z",
+  "reason": "Prüfung im Code: what_en enthält acht oder mehr Wörter in Folge aus der Quelle",
+  "title_original": "Introduction of Macro Region Geography-Based Environment Provisioning"
+ },
+ "MC1458282": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "fe538900645a5186",
+  "last_modified": "2026-08-24T23:15:51.443Z",
+  "reason": "Review durchgefallen: «Prüfe, ob du den monatlichen Credit-Verbrauch begrenzen willst» und «Check whether you want to cap monthly credit use» fügen einen Prüfschritt hinzu. Die Quelle beschreibt nur die Wirkung der Option («Disabling it will limit the credits an environment can use each month») und stellt klar: «no action is required».",
+  "title_original": "Power Platform admin center - Cost controls - Draw from tenant credit pool"
+ },
+ "MC1483492": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "857f5f4e3a08afbb",
+  "last_modified": "2026-09-30T16:13:21.733Z",
+  "reason": "Prüfung im Code: what_en enthält acht oder mehr Wörter in Folge aus der Quelle",
+  "title_original": "Business Skills in Work IQ - Default On"
+ },
+ "MC1505609": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "230247347be70150",
+  "last_modified": "2026-12-09T22:20:41.237Z",
+  "reason": "Review durchgefallen: «vibe.powerapps.com» in who_de und who_en ist eine Domain. Die Quelle nennt das Angebot auch «Power Apps Vibe». Diese Bezeichnung erfüllt die Vorgabe ohne Domain.; «Seit dem 30. November 2026 lassen sich bestehende Apps […] nicht mehr bearbeiten» und «November 30, 2026 was the last day to edit apps» sagen nicht dasselbe. Die Quelle sagt «Editing […] ended on November 30, 2026», ohne anzugeben, ab wann an diesem Tag die Bearbeitung gesperrt war.; «Ermittle betroffene Apps» und «List the affected apps» ändern den empfohlenen Ermittlungsschritt. Die Quelle nennt «Identify ma",
+  "title_original": "(Updated) Microsoft 365 Copilot and Power Apps: Retirement of App Builder agent and vibe.powerapps.com"
+ },
+ "MC1511056": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "6a77b005d89eabdf",
+  "last_modified": "2026-10-16T20:04:45.23Z",
+  "reason": "Prüfung im Code: how_en enthält acht oder mehr Wörter in Folge aus der Quelle",
+  "title_original": "Microsoft Copilot Studio – Teams app retirement"
+ },
+ "MC1515841": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "338582a492532b65",
+  "last_modified": "2026-10-20T18:42:26.597Z",
+  "reason": "Review durchgefallen: «prüfe, ob du für die Ausgabe mehrere Zeilen brauchst» und «check whether its output needs more than one line» ergänzen einen Prüfschritt, den die Quelle nicht empfiehlt. Sie nennt mehrzeiligen Text nur «as an output option» und stellt klar: «no action is required».",
+  "title_original": "Dataverse - Prompt columns support multiple lines of text output"
+ },
+ "MC1532426": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "b69860ac8fdfc069",
+  "last_modified": "2026-10-31T04:03:57.347Z",
+  "reason": "Prüfung im Code: what_en enthält acht oder mehr Wörter in Folge aus der Quelle",
+  "title_original": "Power Apps - Information regarding the retirement for the Proactive control rename feature in canvas apps"
+ },
+ "MC1535633": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "4eecc6a97764d55d",
+  "last_modified": "2026-11-02T17:35:21.697Z",
+  "reason": "Prüfung im Code: what_en enthält acht oder mehr Wörter in Folge aus der Quelle",
+  "title_original": "Power Pages - Power Pages version 9.8.10.xx Production Release"
+ },
+ "MC1535676": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "9566f2885f629d8c",
+  "last_modified": "2026-11-02T18:10:25.183Z",
+  "reason": "Prüfung im Code: how_en enthält acht oder mehr Wörter in Folge aus der Quelle",
+  "title_original": "Power Pages - Power Pages version 9.8.10.xx Non Production Release"
+ },
+ "MC1536059": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "87c5cd9bdddddf5f",
+  "last_modified": "2026-11-03T00:12:45.553Z",
+  "reason": "Review durchgefallen: «Betroffen sind Admins» und «This affects Dynamics 365 Contact Center admins» verengen die Zielgruppe. Unter «Who is affected» nennt die Quelle Organisationen: «Organizations using or planning to use Conversation Orchestration in Dynamics 365 Contact center».; «Prüfe, ob die neuen Routing-Regeln zu deinen Queues passen» und «Check whether the new routing rules fit your queues» ergänzen einen Prüfschritt für Bestandskunden, den die Quelle nicht empfiehlt. Dort steht: «Existing customers using Conversation Orchestration can continue using their existing configurations witho",
+  "title_original": "Microsoft 365 Copilot: Conversation orchestration expands routing and overflow capabilities"
+ },
+ "MC1536101": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "4b9b238eef9f3049",
+  "last_modified": "2026-11-03T01:03:19.647Z",
+  "reason": "Prüfung im Code: how_en enthält acht oder mehr Wörter in Folge aus der Quelle",
+  "title_original": "Power Platform - Newer GPT models replace Anthropic, Grok, and earlier GPT models"
+ },
+ "MC1536836": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "4ebfc68c8ba15ce6",
+  "last_modified": "2026-11-03T14:28:34.32Z",
+  "reason": "Review durchgefallen: «Prüfe die Einstellung vor dem 15. November 2026» und «Check the setting before November 15, 2026» stellen den Termin als Prüffrist dar. Die Quelle nennt ihn nur als Beginn der Durchsetzung: «Beginning on November 15, 2026, we are enforcing the existing […] setting». Das Feld action_required_by ist leer.",
+  "title_original": "Dynamics 365 apps and Power Platform – Enable cross-region data movement"
+ },
+ "MC1538998": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "6016a984e3afd167",
+  "last_modified": "2026-11-05T00:07:36.897Z",
+  "reason": "Prüfung im Code: what_en enthält acht oder mehr Wörter in Folge aus der Quelle",
+  "title_original": "Power Platform - Copilot Studio agent metrics and alerts"
+ },
+ "MC1551122": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "079ee220853fa355",
+  "last_modified": "2026-11-20T07:22:33.85Z",
+  "reason": "Prüfung im Code: who_en enthält acht oder mehr Wörter in Folge aus der Quelle",
+  "title_original": "Power Platform - Information regarding the end of support for SharePoint temporary authentication URLs"
+ },
+ "MC1557570": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "ec345be25b65af36",
+  "last_modified": "2026-11-17T17:13:12.383Z",
+  "reason": "Prüfung im Code: what_en enthält acht oder mehr Wörter in Folge aus der Quelle",
+  "title_original": "Dynamics 365 Contact Center - Set wait times as short as 5 seconds in Orchestration playbooks"
+ },
+ "MC1557671": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "a48237608cf3af95",
+  "last_modified": "2026-11-17T17:47:02.367Z",
+  "reason": "Prüfung im Code: how_en enthält acht oder mehr Wörter in Folge aus der Quelle",
+  "title_original": "Dynamics 365 Apps - Upgrade in-queue overflow to Conversation orchestration"
+ },
+ "MC1558817": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "238426409f7580aa",
+  "last_modified": "2026-11-18T08:47:11.663Z",
+  "reason": "Prüfung im Code: what_en enthält acht oder mehr Wörter in Folge aus der Quelle",
+  "title_original": "Dataverse - Dataverse Data Available in Agent Builder Declarative Agents"
+ },
+ "MC1560402": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "5f23cf7455f0186b",
+  "last_modified": "2026-11-19T13:39:17.99Z",
+  "reason": "Review durchgefallen: «Verzweigungen nach Kategorie, Outputs und die automatische Kategorie ‹Other› bleiben unverändert» und «Branching by category, outputs, and the automatic Other category are unchanged» gehen über die Quelle hinaus. Sie sagt nur, dass diese Funktionen weiterhin funktionieren («will continue to work»). Unverändertes Verhalten sagt sie nur für bestehende Classify-Nodes zu («will retain their current model and behavior»).",
+  "title_original": "Copilot Studio – Use the Decision model in the Classify node in Workflows"
+ },
+ "MC1560499": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "7b910827e8341a85",
+  "last_modified": "2026-11-19T15:15:39.533Z",
+  "reason": "Review durchgefallen: Der Schritt «prüfen, ob sie ins geplante Wartungsfenster fallen» ist nicht belegt. Die Quelle nennt mögliche Störungen, verlangt aber keine Prüfung: «This message is for awareness and no action is required.» Zudem macht «check whether they occurred» aus dem optionalen «kannst du prüfen» eine Aufforderung.; «Betroffen sind Dataverse-Admins und Personen, die Dataverse nutzen» nennt keine regionale Einschränkung. Die Quelle begrenzt das Update auf «your Microsoft Dataverse environment hosted in CHE» und nennt «users» als möglicherweise Betroffene, nicht Admins als gesonderte",
+  "title_original": "Microsoft Dataverse – Service Update 9.2.26113.00000 for CHE"
+ },
+ "MC1560996": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "6c5592d89a65709d",
+  "last_modified": "2026-11-20T01:57:14.003Z",
+  "reason": "Review durchgefallen: «Jeder Agent erhält eine eigene Security Role» und «Each agent gets a dedicated security role» machen aus einer Möglichkeit eine Zusage. Laut Quelle können Agents «with dedicated, least-privileged security roles based on their intended capabilities» bereitgestellt werden. Sie sagt nicht, dass jeder Agent eine eigene Rolle erhält.",
+  "title_original": "Copilot Studio - Create Dataverse agent users with Microsoft Entra agent 's user account"
+ },
+ "MC1566261": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "7bfa5a3976d57acb",
+  "last_modified": "2026-12-11T17:31:49.02Z",
+  "reason": "Review durchgefallen: «Filter by harness and model» nennt einen konkreten Filterschritt. Die Quelle sagt nur «Review your agents by harness and model» und belegt keine Filterfunktion. Die deutsche Fassung «Prüfe … welche Agents GPT Chat Latest nutzen» nennt diesen Schritt ebenfalls nicht.",
+  "title_original": "Upcoming GPT Chat Latest update, and GPT-6 Luna is now available for a more flexible upgrade cadence."
+ },
+ "MC1568574": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "5a1b1f6676b6a62b",
+  "last_modified": "2026-11-25T21:05:20.567Z",
+  "reason": "Review durchgefallen: Die Zielgruppe «Power Platform Admins» / «Power Platform admins» ist nicht belegt. Die Quelle nennt die betroffenen Umgebungen und bittet um Kommunikation mit «your users utilizing Power Platform applications and features», nennt aber keine bestimmte Adminrolle.",
+  "title_original": "Power Platform - Planned maintenance"
+ },
+ "MC1572205": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "2b5c778048029517",
+  "last_modified": "2026-11-28T22:15:38.307Z",
+  "reason": "Review durchgefallen: «Die Meldung betrifft Dataverse Admins und Nutzer» grenzt den betroffenen Kreis nicht auf CHE ein. Die Quelle bezieht das Update ausdrücklich auf «your Microsoft Dataverse environment hosted in CHE». Die Einschränkung fehlt auch in der englischen Fassung.; «Du kannst prüfen, ob sie im geplanten Wartungsfenster aufgetreten sind» und «you can check whether they happened during the scheduled maintenance window» ergänzen einen Prüfschritt. Die Quelle nennt SQL-Fehler und Weiterleitungen als mögliche Auswirkungen, empfiehlt aber keine Prüfung: «This message is for awareness an",
+  "title_original": "Microsoft Dataverse – Service Update 9.2.26114.00000 for CHE"
+ },
+ "MC1577303": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "d54d1caad5bb616b",
+  "last_modified": "2026-12-03T00:41:08.807Z",
+  "reason": "Review durchgefallen: Die Aussage «Betroffen sind Dataverse-Admins» bzw. «This affects Dataverse admins» unterscheidet nicht zwischen Rollenverwaltung und eigenem Lesezugriff. Zum Lesezugriff sagt die Quelle ausdrücklich: «System Administrators and System Customizers aren't affected.» Admins müssen Rollen nur dann anpassen, wenn Entwickler oder Supportmitarbeitende ohne eine dieser Rollen die Spalten benötigen.",
+  "title_original": "Microsoft Dataverse - Plug-in trace log column access update"
+ },
+ "MC1578500": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "e20631d0fd286dc0",
+  "last_modified": "2026-12-03T22:21:32.057Z",
+  "reason": "Review durchgefallen: «Die Meldung richtet sich an Power Platform Admins.» Die Quelle nennt mit «your Power Platform environment» die betroffene Umgebung, aber keine bestimmte Adminrolle als Zielgruppe.; «Falls dir ein kurzer Unterbruch aufgefallen ist, kannst du prüfen, ob er ins Wartungsfenster fiel.» Dieser optionale Prüfschritt steht auch in der englischen Kurzfassung, aber nicht in der Quelle. Dort heisst es nur: «This message is for awareness, and no action is required.»; Die Titel sagen nicht dasselbe: «Ungeplante Wartung in Power Platform» nennt die Wartung ungeplant, «Possible brief o",
+  "title_original": "Power Platform - Unplanned maintenance"
+ },
+ "MC1579699": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "9d15289bae57602d",
+  "last_modified": "2026-12-04T18:52:24.683Z",
+  "reason": "Prüfung im Code: what_en enthält acht oder mehr Wörter in Folge aus der Quelle",
+  "title_original": "Power BI MCP server endpoint tenant setting will be enabled by default"
+ },
+ "MC1586949": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "bea926d04de18eea",
+  "last_modified": "2026-12-10T22:00:32Z",
+  "reason": "Review durchgefallen: «sichere ihn vor dem 11. Januar 2027» und «preserve it elsewhere before January 11, 2027» stellen das Abschaltdatum als Handlungsfrist dar. Auch «vor der Umstellung» und «before the change» geben diese Frist vor. Die Quelle nennt den 11. Januar nur als Beginn des Funktionswegfalls («Starting January 11, 2027») und sagt «no action is required». Für den empfohlenen Wechsel zu Dokumentation, Versionsverwaltung oder Pipeline nennt sie keine Frist; action_required_by ist null.",
+  "title_original": "Power Platform - Information regarding the deprecation of cross-environment comment import and export"
+ },
+ "MC1588395": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "e7af46b81463f425",
+  "last_modified": "2026-12-11T16:33:21.423Z",
+  "reason": "Review durchgefallen: Der Geltungsbereich ist zu weit: «Betroffen sind Dataverse-Admins und Personen, die Dataverse nutzen» nennt keine Region. Die Quelle beschränkt das Update auf «your Microsoft Dataverse environment hosted in CHE» und nennt als möglicherweise Betroffene «users», nicht ausdrücklich Admins.; «Du kannst prüfen, ob sie ins geplante Wartungsfenster fallen» ist ein zusätzlicher Prüfschritt ohne Beleg. Die Quelle sagt nur: «This message is for awareness and no action is required.»; Die Bedingung im englischen how-Feld ist enger: «If users report brief SQL errors or sign-in redirec",
+  "title_original": "Microsoft Dataverse – Service Update 9.2.26121.00000 for CHE"
+ },
+ "MC1591842": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "4bea47e4a2c3d644",
+  "last_modified": "2026-12-14T13:38:44.22Z",
+  "reason": "Prüfung im Code: what_en enthält acht oder mehr Wörter in Folge aus der Quelle",
+  "title_original": "Power Pages - Power Pages version 9.8.10 Security Update"
+ },
+ "MC1592076": {
+  "at": "2026-12-14",
+  "attempts": 1,
+  "body_hash": "150857a4c40e0ebb",
+  "last_modified": "2026-12-14T17:31:46.417Z",
+  "reason": "Review durchgefallen: «Prüfe die Termine für Verlängerungen und Laufzeitangleichungen der beiden Pläne» und «Check renewal and co-termination dates for both plans» gehen zu weit. Die Quelle empfiehlt die Prüfung nur «for affected Power Apps Premium subscriptions». Mit «one or more of the affected subscriptions» bestätigt sie nicht, dass die Organisation beide Pläne nutzt.; «Der Leistungsumfang bleibt unverändert» und «plan benefits stay the same» sind weiter gefasst als die Zusage der Quelle: «No capabilities or entitlements are being removed from Power Apps Premium as part of this change.» Zu",
+  "title_original": "Power Apps - Information about a price increase for Power Apps Premium plans effective January 1, 2027"
+ }
+}

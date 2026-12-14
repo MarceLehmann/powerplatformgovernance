@@ -1,0 +1,71 @@
+{
+ "bestanden": 52,
+ "dateien": {
+  "created": 52,
+  "unchanged": 0,
+  "updated": 0
+ },
+ "datum": "2026-12-14",
+ "durchgefallen": 31,
+ "foundry": {
+  "deckel": 260,
+  "http_versuche": 260,
+  "je_deployment": {
+   "gpt-62-astra": {
+    "calls": 107,
+    "kosten_usd": 1.5259680000000002,
+    "raus": 13344,
+    "rein": 124026
+   },
+   "gpt-62-sol": {
+    "calls": 153,
+    "kosten_usd": 1.1246759999999998,
+    "raus": 59891,
+    "rein": 169160
+   }
+  },
+  "kosten_usd_geschaetzt": 2.651
+ },
+ "je_bedeutung": {
+  "hoch": 10,
+  "mittel": 17,
+  "niedrig": 25
+ },
+ "je_quelle": {
+  "learn": 1,
+  "message-center": 51
+ },
+ "learn_abschnitte": 103,
+ "learn_blame_ok": true,
+ "learn_erstimport_gefiltert": 22,
+ "mc_gefiltert": 82,
+ "mc_gesamt": 781,
+ "mc_tenants_abgerufen": {
+  "MC_KMU": 780,
+  "MC_LWS": 429
+ },
+ "nicht_verarbeitet_deckel": [
+  "LEARN-retirement-of-copilot-in-the-designer-for-cloud-flows-and-agent-flows",
+  "LEARN-retirement-of-describe-it-to-design-it-in-power-automate",
+  "LEARN-deprecation-of-cross-environment-comment-import-and-export",
+  "LEARN-deprecation-of-ai-generated-descriptions-for-model-driven-apps",
+  "LEARN-deprecation-of-ai-generated-descriptions-for-canvas-apps",
+  "LEARN-deprecation-of-formula-generation-and-power-apps-ideas-in-canvas-apps",
+  "LEARN-deprecation-of-proactive-control-rename-in-canvas-apps",
+  "LEARN-deprecation-of-copresence-in-power-apps-plans",
+  "LEARN-deprecation-of-record-level-copresence-in-model-driven-apps",
+  "LEARN-deprecation-of-microsoft-dataverse-for-teams-environments",
+  "LEARN-deprecation-of-unmanaged-developer-environments-and-the-power-apps-developer-pla",
+  "LEARN-deprecation-of-help-chatbot-in-power-automate-maker-portal",
+  "LEARN-deprecation-of-the-power-automate-mobile-app",
+  "LEARN-deprecation-of-editable-grid-and-power-apps-read-only-grid-controls",
+  "LEARN-deprecation-of-the-microsoft-power-automate-for-excel-add-in-appsource",
+  "LEARN-deprecation-of-legacy-advanced-find",
+  "LEARN-the-legacy-read-only-grid-in-model-driven-apps-is-deprecated",
+  "LEARN-low-density-headers-in-model-driven-apps-arent-supported-as-of-the-october-2021",
+  "LEARN-form-footers-in-model-driven-apps-arent-supported-as-of-the-october-2021-release",
+  "LEARN-model-driven-app-controls-deprecation-april-2021",
+  "LEARN-legacy-web-client-is-deprecated"
+ ],
+ "zu_verarbeiten": 104
+}

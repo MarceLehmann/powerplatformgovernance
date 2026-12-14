@@ -40,3 +40,6 @@ __pycache__/
 
 # Wochenvideo: erzeugte Videos und Ton-Cache gehoeren nicht ins Git
 /tools/weekly-video/out/
+
+# Python
+__pycache__/

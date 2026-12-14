@@ -1,0 +1,65 @@
+{% comment %}
+  Liste der Message-Center-Eintraege. Parameter: include.lang (de oder en).
+  Reihenfolge: zuerst Eintraege mit offener Frist (frueheste Frist zuerst), danach alle anderen nach letzter Aenderung (neueste zuerst).
+  Filter funktionieren mit assets/js/message-center.js; ohne JavaScript bleibt die volle Liste sichtbar.
+{% endcomment %}
+{% assign de = false %}{% if include.lang == 'de' %}{% assign de = true %}{% endif %}
+{% if de %}{% assign date_fmt = '%d.%m.%Y' %}{% else %}{% assign date_fmt = '%Y-%m-%d' %}{% endif %}
+{% assign today = site.time | date: '%Y-%m-%d' %}
+{% assign entries = site.message_center | where: 'lang', include.lang | sort: 'last_modified' | reverse %}
+{% assign with_deadline = entries | where_exp: 'e', 'e.action_required_by and e.action_required_by >= today' | sort: 'action_required_by' %}
+
+<link rel="stylesheet" href="{{ '/assets/css/message-center.css' | relative_url }}">
+
+<div class="mc-list-page" data-mc-today="{{ today }}">
+  <form class="mc-filters" hidden aria-label="{% if de %}Filter{% else %}Filters{% endif %}">
+    <label>{% if de %}Produkt{% else %}Product{% endif %}
+      <select name="product">
+        <option value="">{% if de %}Alle{% else %}All{% endif %}</option>
+        <option value="power-apps">Power Apps</option>
+        <option value="power-automate">Power Automate</option>
+        <option value="copilot-studio">Copilot Studio</option>
+        <option value="power-pages">Power Pages</option>
+        <option value="dataverse">Dataverse</option>
+        <option value="power-bi">Power BI</option>
+        <option value="power-platform">{% if de %}Power Platform allgemein{% else %}Power Platform general{% endif %}</option>
+        <option value="dynamics-365">Dynamics 365</option>
+      </select>
+    </label>
+    <label>{% if de %}Bedeutung{% else %}Importance{% endif %}
+      <select name="importance">
+        <option value="">{% if de %}Alle{% else %}All{% endif %}</option>
+        <option value="hoch">{% if de %}Hoch{% else %}High{% endif %}</option>
+        <option value="mittel">{% if de %}Mittel{% else %}Medium{% endif %}</option>
+        <option value="niedrig">{% if de %}Niedrig{% else %}Low{% endif %}</option>
+      </select>
+    </label>
+    <label>{% if de %}Quelle{% else %}Source{% endif %}
+      <select name="source">
+        <option value="">{% if de %}Alle{% else %}All{% endif %}</option>
+        <option value="message-center">Message Center</option>
+        <option value="learn">Microsoft Learn</option>
+      </select>
+    </label>
+    <label class="mc-check"><input type="checkbox" name="deadline"> {% if de %}Nur mit offener Frist{% else %}Open deadline only{% endif %}</label>
+    <output class="mc-count" aria-live="polite"></output>
+  </form>
+
+  {% if with_deadline.size > 0 %}
+  <h2 class="mc-h" data-mc-group>{% if de %}Offene Fristen{% else %}Open deadlines{% endif %}</h2>
+  <ol class="mc-list" data-mc-group>
+    {% for e in with_deadline %}{% include message-center-row.html e=e lang=include.lang date_fmt=date_fmt deadline=true %}{% endfor %}
+  </ol>
+  {% endif %}
+
+  <h2 class="mc-h" data-mc-group>{% if de %}Weitere Meldungen{% else %}Other messages{% endif %}</h2>
+  <ol class="mc-list" data-mc-group>
+    {% for e in entries %}
+      {% if e.action_required_by and e.action_required_by >= today %}{% continue %}{% endif %}
+      {% include message-center-row.html e=e lang=include.lang date_fmt=date_fmt deadline=false %}
+    {% endfor %}
+  </ol>
+
+  <p class="mc-empty" hidden>{% if de %}Keine Meldung passt zu diesem Filter.{% else %}No message matches this filter.{% endif %}</p>
+</div>
+<script src="{{ '/assets/js/message-center.js' | relative_url }}" defer></script>

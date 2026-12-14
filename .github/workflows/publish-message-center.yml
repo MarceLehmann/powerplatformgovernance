@@ -1,0 +1,79 @@
+name: Publish Message Center
+run-name: Message Center ${{ github.event.client_payload.run_id }}
+# Schnittstelle: tools/message_center/CONTRACT.md. Der Dispatch-Typ message-center-publication kommt vom taeglichen Flow.
+# Inaktiv, solange die Repository-Variable MESSAGE_CENTER_PUBLISH_ENABLED nicht auf 'true' steht (Freigabe durch Marcel).
+# repository_dispatch laeuft ohnehin nur vom Standardbranch: Auf feat/message-center passiert nichts, erst nach dem Merge.
+on:
+  repository_dispatch:
+    types: [message-center-publication]
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: message-center-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: ${{ vars.MESSAGE_CENTER_PUBLISH_ENABLED == 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require the authorised publisher
+        run: test "$GITHUB_ACTOR" = 'MarceLehmann'
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: ruby/setup-ruby@b3aaceaef7e0ee231b499e7b5f49c03fc1d32199 # v1.338.0
+        with:
+          ruby-version: '3.4'
+          bundler-cache: true
+      - name: Write payload to a file
+        env:
+          PAYLOAD: ${{ toJSON(github.event.client_payload) }}
+        run: printf '%s' "$PAYLOAD" > "$RUNNER_TEMP/payload.json"
+      - name: Validate and upsert entries (DE and EN)
+        run: python tools/message_center/publish_payload.py "$RUNNER_TEMP/payload.json"
+      - name: Build and check
+        env:
+          JEKYLL_ENV: production
+        run: |
+          bundle exec jekyll build
+          bundle exec ruby tools/check-site.rb
+          bundle exec htmlproofer _site --disable-external
+      - name: Commit and deploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -- _message_center
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Update Message Center entries'
+            for attempt in 1 2 3; do
+              if git push origin HEAD:main; then
+                break
+              fi
+              if [ "$attempt" = 3 ]; then
+                exit 1
+              fi
+              git pull --rebase origin main
+            done
+            gh workflow run pages-deploy.yml --ref main
+          fi
+      - name: Record successful publication
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.event.client_payload.run_id }}
+        run: |
+          SAFE="$(printf '%s' "$RUN_ID" | tr -c 'A-Za-z0-9._-' '-' | cut -c1-80)"
+          [ -n "$SAFE" ] || exit 0
+          if ! gh api "repos/$GITHUB_REPOSITORY/git/ref/tags/message-center-results/$SAFE" --silent; then
+            gh api "repos/$GITHUB_REPOSITORY/git/refs" --method POST \
+              -f "ref=refs/tags/message-center-results/$SAFE" -f "sha=$(git rev-parse HEAD)" --silent
+          fi

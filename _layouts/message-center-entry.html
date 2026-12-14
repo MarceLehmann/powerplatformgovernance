@@ -1,0 +1,60 @@
+---
+layout: default
+---
+{% include lang.html %}
+{% assign de = false %}{% if page.lang == 'de' %}{% assign de = true %}{% endif %}
+{% if de %}{% assign date_fmt = '%d.%m.%Y' %}{% else %}{% assign date_fmt = '%Y-%m-%d' %}{% endif %}
+{% assign imp_de = page.importance | replace: 'hoch', 'Hoch' | replace: 'mittel', 'Mittel' | replace: 'niedrig', 'Niedrig' %}
+{% if page.importance == 'hoch' %}{% assign imp_en = 'High' %}{% elsif page.importance == 'mittel' %}{% assign imp_en = 'Medium' %}{% else %}{% assign imp_en = 'Low' %}{% endif %}
+
+<link rel="stylesheet" href="{{ '/assets/css/message-center.css' | relative_url }}">
+
+<article class="px-1 mc-entry">
+  <h1 data-toc-skip>{{ page.title }}</h1>
+
+  <p class="mb-2">
+    <a class="btn btn-outline-primary btn-sm" href="{{ page.translation_url | relative_url }}" hreflang="{% if de %}en{% else %}de{% endif %}">
+      <i class="fas fa-language me-1"></i>{% if de %}Read this in English{% else %}Diesen Eintrag auf Deutsch lesen{% endif %}
+    </a>
+    <a class="btn btn-outline-secondary btn-sm" href="{% if de %}{{ '/de/message-center/' | relative_url }}{% else %}{{ '/message-center/' | relative_url }}{% endif %}">{% if de %}Alle Meldungen{% else %}All messages{% endif %}</a>
+  </p>
+
+  <dl class="mc-facts">
+    <div><dt>{% if page.source == 'learn' %}{% if de %}Learn-Eintrag{% else %}Learn entry{% endif %}{% else %}Message Center{% endif %}</dt><dd>{{ page.msg_id }}</dd></div>
+    <div><dt>{% if de %}Datum{% else %}Date{% endif %}</dt><dd>{{ page.start_date | date: date_fmt }}</dd></div>
+    <div><dt>{% if de %}Aktualisiert{% else %}Updated{% endif %}</dt><dd>{{ page.last_modified | date: date_fmt }}</dd></div>
+    {% if page.action_required_by %}<div><dt>{% if de %}Frist{% else %}Deadline{% endif %}</dt><dd><strong>{{ page.action_required_by | date: date_fmt }}</strong></dd></div>{% endif %}
+    <div><dt>{% if de %}Bedeutung{% else %}Importance{% endif %}</dt><dd class="mc-imp mc-imp-{{ page.importance }}">{% if de %}{{ imp_de }}{% else %}{{ imp_en }}{% endif %}</dd></div>
+    <div><dt>{% if de %}Produkte{% else %}Products{% endif %}</dt><dd>{{ page.products | join: ', ' }}</dd></div>
+  </dl>
+
+  <h2 class="mc-h">{% if de %}Für wen{% else %}Who is affected{% endif %}</h2>
+  <p>{{ page.who }}</p>
+
+  <h2 class="mc-h">{% if de %}Was{% else %}What changes{% endif %}</h2>
+  <p>{{ page.what }}</p>
+
+  <h2 class="mc-h">{% if de %}Wie (was tun){% else %}How (what to do){% endif %}</h2>
+  <p>{{ page.how }}</p>
+
+  <h2 class="mc-h">{% if de %}Bedeutung{% else %}Why it matters{% endif %}</h2>
+  <p><strong>{% if de %}{{ imp_de }}{% else %}{{ imp_en }}{% endif %}:</strong> {{ page.importance_reason }}</p>
+
+  <h2 class="mc-h">{% if de %}Quelle{% else %}Source{% endif %}</h2>
+  {% if page.source == 'learn' %}
+  <p>
+    {% if de %}Microsoft Learn, «Important changes (deprecations) coming in Power Platform», Abschnitt{% else %}Microsoft Learn, "Important changes (deprecations) coming in Power Platform", section{% endif %}
+    <a href="{{ page.source_url }}" rel="noopener">{{ page.title_original }}</a>.
+    {% if de %}Inhalt von Microsoft, lizenziert unter CC BY 4.0. Diese Seite ist eine eigene Kurzfassung, keine Übersetzung.{% else %}Content by Microsoft, licensed under CC BY 4.0. This page is a short summary in my own words, not a translation.{% endif %}
+  </p>
+  {% else %}
+  <p>
+    {% if de %}Microsoft 365 Message Center, Meldung{% else %}Microsoft 365 Message Center, message{% endif %}
+    <a href="{{ page.source_url }}" rel="noopener">{{ page.msg_id }}</a>
+    ({% if de %}Anmeldung im Admin Center nötig{% else %}admin center sign-in required{% endif %}):
+    {{ page.title_original }}.
+    {% if de %}Diese Seite ist eine eigene Kurzfassung, kein Ersatz für die Originalmeldung.{% else %}This page is a short summary in my own words, not a replacement for the original message.{% endif %}
+  </p>
+  {% endif %}
+  <p class="mc-note">{% if de %}Nicht jede Meldung betrifft jeden Tenant. Prüfe die Meldung in deinem eigenen Message Center, bevor du handelst. Die Kurzfassung entsteht mit KI und wird vor der Veröffentlichung von einem zweiten Modell gegen die Quelle geprüft.{% else %}Not every message applies to every tenant. Check the message in your own Message Center before you act. The summary is written with AI and checked against the source by a second model before publication.{% endif %}</p>
+</article>

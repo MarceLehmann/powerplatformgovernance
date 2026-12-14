@@ -194,6 +194,8 @@ collections:
   tabs:
     output: true
     sort_by: order
+  message_center:
+    output: true
 
 defaults:
   - scope:
