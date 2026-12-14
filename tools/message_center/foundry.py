@@ -37,7 +37,7 @@ class Foundry:
             if self._tok and time.time() + 300 < self._bis:
                 return self._tok
             r = subprocess.run("az account get-access-token --resource https://cognitiveservices.azure.com -o json",
-                               capture_output=True, text=True, shell=True, timeout=60)
+                               capture_output=True, text=True, shell=True, timeout=400)
             if r.returncode:
                 raise RuntimeError("Kein Entra-Token (az account get-access-token fehlgeschlagen)")
             d = json.loads(r.stdout)
@@ -61,9 +61,10 @@ class Foundry:
             body["response_format"] = {"type": "json_object"}
         last = None
         for versuch in range(4):
+            tok = self._token()  # Token zuerst holen: ein haengendes az zaehlt nicht gegen den Deckel
             self._zaehle()
             req = urllib.request.Request(ENDPOINT + "/openai/v1/chat/completions", json.dumps(body).encode(),
-                                         {"Content-Type": "application/json", "Authorization": "Bearer " + self._token()})
+                                         {"Content-Type": "application/json", "Authorization": "Bearer " + tok})
             try:
                 with urllib.request.urlopen(req, timeout=timeout) as r:
                     d = json.load(r)

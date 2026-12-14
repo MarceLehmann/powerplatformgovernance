@@ -31,7 +31,8 @@ def main():
     for p in sorted(Path(a.root).glob("*.md")):
         text = p.read_text(encoding="utf-8")
         imp, _ = mc_lib.compute_importance(fm_value(text, "category"), fm_value(text, "tags"),
-                                           fm_value(text, "action_required_by"), a.today)
+                                           fm_value(text, "action_required_by"), a.today,
+                                           bool(fm_value(text, "no_action_needed")))
         if imp != fm_value(text, "importance"):
             p.write_text(mc_lib.set_fm(text, "importance", imp), encoding="utf-8", newline="\n")
             changed.append(p.name)

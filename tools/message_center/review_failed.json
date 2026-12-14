@@ -1,98 +1,26 @@
 {
- "LEARN-deprecation-of-copresence-in-power-apps-plans": {
-  "at": "2026-12-14",
-  "attempts": 1,
-  "body_hash": "50e1685b2124b634",
-  "last_modified": "2026-12-14T21:12:33Z",
-  "reason": "Review durchgefallen: «November 30, 2026 is the last day for presence indicators» sagt die Verfügbarkeit am 30. November 2026 zu. Die Quelle sagt nur: «After November 30, 2026, copresence in Power Apps plans won't be available.» Die deutsche Fassung bleibt bei dieser Aussage.; «Agree on who will edit outside the plan» legt nahe, dass die Bearbeitung ausserhalb des Plans stattfindet. Laut Quelle soll dort die Abstimmung stattfinden: «Coordinate plan edits outside the plan». Die deutsche Fassung gibt das korrekt wieder.",
-  "title_original": "Deprecation of copresence in Power Apps plans"
- },
- "LEARN-deprecation-of-microsoft-dataverse-for-teams-environments": {
-  "at": "2026-12-14",
-  "attempts": 1,
-  "body_hash": "b9658f8a6583a09f",
-  "last_modified": "2026-12-14T21:12:33Z",
-  "reason": "Review durchgefallen: «Creation of new Dataverse for Teams environments ends on November 15, 2026» stellt den 15. November als einheitlichen Endtermin dar. Laut Quelle beginnt an diesem Tag der regionale Rollout: «Each phase follows a regional rollout schedule and rolls out over a few weeks, so not all regions see the changes on the same date.» Die deutsche Fassung sagt entsprechend «Ab 15. November 2026».",
-  "title_original": "Deprecation of Microsoft Dataverse for Teams environments"
- },
  "LEARN-deprecation-of-unmanaged-developer-environments-and-the-power-apps-developer-pla": {
   "at": "2026-12-14",
-  "attempts": 1,
-  "body_hash": "8bd73b130184c1fa",
+  "attempts": 2,
+  "body_hash": "504163bf0f9ad8a1",
   "last_modified": "2026-12-14T21:12:33Z",
-  "reason": "Prüfung im Code: who_en enthält acht oder mehr Wörter in Folge aus der Quelle",
+  "reason": "Prüfung im Code: what_en enthält acht oder mehr Wörter in Folge aus der Quelle; how_en enthält acht oder mehr Wörter in Folge aus der Quelle",
   "title_original": "Deprecation of unmanaged developer environments and the Power Apps Developer Plan"
- },
- "MC1444064": {
-  "at": "2026-12-14",
-  "attempts": 2,
-  "body_hash": "3cc6897e05331aee",
-  "last_modified": "2026-08-13T01:20:13.337Z",
-  "reason": "Review durchgefallen: Die ADR-Voraussetzung ist nur auf Englisch vollständig: «on every Microsoft 365 seat in the tenant». In «dank Advanced Data Residency selbst wählen» fehlt die Bedingung aus der Quelle: «for 100% of Microsoft 365 seats on that tenant».; «Keine Aktion nötig» und «No action required» gelten nicht pauschal. Wer bei der Erstellung eine bestimmte Rechenzentrumsregion wählen will und ADR noch nicht hat, muss laut Quelle handeln: «they will need to get the ADR SKU». Die Begründungen «keine Aktion verlangt» und «without asking you to act» lassen dieselbe Ausnahme aus.; «Du siehst»",
-  "title_original": "Introduction of Macro Region Geography-Based Environment Provisioning"
- },
- "MC1483492": {
-  "at": "2026-12-14",
-  "attempts": 2,
-  "body_hash": "857f5f4e3a08afbb",
-  "last_modified": "2026-09-30T16:13:21.733Z",
-  "reason": "Review durchgefallen: Die Titel «Work IQ wird in berechtigten Production Environments standardmässig aktiv» und «Work IQ defaults to on in eligible production environments» nennen Work IQ insgesamt. Die Quelle nennt «Business Applications in Work IQ» und sagt nur für diese Funktion: «This feature will be enabled by default».; «nur für aktivierte Model Driven Applications» und «only for model-driven apps that have been enabled» behaupten eine ausschliessliche Zugriffsmöglichkeit. Die Quelle bestätigt den Zugriff «for enabled Model Driven Applications», schliesst andere Zugriffswege aber nicht a",
-  "title_original": "Business Skills in Work IQ - Default On"
  },
  "MC1511056": {
   "at": "2026-12-14",
-  "attempts": 2,
+  "attempts": 3,
   "body_hash": "6a77b005d89eabdf",
   "last_modified": "2026-10-16T20:04:45.23Z",
-  "reason": "Prüfung im Code: who_en enthält acht oder mehr Wörter in Folge aus der Quelle",
+  "reason": "Prüfung im Code: what_en enthält acht oder mehr Wörter in Folge aus der Quelle",
   "title_original": "Microsoft Copilot Studio – Teams app retirement"
- },
- "MC1532426": {
-  "at": "2026-12-14",
-  "attempts": 2,
-  "body_hash": "b69860ac8fdfc069",
-  "last_modified": "2026-10-31T04:03:57.347Z",
-  "reason": "Review durchgefallen: «tenant admins need to let makers know» stellt die Information als Pflicht dar. Die Quelle sagt «Tenant administrators should inform makers about this retirement», wie im Deutschen mit «sollen» wiedergegeben. Verbindlich ist die Abschaltung, nicht die Benachrichtigung.",
-  "title_original": "Power Apps - Information regarding the retirement for the Proactive control rename feature in canvas apps"
  },
  "MC1535633": {
   "at": "2026-12-14",
-  "attempts": 2,
+  "attempts": 3,
   "body_hash": "4eecc6a97764d55d",
   "last_modified": "2026-11-02T17:35:21.697Z",
-  "reason": "Review durchgefallen: «Leistungsverbesserungen» und «improves security and performance» sagen eine bessere Leistung zu. Die Quelle nennt «performance updates», aber keine Leistungssteigerung.",
+  "reason": "Review durchgefallen: «Microsoft aktualisiert den Website-Host automatisch vom 8. November 2026, 18:00 Uhr UTC, bis zum 9. November 2026, 03:00 Uhr UTC» und «The automatic host update runs from 6:00 PM UTC on November 8, 2026, to 3:00 AM UTC on November 9, 2026» stellen das Wartungsfenster als genaue Laufzeit des Updates dar. Die Quelle nennt die Zeitpunkte nur als «Maintenance window start» und «Maintenance window end».",
   "title_original": "Power Pages - Power Pages version 9.8.10.xx Production Release"
- },
- "MC1536101": {
-  "at": "2026-12-14",
-  "attempts": 2,
-  "body_hash": "4b9b238eef9f3049",
-  "last_modified": "2026-11-03T01:03:19.647Z",
-  "reason": "Prüfung im Code: how_en enthält acht oder mehr Wörter in Folge aus der Quelle",
-  "title_original": "Power Platform - Newer GPT models replace Anthropic, Grok, and earlier GPT models"
- },
- "MC1551122": {
-  "at": "2026-12-14",
-  "attempts": 2,
-  "body_hash": "079ee220853fa355",
-  "last_modified": "2026-11-20T07:22:33.85Z",
-  "reason": "Prüfung im Code: how_en enthält acht oder mehr Wörter in Folge aus der Quelle",
-  "title_original": "Power Platform - Information regarding the end of support for SharePoint temporary authentication URLs"
- },
- "MC1558817": {
-  "at": "2026-12-14",
-  "attempts": 2,
-  "body_hash": "238426409f7580aa",
-  "last_modified": "2026-11-18T08:47:11.663Z",
-  "reason": "Prüfung im Code: what_en enthält acht oder mehr Wörter in Folge aus der Quelle",
-  "title_original": "Dataverse - Dataverse Data Available in Agent Builder Declarative Agents"
- },
- "MC1578500": {
-  "at": "2026-12-14",
-  "attempts": 2,
-  "body_hash": "e20631d0fd286dc0",
-  "last_modified": "2026-12-03T22:21:32.057Z",
-  "reason": "Review durchgefallen: Die Titel sagen nicht dasselbe: «Ungeplante Wartung bei Power Platform» nennt die ungeplante Wartung, «Possible brief outage from Power Platform maintenance» dagegen einen möglichen kurzen Unterbruch. Die Quelle unterscheidet das Ereignis («unplanned service maintenance») von seiner möglichen Folge («may have experienced a period of downtime»).; «Für das die Wartung angesetzt war» stellt eine vorherige Planung in den Raum. Die Quelle sagt nur, dass Microsoft die ungeplante Wartung im angegebenen Zeitfenster begann («We initiated unplanned service maintenance on your Power",
-  "title_original": "Power Platform - Unplanned maintenance"
  }
 }

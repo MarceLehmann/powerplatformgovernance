@@ -10,6 +10,11 @@
    "last_modified": "2026-12-14T21:12:33Z",
    "status": "published"
   },
+  "LEARN-deprecation-of-copresence-in-power-apps-plans": {
+   "body_hash": "5335849368186086",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "status": "published"
+  },
   "LEARN-deprecation-of-cross-environment-comment-import-and-export": {
    "body_hash": "cf51441351b71398",
    "last_modified": "2026-12-14T21:12:33Z",
@@ -27,6 +32,11 @@
   },
   "LEARN-deprecation-of-help-chatbot-in-power-automate-maker-portal": {
    "body_hash": "0277a025594f0819",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "status": "published"
+  },
+  "LEARN-deprecation-of-microsoft-dataverse-for-teams-environments": {
+   "body_hash": "90fb1a824d8a864c",
    "last_modified": "2026-12-14T21:12:33Z",
    "status": "published"
   },
@@ -85,6 +95,11 @@
    "last_modified": "2026-06-23T22:04:52.347Z",
    "status": "published"
   },
+  "MC1444064": {
+   "body_hash": "3cc6897e05331aee",
+   "last_modified": "2026-08-13T01:20:13.337Z",
+   "status": "published"
+  },
   "MC1454393": {
    "body_hash": "bd612f484d909eca",
    "last_modified": "2026-08-14T00:07:39.323Z",
@@ -118,6 +133,11 @@
   "MC1483491": {
    "body_hash": "800af040ef2e0ba7",
    "last_modified": "2026-11-16T13:17:30.913Z",
+   "status": "published"
+  },
+  "MC1483492": {
+   "body_hash": "857f5f4e3a08afbb",
+   "last_modified": "2026-09-30T16:13:21.733Z",
    "status": "published"
   },
   "MC1486027": {
@@ -220,6 +240,11 @@
    "last_modified": "2026-10-31T03:56:54.7Z",
    "status": "published"
   },
+  "MC1532426": {
+   "body_hash": "b69860ac8fdfc069",
+   "last_modified": "2026-10-31T04:03:57.347Z",
+   "status": "published"
+  },
   "MC1535676": {
    "body_hash": "9566f2885f629d8c",
    "last_modified": "2026-11-02T18:10:25.183Z",
@@ -228,6 +253,11 @@
   "MC1536059": {
    "last_modified": "2026-11-03T00:12:45.553Z",
    "status": "out_of_scope"
+  },
+  "MC1536101": {
+   "body_hash": "4b9b238eef9f3049",
+   "last_modified": "2026-11-03T01:03:19.647Z",
+   "status": "published"
   },
   "MC1536836": {
    "body_hash": "4ebfc68c8ba15ce6",
@@ -259,6 +289,11 @@
    "last_modified": "2026-11-11T00:35:25.687Z",
    "status": "published"
   },
+  "MC1551122": {
+   "body_hash": "079ee220853fa355",
+   "last_modified": "2026-11-20T07:22:33.85Z",
+   "status": "published"
+  },
   "MC1552365": {
    "body_hash": "fc7f579c00768899",
    "last_modified": "2026-11-14T03:40:17.39Z",
@@ -280,6 +315,11 @@
   "MC1558020": {
    "body_hash": "e8e2917f88cd145b",
    "last_modified": "2026-11-17T22:55:36.073Z",
+   "status": "published"
+  },
+  "MC1558817": {
+   "body_hash": "238426409f7580aa",
+   "last_modified": "2026-11-18T08:47:11.663Z",
    "status": "published"
   },
   "MC1559394": {
@@ -375,6 +415,11 @@
   "MC1577303": {
    "body_hash": "d54d1caad5bb616b",
    "last_modified": "2026-12-03T00:41:08.807Z",
+   "status": "published"
+  },
+  "MC1578500": {
+   "body_hash": "e20631d0fd286dc0",
+   "last_modified": "2026-12-03T22:21:32.057Z",
    "status": "published"
   },
   "MC1579698": {

@@ -24,7 +24,8 @@ layout: default
 
   <dl class="mc-facts">
     <div><dt>{% if page.source == 'learn' %}{% if de %}Learn-Eintrag{% else %}Learn entry{% endif %}{% else %}Message Center{% endif %}</dt><dd>{{ page.msg_id }}</dd></div>
-    <div><dt>{% if de %}Datum{% else %}Date{% endif %}</dt><dd>{{ page.start_date | date: date_fmt }}{% if page.start_date_approx %} ({% if de %}ungefähr{% else %}approx.{% endif %}){% endif %}</dd></div>
+    {% assign hide_start = false %}{% if page.start_date_approx and page.action_required_by and page.start_date > page.action_required_by %}{% assign hide_start = true %}{% endif %}
+    {% unless hide_start %}<div><dt>{% if de %}Datum{% else %}Date{% endif %}</dt><dd>{{ page.start_date | date: date_fmt }}{% if page.start_date_approx %} ({% if de %}ungefähr{% else %}approx.{% endif %}){% endif %}</dd></div>{% endunless %}
     <div><dt>{% if de %}Aktualisiert{% else %}Updated{% endif %}</dt><dd>{{ page.last_modified | date: date_fmt }}</dd></div>
     {% if page.action_required_by %}<div><dt>{% if de %}Frist{% else %}Deadline{% endif %}</dt><dd><strong>{{ page.action_required_by | date: date_fmt }}</strong>{% if expired %} ({% if de %}Frist abgelaufen{% else %}deadline passed{% endif %}){% endif %}</dd></div>{% endif %}
     <div><dt>{% if de %}Bedeutung{% else %}Importance{% endif %}</dt><dd class="mc-imp mc-imp-{{ imp }}">{% if de %}{{ imp_de }}{% else %}{{ imp_en }}{% endif %}</dd></div>

@@ -27,12 +27,14 @@ Gilt für den Seitenbau (Branch feat/message-center, Repo MarceLehmann/powerplat
 | who_de / who_en | string | ja | Für wen |
 | what_de / what_en | string | ja | Was ändert sich (eigene Kurzfassung, max. 600 Zeichen) |
 | how_de / how_en | string | ja | Was tun (konkrete Schritte, max. 600 Zeichen) |
+| start_date_approx | boolean | nein | `true`, wenn start_date nur angenähert ist (Learn: Datum der ersten Sichtung) |
+| no_action_needed | boolean | nein | `true`, wenn die Quelle ausdrücklich sagt, dass nichts zu tun ist («no action required», «no action is needed», «nothing you need to do» u. ä., Gross- und Kleinschreibung egal; Regex `NO_ACTION_RE` in tools/message_center/mc_lib.py). Standard `false` |
 | review | `{ "model": "...", "passed": true, "notes": "..." }` | ja | KI-Prüfschritt, nur `passed: true` wird gesendet |
 
-## Bedeutung (Fassung 2, Koordinator 14.12.2026 abends)
+## Bedeutung (Fassung 2.3, Koordinator 14.12.2026 abends)
 Stichtag ist der Tag des Laufs.
-- hoch: `action_required_by` in der Zukunft; oder Tag Retirement/Breaking change bzw. category preventOrFixIssue, sofern keine Frist gesetzt ist oder die Frist in der Zukunft liegt
-- mittel: category planForChange oder Tag Admin impact, ohne abgelaufene Frist
+- hoch: `action_required_by` in der Zukunft; oder Tag Retirement/Breaking change bzw. category preventOrFixIssue, sofern keine Frist gesetzt ist und `no_action_needed` nicht `true` ist
+- mittel: category planForChange oder Tag Admin impact, ohne abgelaufene Frist; ausserdem Retirement/Breaking change/preventOrFixIssue ohne Frist, wenn die Quelle ausdrücklich sagt, dass nichts zu tun ist (`no_action_needed: true`)
 - niedrig: sonst (stayInformed) und alle Einträge mit abgelaufener Frist (Anzeige «Frist abgelaufen»)
 Der Flow berechnet die Bedeutung beim Senden. Die Neuberechnung aller veröffentlichten Einträge (Frist kann ablaufen) macht die Website selbst: die Action `publish-message-center.yml` hat zusätzlich einen täglichen Zeitplan (05:30 UTC), der alle Dateien in `_message_center/` aus action_required_by, category und tags neu einstuft und nur bei Änderung committet. Kein Modellaufruf.
 
@@ -46,6 +48,9 @@ services enthält eines von: Power Platform, Microsoft Copilot (Power Platform),
 - start_date: erstes ausgeschriebenes Datum im Abschnitt, das vor der Frist liegt; sonst das Datum, an dem der Abschnitt bei uns zum ersten Mal gesehen wurde, mit Feld `start_date_approx: true`.
 - last_modified: Hash des Abschnittstexts ändert sich, dann Laufdatum. Seitenweites `ms.date`/«Last updated» der Learn-Seite nur als Zusatzhinweis.
 - action_required_by: nur ein eindeutig als Frist genanntes Datum (by, until, on or after, starting, effective), sonst null.
+
+## Anzeige (Fassung 2.3)
+Ist `start_date_approx` true und liegt `start_date` nach `action_required_by`, zeigt die Seite das Datum nicht an (das Feld bleibt in den Daten).
 
 ## Texte
 Deutsch mit Schweizer ss, keine Gedankenstriche, keine Floskeln, keine Originalsätze kopieren.

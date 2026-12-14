@@ -149,14 +149,15 @@ def html_text(s):
 def mc_item_base(m, today):
     tags = [t for t in (m.get("tags") or [])]
     arb = (m.get("actionRequiredByDateTime") or "")[:10] or None
-    imp, rule = mc_lib.compute_importance(m.get("category"), tags, arb, today)
     text = html_text((m.get("body") or {}).get("content", ""))
+    na = mc_lib.detect_no_action(text)
+    imp, rule = mc_lib.compute_importance(m.get("category"), tags, arb, today, na)
     return {
         "id": m["id"], "source": "message-center", "source_url": MC_LINK + m["id"],
         "title_original": m["title"].strip(), "products": [s.strip() for s in m["services"]],
         "category": m.get("category"), "tags": tags, "start_date": m["startDateTime"][:10],
         "last_modified": m["lastModifiedDateTime"],
-        "action_required_by": arb, "importance": imp, "_rule": rule,
+        "action_required_by": arb, "importance": imp, "no_action_needed": na, "_rule": rule,
         "_source_text": text, "_severity": m.get("severity"), "_major": m.get("isMajorChange"),
     }
 
@@ -240,12 +241,13 @@ def fetch_learn(today, state):
         sd = learn_start(text, arb)
         approx = sd is None
         tags = learn_tags(h)
-        imp, rule = mc_lib.compute_importance(None, tags, arb, today)
+        na = mc_lib.detect_no_action(text)
+        imp, rule = mc_lib.compute_importance(None, tags, arb, today, na)
         out.append({
             "id": mid, "source": "learn", "source_url": LEARN_URL + "#" + anchor,
             "title_original": h, "products": learn_products(h, text), "category": None, "tags": tags,
             "start_date": sd or rec["first_seen"], "start_date_approx": approx, "last_modified": rec["last_modified"],
-            "action_required_by": arb, "importance": imp, "_rule": rule,
+            "action_required_by": arb, "importance": imp, "no_action_needed": na, "_rule": rule,
             "_source_text": h + "\n" + text, "_future_signal": any(d >= SINCE_DEFAULT for d in (full | month_only)),
         })
     return out, True
@@ -446,6 +448,7 @@ def prune_and_refresh(msgs, current, state, failed, today):
                 text = mc_lib.set_fm(text, "start_date", it["start_date"])
                 text = mc_lib.set_fm(text, "start_date_approx", True if it.get("start_date_approx") else None)
                 text = mc_lib.set_fm(text, "action_required_by", it["action_required_by"])
+            text = mc_lib.set_fm(text, "no_action_needed", True if it.get("no_action_needed") else None)
             text = mc_lib.set_fm(text, "importance", it["importance"])
             if text != old:
                 p.write_text(text, encoding="utf-8", newline="\n")

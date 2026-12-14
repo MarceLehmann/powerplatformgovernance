@@ -5,7 +5,8 @@ Wird vom Importskript (import_mc.py) und von der GitHub Action (publish_payload.
 exakt dieselben Dateien erzeugen. Schnittstelle: CONTRACT.md in diesem Ordner (verbindlich).
 
 Bedeutungsregel (CONTRACT.md Fassung 2, Abschnitt Bedeutung), wird im Code berechnet, nie vom Modell:
-  hoch    action_required_by heute oder in der Zukunft; ohne Frist: Tag Retirement oder Breaking change oder preventOrFixIssue
+  hoch    action_required_by heute oder in der Zukunft; ohne Frist: Tag Retirement oder Breaking change oder preventOrFixIssue,
+          ausser die Quelle sagt ausdruecklich, dass nichts zu tun ist (no_action_needed, dann mittel; Fassung 2.3)
   mittel  category planForChange oder Tag Admin impact (ohne abgelaufene Frist)
   niedrig sonst (stayInformed) und jede abgelaufene Frist (Anzeige «Frist abgelaufen»)
   Bei jedem Lauf neu berechnet (refresh_derived in import_mc.py), ohne Modellaufruf.
@@ -44,7 +45,17 @@ def is_expired(action_required_by, today=None):
     return bool(action_required_by) and action_required_by < today
 
 
-def compute_importance(category, tags, action_required_by, today=None):
+NO_ACTION_RE = re.compile(
+    r"\bno (?:further )?action (?:is |will be |would be )?(?:required|needed|necessary)\b(?!\s+(?:for|to|on|from|by)\b)"
+    r"|\bnothing (?:that )?you (?:need|have|must) to do\b|\bthere is nothing (?:for you )?to do\b|\bno action (?:is )?(?:from|by) you\b", re.I)
+
+
+def detect_no_action(text):
+    """True, wenn die Quelle ausdruecklich sagt, dass nichts zu tun ist (CONTRACT.md Fassung 2.3)."""
+    return bool(NO_ACTION_RE.search(text or ""))
+
+
+def compute_importance(category, tags, action_required_by, today=None, no_action=False):
     """Bedeutung nach CONTRACT.md Fassung 2. Stichtag ist der Tag des Laufs. action_required_by: YYYY-MM-DD oder None."""
     today = today or dt.date.today().isoformat()
     tagset = {t.strip().lower() for t in (tags or [])}
@@ -53,9 +64,9 @@ def compute_importance(category, tags, action_required_by, today=None):
             return "hoch", "Frist in der Zukunft"
         return "niedrig", "Frist abgelaufen"
     if tagset & {"retirement", "breaking change"}:
-        return "hoch", "Tag Retirement oder Breaking change ohne Frist"
+        return ("mittel", "Retirement ohne Frist, Quelle: nichts zu tun") if no_action else ("hoch", "Tag Retirement oder Breaking change ohne Frist")
     if category == "preventOrFixIssue":
-        return "hoch", "Kategorie preventOrFixIssue ohne Frist"
+        return ("mittel", "preventOrFixIssue ohne Frist, Quelle: nichts zu tun") if no_action else ("hoch", "Kategorie preventOrFixIssue ohne Frist")
     if category == "planForChange":
         return "mittel", "Kategorie planForChange"
     if "admin impact" in tagset:
@@ -105,8 +116,9 @@ def validate_item(it):
         err.append("start_date Format")
     if not ISO_RE.match(str(it["last_modified"])):
         err.append("last_modified Format")
-    if "start_date_approx" in it and not isinstance(it["start_date_approx"], bool):
-        err.append("start_date_approx muss bool sein")
+    for bf in ("start_date_approx", "no_action_needed"):
+        if bf in it and not isinstance(it[bf], bool):
+            err.append("%s muss bool sein" % bf)
     a = it["action_required_by"]
     if a is not None and not DATE_RE.match(str(a)):
         err.append("action_required_by Format")
@@ -164,6 +176,7 @@ def render_file(it, lang):
         ("tags", it.get("tags") or []),
         ("start_date", it["start_date"]),
         ("start_date_approx", True if it.get("start_date_approx") else None),
+        ("no_action_needed", True if it.get("no_action_needed") else None),
         ("last_modified", it["last_modified"]),
         ("action_required_by", it["action_required_by"]),
         ("importance", it["importance"]),
