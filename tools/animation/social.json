@@ -1428,5 +1428,32 @@
     "text": "Dynamics 365 Knowledge Article Review, Approval and Publishing Workflows Explained\n\nDynamics 365 Customer Service moves knowledge articles through Draft, Review, Approved, Published and Expired stages using a Business Process Flow on the Dataverse KnowledgeArticle table. Reviewers verify accuracy and compliance, Power Automate can start approvals on a Needs Review status change, and publishing requires Publish and Update privileges, since a Business Process Flow never replaces server-side authorization.\n\nSource: Softchief Technologies\n\nFull summary: https://powerplatformgovernance.com/en/posts/dynamics-365-knowledge-article-review-approval-and-publishing-8111bf50/\n\n#PowerPlatformGovernanceDaily #Dataverse #PowerAutomate",
     "bufferPostId": "6b1d966a669944ad5fede88f",
     "dueAt": "2026-12-13T08:00:00.000Z"
+  },
+  "4be2458ca0fc8d087c50a8d0": {
+    "status": "queued",
+    "day": "2026-12-14",
+    "kind": "video",
+    "title": "Dataverse Change Tracking: Incremental Sync and the Setting You Cannot Undo",
+    "text": "Dataverse Change Tracking: Incremental Sync and the Setting You Cannot Undo\n\nDataverse Change Tracking lets external applications retrieve only the records created, updated or deleted since the last sync instead of full extracts. Enable it per table in Power Apps, confirm eligibility via the CanChangeTrackingBeEnabled property, request changes with the odata.track-changes header, store the returned delta link, and never advance the checkpoint before the external database commits the changes.\n\nSource: Softchief Technologies\n\nFull summary: https://powerplatformgovernance.com/en/posts/dataverse-change-tracking-incremental-sync-and-the-setting-you-cannot-4be2458c/\n\n#PowerPlatformGovernanceDaily #Dataverse #PowerApps",
+    "bufferPostId": "6b2039c9ca9be59ed7c59ea9",
+    "dueAt": "2026-12-15T08:00:00.000Z"
+  },
+  "a2690a83be2eea9eb34873b9": {
+    "status": "queued",
+    "day": "2026-12-14",
+    "kind": "video",
+    "title": "Secure Logic Apps MCP tools before connecting them to Copilot Studio",
+    "text": "Secure Logic Apps MCP tools before connecting them to Copilot Studio\n\nLogic Apps Standard exposes Request and Response workflows as MCP tools for Copilot Studio through Streamable HTTP. Use API key or Microsoft Entra ID authentication, keep customer identity out of tool inputs, verify order ownership, and treat the demo customer header as a test stub rather than security.\n\nSource: AIDevMe\n\nFull summary: https://powerplatformgovernance.com/en/posts/secure-logic-apps-mcp-tools-before-connecting-them-to-copilot-studio-a2690a83/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
+    "bufferPostId": "6b2039ca70daba894f31029d",
+    "dueAt": "2026-12-15T11:00:00.000Z"
+  },
+  "f015aa4430f865fa3d8b0ea1": {
+    "status": "queued",
+    "day": "2026-12-14",
+    "kind": "video",
+    "title": "Copilot Studio Evaluations: Automated Agent Testing Before Deployment",
+    "text": "Copilot Studio Evaluations: Automated Agent Testing Before Deployment\n\nCopilot Studio evaluations test an agent automatically before deployment. Write test questions and expected responses in a CSV, import it under the Evaluate menu, select the compare meaning method that grades answers on semantic similarity, set a passing score of 70 out of 100, choose a runner account, and review the report showing which questions passed and failed.\n\nSource: Matthew Devaney\n\nFull summary: https://powerplatformgovernance.com/en/posts/copilot-studio-evaluations-automated-agent-testing-before-deployment-f015aa44/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
+    "bufferPostId": "6b2039cbca9be59ed7c59f94",
+    "dueAt": "2026-12-15T14:00:00.000Z"
   }
 }
