@@ -45,6 +45,12 @@ faq:
   answer: Gelöschte Datensätze erscheinen als deleted-entity Objekt mit Datensatz-ID
     und dem Grund deleted; das empfangende System muss daraus eine Löschung oder Soft-Löschung
     umsetzen.
+animation:
+  video: /assets/img/animations/4be2458ca0fc8d087c50a8d0-de.mp4
+  poster: /assets/img/animations/4be2458ca0fc8d087c50a8d0-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Die Abfolge zeigt den Dataverse Change Tracking Ablauf: Eignung pruefen, Track changes aktivieren, mit odata.track-changes anfragen, Delta-Link speichern und den Pruefpunkt erst nach Commit fortschreiben."
 ---
 
 ## TL;DR

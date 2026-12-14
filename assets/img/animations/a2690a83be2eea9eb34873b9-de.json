@@ -1,0 +1,50 @@
+{
+ "title": "Logic Apps MCP-Tool absichern",
+ "subtitle": "Workflow-Vertrag bauen, Auth hinzufuegen und Besitz pruefen vor der Nutzung in Copilot Studio.",
+ "steps": [
+  {
+   "product": "generic",
+   "icon": "play",
+   "productLabel": "Logic Apps Standard",
+   "title": "Mit Request-Trigger beginnen",
+   "actions": [
+    "Request-Trigger",
+    "JSON-Schema"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "doc",
+   "productLabel": "Logic Apps Standard",
+   "title": "Mit Response-Aktion enden",
+   "actions": [
+    "Response-Aktion",
+    "Trigger-Beschreibung"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "key",
+   "productLabel": "Microsoft Entra ID",
+   "title": "API key oder Entra ID nutzen",
+   "actions": [
+    "API key",
+    "Microsoft Entra ID"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "shield",
+   "productLabel": "Logic Apps Standard",
+   "title": "Identitaet auslassen und Besitz pruefen",
+   "actions": [
+    "customerId",
+    "Bestellbesitz pruefen"
+   ]
+  }
+ ],
+ "punchline": [
+  "Tool-Vertrag vom Server",
+  "Besitz geprueft"
+ ]
+}

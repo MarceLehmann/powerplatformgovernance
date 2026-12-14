@@ -1,0 +1,68 @@
+{
+ "title": "Test an agent before deployment",
+ "subtitle": "Import CSV tests, grade with Compare meaning, then review pass and fail results.",
+ "steps": [
+  {
+   "product": "copilotstudio",
+   "icon": "file",
+   "productLabel": "Copilot Studio",
+   "title": "Prepare CSV test cases",
+   "actions": [
+    "CSV",
+    "test questions",
+    "expected responses"
+   ],
+   "evidence": "Write test questions and expected responses in a CSV"
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "arrow",
+   "productLabel": "Copilot Studio",
+   "title": "Import CSV under Evaluate",
+   "actions": [
+    "Evaluate menu",
+    "import",
+    "CSV template"
+   ],
+   "evidence": "import it under the Evaluate menu"
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "check",
+   "productLabel": "Copilot Studio",
+   "title": "Choose Compare meaning",
+   "actions": [
+    "compare meaning",
+    "semantic similarity"
+   ],
+   "evidence": "select the compare meaning method that grades answers on semantic similarity"
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "user",
+   "productLabel": "Copilot Studio",
+   "title": "Set pass score and runner",
+   "actions": [
+    "passing score",
+    "70 out of 100",
+    "runner account"
+   ],
+   "evidence": "set a passing score of 70 out of 100, choose a runner account"
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "doc",
+   "productLabel": "Copilot Studio",
+   "title": "Review the evaluation report",
+   "actions": [
+    "review report",
+    "passed",
+    "failed"
+   ],
+   "evidence": "review the report showing which questions passed and failed"
+  }
+ ],
+ "punchline": [
+  "Pass or fail before deploy"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "title": "Agent vor Freigabe testen",
+ "subtitle": "CSV Tests importieren, mit Compare Meaning bewerten und bestandene sowie durchgefallene Fragen pruefen.",
+ "steps": [
+  {
+   "product": "copilotstudio",
+   "icon": "file",
+   "productLabel": "Copilot Studio",
+   "title": "CSV Testfaelle vorbereiten",
+   "actions": [
+    "CSV",
+    "Testfragen",
+    "erwartete Antworten"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "arrow",
+   "productLabel": "Copilot Studio",
+   "title": "CSV unter Evaluate importieren",
+   "actions": [
+    "Evaluate Menue",
+    "importieren",
+    "CSV Vorlage"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "check",
+   "productLabel": "Copilot Studio",
+   "title": "Compare Meaning waehlen",
+   "actions": [
+    "Compare Meaning",
+    "semantische Aehnlichkeit"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "user",
+   "productLabel": "Copilot Studio",
+   "title": "Grenze und Konto festlegen",
+   "actions": [
+    "Bestehensgrenze",
+    "70 von 100",
+    "Runner Konto"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "doc",
+   "productLabel": "Copilot Studio",
+   "title": "Auswertungsbericht pruefen",
+   "actions": [
+    "Bericht pruefen",
+    "bestanden",
+    "durchgefallen"
+   ]
+  }
+ ],
+ "punchline": [
+  "Bestanden oder nicht",
+  "vor der Freigabe"
+ ]
+}

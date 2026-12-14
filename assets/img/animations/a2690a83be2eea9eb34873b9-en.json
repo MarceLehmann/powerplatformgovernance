@@ -1,0 +1,54 @@
+{
+ "title": "Secure a Logic Apps MCP tool",
+ "subtitle": "Build the workflow contract, add auth, and verify ownership before Copilot Studio uses it.",
+ "steps": [
+  {
+   "product": "generic",
+   "icon": "play",
+   "productLabel": "Logic Apps Standard",
+   "title": "Start with a Request trigger",
+   "actions": [
+    "Request trigger",
+    "JSON schema"
+   ],
+   "evidence": "A workflow becomes a tool when it uses a Request trigger and ends with a Response action."
+  },
+  {
+   "product": "generic",
+   "icon": "doc",
+   "productLabel": "Logic Apps Standard",
+   "title": "End with a Response action",
+   "actions": [
+    "Response action",
+    "trigger description"
+   ],
+   "evidence": "A workflow becomes a tool when it uses a Request trigger and ends with a Response action."
+  },
+  {
+   "product": "admin",
+   "icon": "key",
+   "productLabel": "Microsoft Entra ID",
+   "title": "Use API key or Entra ID auth",
+   "actions": [
+    "API key",
+    "Microsoft Entra ID"
+   ],
+   "evidence": "Use API key or Microsoft Entra ID authentication"
+  },
+  {
+   "product": "generic",
+   "icon": "shield",
+   "productLabel": "Logic Apps Standard",
+   "title": "Exclude identity and verify ownership",
+   "actions": [
+    "customerId",
+    "verify order ownership"
+   ],
+   "evidence": "The workflow should verify order ownership so one customer cannot access another customer’s orders."
+  }
+ ],
+ "punchline": [
+  "Tool contract from server",
+  "Ownership checked"
+ ]
+}

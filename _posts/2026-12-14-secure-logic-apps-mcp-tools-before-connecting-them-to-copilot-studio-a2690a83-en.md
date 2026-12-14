@@ -41,6 +41,12 @@ faq:
   answer: Customer identity must come from the caller rather than the model. The workflow
     should verify order ownership so one customer cannot access another customer’s
     orders.
+animation:
+  video: /assets/img/animations/a2690a83be2eea9eb34873b9-en.mp4
+  poster: /assets/img/animations/a2690a83be2eea9eb34873b9-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A four step flow shows a Logic Apps Standard workflow becoming an MCP tool with a Request trigger, a Response action, authentication, and an ownership check before Copilot Studio use."
 ---
 
 ## TL;DR

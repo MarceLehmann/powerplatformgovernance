@@ -1558,5 +1558,45 @@
       "publishing requires Publish and Update privileges",
       "moves knowledge articles through Draft, Review, Approved, Published and Expired stages"
     ]
+  },
+  "f1088481319f07475edc729d": {
+    "gif": false,
+    "reason": "The post gives governance guidance and capability distinctions, but it does not state a concrete 3 to 5 stage procedure in sequence.",
+    "at": "2026-12-14"
+  },
+  "f015aa4430f865fa3d8b0ea1": {
+    "gif": true,
+    "reason": "The post gives a clear 5 stage evaluation workflow from preparing a CSV to reviewing pass and fail results.",
+    "at": "2026-12-14",
+    "evidence": [
+      "Write test questions and expected responses in a CSV",
+      "import it under the Evaluate menu",
+      "select the compare meaning method that grades answers on semantic similarity",
+      "set a passing score of 70 out of 100, choose a runner account",
+      "review the report showing which questions passed and failed"
+    ]
+  },
+  "4be2458ca0fc8d087c50a8d0": {
+    "gif": true,
+    "reason": "The post gives a concrete 5 stage sync setup and usage sequence from eligibility check to safe checkpointing.",
+    "at": "2026-12-14",
+    "evidence": [
+      "confirm eligibility via the CanChangeTrackingBeEnabled property",
+      "Enable Track changes in a table's advanced options in Power Apps",
+      "request changes with the odata.track-changes header",
+      "store the returned delta link",
+      "never advance the checkpoint before the external database commits the changes"
+    ]
+  },
+  "a2690a83be2eea9eb34873b9": {
+    "gif": true,
+    "reason": "The post states a concrete 4 stage build and security sequence for turning a Logic Apps workflow into an MCP tool.",
+    "at": "2026-12-14",
+    "evidence": [
+      "A workflow becomes a tool when it uses a Request trigger and ends with a Response action.",
+      "A workflow becomes a tool when it uses a Request trigger and ends with a Response action.",
+      "Use API key or Microsoft Entra ID authentication",
+      "The workflow should verify order ownership so one customer cannot access another customer’s orders."
+    ]
   }
 }

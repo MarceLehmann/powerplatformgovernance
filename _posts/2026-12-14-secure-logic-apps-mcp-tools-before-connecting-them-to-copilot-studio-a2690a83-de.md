@@ -42,6 +42,12 @@ faq:
   answer: Die Kundenidentität muss vom Aufrufer stammen, nicht vom Modell. Der Workflow
     soll den Besitz der Bestellung prüfen, damit Kunden keine fremden Bestellungen
     abrufen können.
+animation:
+  video: /assets/img/animations/a2690a83be2eea9eb34873b9-de.mp4
+  poster: /assets/img/animations/a2690a83be2eea9eb34873b9-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ein Ablauf in vier Schritten zeigt, wie ein Logic Apps Standard Workflow mit Request-Trigger, Response-Aktion, Authentifizierung und Besitzpruefung zum MCP-Tool fuer Copilot Studio wird."
 ---
 
 ## TL;DR

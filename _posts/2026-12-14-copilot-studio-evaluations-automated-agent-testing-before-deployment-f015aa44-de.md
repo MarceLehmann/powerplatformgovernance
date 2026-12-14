@@ -39,6 +39,12 @@ faq:
     setzen?
   answer: Eine Bestehensgrenze von 70 von 100 Punkten setzen, damit nur hochwertige
     Antworten als bestanden gewertet werden.
+animation:
+  video: /assets/img/animations/f015aa4430f865fa3d8b0ea1-de.mp4
+  poster: /assets/img/animations/f015aa4430f865fa3d8b0ea1-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ein Ablauf in fuenf Schritten in Copilot Studio zeigt das Erstellen einer CSV mit Testfragen und erwarteten Antworten, den Import im Evaluate Menue, die Wahl von Compare Meaning, das Setzen der Bestehensgrenze und das Pruefen des Berichts."
 ---
 
 ## TL;DR

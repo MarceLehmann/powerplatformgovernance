@@ -1,0 +1,58 @@
+{
+ "title": "Dataverse Change Tracking Ablauf",
+ "subtitle": "Eignung pruefen, Tracking aktivieren, Aenderungen anfragen, Delta-Link speichern, dann sicher committen.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "check",
+   "productLabel": "Dataverse",
+   "title": "Tabellen-Eignung bestaetigen",
+   "actions": [
+    "CanChangeTrackingBeEnabled"
+   ]
+  },
+  {
+   "product": "powerapps",
+   "icon": "gear",
+   "productLabel": "Power Apps",
+   "title": "Track changes bei Tabelle aktivieren",
+   "actions": [
+    "Track changes",
+    "erweiterte Optionen"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "bolt",
+   "productLabel": "Dataverse",
+   "title": "Geaenderte Datensaetze anfordern",
+   "actions": [
+    "odata.track-changes",
+    "Web API request"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "link",
+   "productLabel": "Dataverse",
+   "title": "Gelieferten Delta-Link speichern",
+   "actions": [
+    "Delta-Link"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "db",
+   "productLabel": "Externe Datenbank",
+   "title": "Pruefpunkt nach Commit fortschreiben",
+   "actions": [
+    "Aenderungen committen",
+    "Pruefpunkt fortschreiben"
+   ]
+  }
+ ],
+ "punchline": [
+  "Nur geaenderte Datensaetze",
+  "Pruefpunkt nach Commit"
+ ]
+}

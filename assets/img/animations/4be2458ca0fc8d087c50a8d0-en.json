@@ -1,0 +1,63 @@
+{
+ "title": "Dataverse change tracking sync flow",
+ "subtitle": "Check eligibility, enable tracking, request changes, store the delta link, then commit safely.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "check",
+   "productLabel": "Dataverse",
+   "title": "Confirm table eligibility",
+   "actions": [
+    "CanChangeTrackingBeEnabled"
+   ],
+   "evidence": "confirm eligibility via the CanChangeTrackingBeEnabled property"
+  },
+  {
+   "product": "powerapps",
+   "icon": "gear",
+   "productLabel": "Power Apps",
+   "title": "Enable Track changes on table",
+   "actions": [
+    "Track changes",
+    "advanced options"
+   ],
+   "evidence": "Enable Track changes in a table's advanced options in Power Apps"
+  },
+  {
+   "product": "dataverse",
+   "icon": "bolt",
+   "productLabel": "Dataverse",
+   "title": "Request changed records",
+   "actions": [
+    "odata.track-changes",
+    "Web API request"
+   ],
+   "evidence": "request changes with the odata.track-changes header"
+  },
+  {
+   "product": "dataverse",
+   "icon": "link",
+   "productLabel": "Dataverse",
+   "title": "Store the returned delta link",
+   "actions": [
+    "delta link"
+   ],
+   "evidence": "store the returned delta link"
+  },
+  {
+   "product": "generic",
+   "icon": "db",
+   "productLabel": "External database",
+   "title": "Advance checkpoint after commit",
+   "actions": [
+    "commit changes",
+    "advance checkpoint"
+   ],
+   "evidence": "never advance the checkpoint before the external database commits the changes"
+  }
+ ],
+ "punchline": [
+  "Only changed records",
+  "Checkpoint after commit"
+ ]
+}

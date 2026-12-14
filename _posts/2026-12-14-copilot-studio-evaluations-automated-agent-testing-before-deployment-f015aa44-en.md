@@ -38,6 +38,12 @@ faq:
 - question: What passing score should a Copilot Studio evaluation use?
   answer: Set a passing score of 70 out of 100 so only high quality answers receive
     a pass.
+animation:
+  video: /assets/img/animations/f015aa4430f865fa3d8b0ea1-en.mp4
+  poster: /assets/img/animations/f015aa4430f865fa3d8b0ea1-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A five step Copilot Studio flow shows creating a CSV of test questions and expected responses, importing it from Evaluate, choosing Compare meaning, setting a passing score and runner account, then reviewing the report."
 ---
 
 ## TL;DR

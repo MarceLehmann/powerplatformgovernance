@@ -42,6 +42,12 @@ faq:
     sync?
   answer: It appears as a deleted-entity object containing the record id and the reason
     deleted, which the consuming system must apply as a deletion or soft deletion.
+animation:
+  video: /assets/img/animations/4be2458ca0fc8d087c50a8d0-en.mp4
+  poster: /assets/img/animations/4be2458ca0fc8d087c50a8d0-en.poster.webp
+  width: 800
+  height: 450
+  alt: "Sequence shows Dataverse change tracking setup and sync flow: check eligibility, enable Track changes, request with odata.track-changes, store the delta link, then advance the checkpoint only after commit."
 ---
 
 ## TL;DR
