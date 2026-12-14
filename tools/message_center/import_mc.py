@@ -46,14 +46,14 @@ RUNS_DIR = HERE / "runs"
 
 SERVICES = {"Power Platform", "Microsoft Copilot (Power Platform)", "Microsoft Dataverse", "Power Apps",
             "Power Apps in Microsoft 365", "Microsoft Power Automate", "Microsoft Power Automate in Microsoft 365",
-            "Power BI", "Dynamics 365 Apps"}
+            "Power BI"}  # «Dynamics 365 Apps» zaehlt nur zusammen mit einem dieser Dienste oder einem Titelwort (CONTRACT.md Fassung 2)
 TITLE_RE = re.compile(r"Power Apps|Power Automate|Power Platform|Power Pages|Dataverse|Copilot Studio", re.I)
 MC_LINK = "https://admin.microsoft.com/AdminPortal/home#/MessageCenter/:/messages/"
-LEARN_RAW = "https://raw.githubusercontent.com/MicrosoftDocs/power-platform/main/power-platform/important-changes-coming.md"
 LEARN_URL = "https://learn.microsoft.com/en-us/power-platform/important-changes-coming"
-LEARN_PATH = "power-platform/important-changes-coming.md"
+LEARN_MD_URL = LEARN_URL + "?accept=text/markdown"
 SUMMARY_MODEL = "gpt-62-sol"
 REVIEW_MODEL = "gpt-62-astra"
+SINCE_DEFAULT = "2026-07-01"  # Erstimport Learn: nur Abschnitte mit einem Datum ab hier (Ersatz fuer «seit 01.07.2026 geaendert», Blame ist ohne Repo nicht mehr moeglich)
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October",
           "November", "December"]
 
@@ -188,68 +188,95 @@ def learn_dates(text):
     return full, month_only
 
 
-def fetch_blame():
-    q = ('query { repository(owner:"MicrosoftDocs", name:"power-platform") { object(expression:"main") { ... on Commit '
-         '{ blame(path:"%s") { ranges { startingLine endingLine commit { committedDate } } } } } } }' % LEARN_PATH)
-    try:
-        r = subprocess.run(["gh", "api", "graphql", "-f", "query=" + q], capture_output=True, text=True, timeout=120)
-        if r.returncode:
-            return None
-        rg = json.loads(r.stdout)["data"]["repository"]["object"]["blame"]["ranges"]
-        return [(x["startingLine"], x["endingLine"], x["commit"]["committedDate"]) for x in rg]
-    except Exception:
-        return None
-
-
-def fetch_learn(today):
-    raw = urllib.request.urlopen(LEARN_RAW, timeout=120).read().decode("utf-8")
-    lines = raw.split("\n")
-    ms_date = None
-    mm = re.search(r"^ms\.date:\s*(\d+)/(\d+)/(\d+)", raw, re.M)
-    if mm:
-        ms_date = "%s-%02d-%02dT00:00:00Z" % (mm.group(3), int(mm.group(1)), int(mm.group(2)))
-    blame = fetch_blame()
-    secs, cur, fence = [], None, False
-    for i, ln in enumerate(lines, 1):
+def fetch_learn(today, state):
+    """Learn-Seite als Markdown (CONTRACT.md Fassung 2.2, ?accept=text/markdown): je H2 ein Abschnitt, Hash je Abschnitt.
+    last_modified: aendert sich der Hash, gilt der Zeitpunkt des Laufs. start_date: aus dem Text, sonst Datum der ersten Sichtung (approx).
+    Zustand state["learn_seen"][id] = first_seen, body_hash, last_modified (unabhaengig vom Veroeffentlichungsstatus)."""
+    req = urllib.request.Request(LEARN_MD_URL, headers={"User-Agent": "Mozilla/5.0 (compatible; governance-message-center)"})
+    raw = urllib.request.urlopen(req, timeout=120).read().decode("utf-8")
+    raw = re.sub(r"\A---\n.*?\n---\n", "", raw, count=1, flags=re.S)  # Front Matter der Seite entfernen
+    parts, fence = [], False
+    for ln in raw.split("\n"):
         if ln.startswith("```"):
             fence = not fence
         if not fence and ln.startswith("## ") and not ln.startswith("###"):
-            if cur:
-                cur["end"] = i - 1
-            cur = {"heading": ln[3:].strip(), "start": i, "end": len(lines)}
-            secs.append(cur)
-    out, seen = [], {}
-    for s in secs:
-        if s["heading"].lower().startswith("other deprecation"):
+            parts.append([ln[3:].strip(), []])
+        elif parts:
+            parts[-1][1].append(ln)
+    now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    seen = state.setdefault("learn_seen", {})
+    out, used = [], {}
+    for h, body_lines in parts:
+        if h.lower().startswith("other deprecation"):
             continue
-        body_md = "\n".join(lines[s["start"]:s["end"]])
-        text = learn_clean(body_md)
-        if blame:
-            ds = [d for (a, b, d) in blame if not (b < s["start"] or a > s["end"])]
-            first, last = (min(ds), max(ds)) if ds else (ms_date, ms_date)
-        else:
-            first = last = ms_date
-        anchor = learn_anchor(s["heading"])
+        anchor = learn_anchor(h)
+        text = learn_clean("\n".join(body_lines))
         slug = re.sub(r"-+", "-", re.sub(r"[^a-z0-9-]", "", anchor))[:80].strip("-") or "eintrag"
-        if slug in seen:
-            seen[slug] += 1
-            slug += "-%d" % seen[slug]
+        if slug in used:
+            used[slug] += 1
+            slug += "-%d" % used[slug]
         else:
-            seen[slug] = 1
-        full, month_only = learn_dates(s["heading"] + "\n" + text)
-        arb = next(iter(full)) if len(full) == 1 else None
-        h = s["heading"]
-        tags = ["Retirement"] if re.search(r"retire|retirement|deprecat|end of (support|availability)|removal|sunset", h, re.I) else []
+            used[slug] = 1
+        mid = "LEARN-" + slug
+        hsh = hashlib.sha256((h + "\n" + text).encode("utf-8")).hexdigest()[:16]
+        sk = state["items"].get(mid)
+        rec = seen.get(mid)
+        if rec is None:
+            if sk and sk.get("status") == "published":  # vor Fassung 2.1 veroeffentlicht: Zeitangaben uebernehmen, nicht neu zusammenfassen
+                rec = {"first_seen": sk["last_modified"][:10], "body_hash": hsh, "last_modified": sk["last_modified"]}
+                sk["body_hash"] = body_hash({"_source_text": h + "\n" + text})
+            else:
+                rec = {"first_seen": today, "body_hash": hsh, "last_modified": now}
+        elif rec.get("src") != "md":  # Quelle von HTML auf Markdown umgestellt (Fassung 2.2): Hash uebernehmen, keine Aenderung melden
+            rec["body_hash"] = hsh
+            if sk and sk.get("status") == "published":
+                sk["body_hash"] = body_hash({"_source_text": h + "\n" + text})
+        elif rec["body_hash"] != hsh:
+            rec.update(body_hash=hsh, last_modified=now)
+        rec["src"] = "md"
+        seen[mid] = rec
+        full, month_only = learn_dates(h + "\n" + text)
+        arb = learn_deadline(text)
+        sd = learn_start(text, arb)
+        approx = sd is None
+        tags = learn_tags(h)
         imp, rule = mc_lib.compute_importance(None, tags, arb, today)
         out.append({
-            "id": "LEARN-" + slug, "source": "learn", "source_url": LEARN_URL + "#" + anchor,
+            "id": mid, "source": "learn", "source_url": LEARN_URL + "#" + anchor,
             "title_original": h, "products": learn_products(h, text), "category": None, "tags": tags,
-            "start_date": (first or today)[:10], "last_modified": (last or ms_date or today + "T00:00:00Z"),
+            "start_date": sd or rec["first_seen"], "start_date_approx": approx, "last_modified": rec["last_modified"],
             "action_required_by": arb, "importance": imp, "_rule": rule,
-            "_source_text": h + "\n" + text, "_future_signal": any(d >= today for d in (full | month_only)),
-            "_start_approx": True,
+            "_source_text": h + "\n" + text, "_future_signal": any(d >= SINCE_DEFAULT for d in (full | month_only)),
         })
-    return out, bool(blame)
+    return out, True
+
+
+def _iso(m):
+    return "%04d-%02d-%02d" % (int(m.group(3)), MONTHS.index(m.group(1)) + 1, int(m.group(2)))
+
+
+DATE_PAT = r"(%s) (\d{1,2}), (\d{4})" % "|".join(MONTHS)
+
+
+def learn_deadline(text):
+    """Frist nur, wenn genau ein Datum eindeutig als Frist genannt ist (by, until, on or after, starting, effective)."""
+    found = {_iso(m) for m in re.finditer(r"\b(?:by|until|on or after|starting(?: on)?|effective)\s+(?:the\s+)?" + DATE_PAT, text, re.I)}
+    return next(iter(found)) if len(found) == 1 else None
+
+
+def learn_start(text, arb):
+    """Erstes ausgeschriebenes Datum im Abschnitt, das vor der Frist liegt. Ohne Frist oder Treffer: None (dann Commit-Datum)."""
+    if not arb:
+        return None
+    for m in re.finditer(DATE_PAT, text):
+        d = _iso(m)
+        if d < arb:
+            return d
+    return None
+
+
+def learn_tags(h):
+    return ["Retirement"] if re.search(r"retire|deprecat|end of support|removal|no longer", h, re.I) else []
 
 
 def learn_products(h, text):
@@ -266,7 +293,7 @@ SUMMARY_SYS = """Du schreibst für powerplatformgovernance.com (Marcel Lehmann, 
 Regeln, alle verbindlich:
 - Eigene Worte. Keine Sätze aus der Quelle übernehmen, nie acht oder mehr Wörter in Folge gleich. Keine Satz-für-Satz-Übersetzung.
 - Fakten nur aus der Quelle. Nichts ergänzen, nichts vermuten, keine Preise, Versionen oder Termine erfinden. Nenne ein Datum nur, wenn es in der Quelle steht, und dann genau so. Nenne die Frist aus dem Feld action_required_by, wenn sie gesetzt ist.
-- Deutsch: Du-Form, Schweizer Rechtschreibung (ss, nie ß). Datumsangaben im Deutschen ausgeschrieben deutsch («1. Januar 2027»), im Englischen englisch («January 1, 2027»). Beträge wie in der Quelle, in Schweizer Schreibweise (2'000). Power-Platform-Fachbegriffe bleiben englisch (Environment, Maker, Connector, Tenant, Copilot Studio). Englisch: einfaches, klares Englisch.
+- Deutsch: Du-Form, Schweizer Rechtschreibung (ss, nie ß). Eine Abkündigung oder das Ende einer Funktion heisst «Abkündigung» oder «Ende», nie «Einstellung» (das Wort bleibt für Settings). Datumsangaben im Deutschen ausgeschrieben deutsch («1. Januar 2027»), im Englischen englisch («January 1, 2027»). Beträge wie in der Quelle, in Schweizer Schreibweise (2'000). Power-Platform-Fachbegriffe bleiben englisch (Environment, Maker, Connector, Tenant, Copilot Studio). Englisch: einfaches, klares Englisch.
 - Keine Gedankenstriche (weder – noch —), keine Emojis, keine Floskeln (zum Beispiel «zusammenfassend», «wichtig zu wissen», «spannend»), kein Fazit, keine Reflex-Dreierreihen, kein Chatbot-Ton. Kurze Sätze, direkt, ohne Verkaufssprache.
 - Zielgruppe (who) nur so eng oder weit, wie die Quelle sie nennt. Nenne keine Rolle (zum Beispiel «Admins»), wenn die Quelle nur Organisationen, Nutzer oder Umgebungen nennt. Übernimmt die Quelle eine Einschränkung (Region wie CHE, Produkt, Funktion, Gruppe ausgenommen), nenne sie.
 - Aus «kann» oder «darf» wird keine Zusage und aus «bleibt wie bisher» keine neue Aussage. Bleib bei der Reichweite der Quelle.
@@ -385,6 +412,47 @@ def summarize_and_review(fo, it):
 
 # ------------------------------------------------------------------ Zustand
 
+def prune_and_refresh(msgs, current, state, failed, today):
+    """Ohne Modellaufruf (CONTRACT.md Fassung 2):
+    1. Veroeffentlichte Message-Center-Eintraege, die der Filter nicht mehr erfasst, aus _message_center entfernen, im state «out_of_scope».
+    2. Bedeutung aller veroeffentlichten Eintraege neu berechnen (Frist kann ablaufen); bei Learn zusaetzlich Tags, Datum, Frist neu ableiten."""
+    removed, changed = [], 0
+    for mid, st in list(state["items"].items()):
+        m = msgs.get(mid)
+        if st.get("status") == "published" and m is not None and not mc_relevant(m):
+            for lang in ("de", "en"):
+                p = mc_lib.COLLECTION / ("%s-%s.md" % (mc_lib.slug_of(mid), lang))
+                if p.is_file():
+                    p.unlink()
+            st["status"] = "out_of_scope"
+            removed.append(mid)
+    for mid in list(failed):
+        m = msgs.get(mid)
+        if m is not None and not mc_relevant(m):
+            failed.pop(mid)
+            state["items"][mid] = {"last_modified": m["lastModifiedDateTime"], "status": "out_of_scope"}
+            removed.append(mid)
+    for it in current:
+        if state["items"].get(it["id"], {}).get("status") != "published":
+            continue
+        for lang in ("de", "en"):
+            p = mc_lib.COLLECTION / ("%s-%s.md" % (mc_lib.slug_of(it["id"]), lang))
+            if not p.is_file():
+                continue
+            old = p.read_text(encoding="utf-8")
+            text = old
+            if it["source"] == "learn":
+                text = mc_lib.set_fm(text, "tags", it["tags"])
+                text = mc_lib.set_fm(text, "start_date", it["start_date"])
+                text = mc_lib.set_fm(text, "start_date_approx", True if it.get("start_date_approx") else None)
+                text = mc_lib.set_fm(text, "action_required_by", it["action_required_by"])
+            text = mc_lib.set_fm(text, "importance", it["importance"])
+            if text != old:
+                p.write_text(text, encoding="utf-8", newline="\n")
+                changed += 1
+    return {"out_of_scope_entfernt": removed, "dateien_neu_berechnet": changed}
+
+
 def load_json(p, default):
     return json.loads(p.read_text(encoding="utf-8")) if p.is_file() else default
 
@@ -416,6 +484,7 @@ def main():
     state = load_json(STATE_FILE, {"items": {}})
     failed = load_json(FAILED_FILE, {})
     items, info = [], {}
+    msgs, mc_all, learn_all = {}, [], []
 
     if not a.no_mc:
         msgs, per = fetch_mc()
@@ -423,9 +492,11 @@ def main():
         info["mc_tenants_abgerufen"] = per
         info["mc_gesamt"] = len(msgs)
         info["mc_gefiltert"] = len(sel)
-        items += [mc_item_base(m, today) for m in sel]
+        mc_all = [mc_item_base(m, today) for m in sel]
+        items += mc_all
     if not a.no_learn:
-        learn, blame_ok = fetch_learn(today)
+        learn, blame_ok = fetch_learn(today, state)
+        learn_all = learn
         info["learn_abschnitte"] = len(learn)
         info["learn_blame_ok"] = blame_ok
         for it in learn:
@@ -433,10 +504,15 @@ def main():
             if known:
                 keep = known.get("body_hash") != body_hash(it)
             else:
-                keep = it["_future_signal"] or it["last_modified"][:10] >= a.since
+                keep = it["_future_signal"]
             if keep:
                 items.append(it)
         info["learn_erstimport_gefiltert"] = sum(1 for i in items if i["source"] == "learn")
+
+    if not a.plan:
+        info.update(prune_and_refresh(msgs, mc_all + learn_all, state, failed, today))
+        save_json(STATE_FILE, state)
+        save_json(FAILED_FILE, failed)
 
     only = {x.strip() for x in a.only.split(",") if x.strip()}
     todo = []

@@ -4,8 +4,11 @@ layout: default
 {% include lang.html %}
 {% assign de = false %}{% if page.lang == 'de' %}{% assign de = true %}{% endif %}
 {% if de %}{% assign date_fmt = '%d.%m.%Y' %}{% else %}{% assign date_fmt = '%Y-%m-%d' %}{% endif %}
-{% assign imp_de = page.importance | replace: 'hoch', 'Hoch' | replace: 'mittel', 'Mittel' | replace: 'niedrig', 'Niedrig' %}
-{% if page.importance == 'hoch' %}{% assign imp_en = 'High' %}{% elsif page.importance == 'mittel' %}{% assign imp_en = 'Medium' %}{% else %}{% assign imp_en = 'Low' %}{% endif %}
+{% assign today = site.time | date: '%Y-%m-%d' %}
+{% assign expired = false %}{% if page.action_required_by and page.action_required_by < today %}{% assign expired = true %}{% endif %}
+{% assign imp = page.importance %}{% if expired %}{% assign imp = 'niedrig' %}{% endif %}
+{% assign imp_de = imp | replace: 'hoch', 'Hoch' | replace: 'mittel', 'Mittel' | replace: 'niedrig', 'Niedrig' %}
+{% if imp == 'hoch' %}{% assign imp_en = 'High' %}{% elsif imp == 'mittel' %}{% assign imp_en = 'Medium' %}{% else %}{% assign imp_en = 'Low' %}{% endif %}
 
 <link rel="stylesheet" href="{{ '/assets/css/message-center.css' | relative_url }}">
 
@@ -21,10 +24,10 @@ layout: default
 
   <dl class="mc-facts">
     <div><dt>{% if page.source == 'learn' %}{% if de %}Learn-Eintrag{% else %}Learn entry{% endif %}{% else %}Message Center{% endif %}</dt><dd>{{ page.msg_id }}</dd></div>
-    <div><dt>{% if de %}Datum{% else %}Date{% endif %}</dt><dd>{{ page.start_date | date: date_fmt }}</dd></div>
+    <div><dt>{% if de %}Datum{% else %}Date{% endif %}</dt><dd>{{ page.start_date | date: date_fmt }}{% if page.start_date_approx %} ({% if de %}ungefähr{% else %}approx.{% endif %}){% endif %}</dd></div>
     <div><dt>{% if de %}Aktualisiert{% else %}Updated{% endif %}</dt><dd>{{ page.last_modified | date: date_fmt }}</dd></div>
-    {% if page.action_required_by %}<div><dt>{% if de %}Frist{% else %}Deadline{% endif %}</dt><dd><strong>{{ page.action_required_by | date: date_fmt }}</strong></dd></div>{% endif %}
-    <div><dt>{% if de %}Bedeutung{% else %}Importance{% endif %}</dt><dd class="mc-imp mc-imp-{{ page.importance }}">{% if de %}{{ imp_de }}{% else %}{{ imp_en }}{% endif %}</dd></div>
+    {% if page.action_required_by %}<div><dt>{% if de %}Frist{% else %}Deadline{% endif %}</dt><dd><strong>{{ page.action_required_by | date: date_fmt }}</strong>{% if expired %} ({% if de %}Frist abgelaufen{% else %}deadline passed{% endif %}){% endif %}</dd></div>{% endif %}
+    <div><dt>{% if de %}Bedeutung{% else %}Importance{% endif %}</dt><dd class="mc-imp mc-imp-{{ imp }}">{% if de %}{{ imp_de }}{% else %}{{ imp_en }}{% endif %}</dd></div>
     <div><dt>{% if de %}Produkte{% else %}Products{% endif %}</dt><dd>{{ page.products | join: ', ' }}</dd></div>
   </dl>
 
@@ -38,7 +41,7 @@ layout: default
   <p>{{ page.how }}</p>
 
   <h2 class="mc-h">{% if de %}Bedeutung{% else %}Why it matters{% endif %}</h2>
-  <p><strong>{% if de %}{{ imp_de }}{% else %}{{ imp_en }}{% endif %}:</strong> {{ page.importance_reason }}</p>
+  <p><strong>{% if de %}{{ imp_de }}{% else %}{{ imp_en }}{% endif %}:</strong> {% if expired %}{% if de %}Die Frist vom {{ page.action_required_by | date: date_fmt }} ist abgelaufen.{% else %}The deadline of {{ page.action_required_by | date: date_fmt }} has passed.{% endif %}{% else %}{{ page.importance_reason }}{% endif %}</p>
 
   <h2 class="mc-h">{% if de %}Quelle{% else %}Source{% endif %}</h2>
   {% if page.source == 'learn' %}

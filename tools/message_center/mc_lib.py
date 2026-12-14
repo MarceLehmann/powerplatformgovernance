@@ -4,11 +4,11 @@
 Wird vom Importskript (import_mc.py) und von der GitHub Action (publish_payload.py) genutzt, damit beide
 exakt dieselben Dateien erzeugen. Schnittstelle: CONTRACT.md in diesem Ordner (verbindlich).
 
-Bedeutungsregel (CONTRACT.md, Abschnitt Bedeutung), wird im Code berechnet, nie vom Modell:
-  hoch    action_required_by gesetzt und heute oder in der Zukunft, oder Tag Retirement oder Breaking change,
-          oder category preventOrFixIssue
-  mittel  category planForChange (ohne Frist) oder Tag Admin impact
-  niedrig sonst (stayInformed)
+Bedeutungsregel (CONTRACT.md Fassung 2, Abschnitt Bedeutung), wird im Code berechnet, nie vom Modell:
+  hoch    action_required_by heute oder in der Zukunft; ohne Frist: Tag Retirement oder Breaking change oder preventOrFixIssue
+  mittel  category planForChange oder Tag Admin impact (ohne abgelaufene Frist)
+  niedrig sonst (stayInformed) und jede abgelaufene Frist (Anzeige «Frist abgelaufen»)
+  Bei jedem Lauf neu berechnet (refresh_derived in import_mc.py), ohne Modellaufruf.
 """
 import datetime as dt
 import json
@@ -39,22 +39,28 @@ BAD_SZ = "ß"
 
 # ------------------------------------------------------------------ Regeln
 
+def is_expired(action_required_by, today=None):
+    today = today or dt.date.today().isoformat()
+    return bool(action_required_by) and action_required_by < today
+
+
 def compute_importance(category, tags, action_required_by, today=None):
-    """Bedeutung nach CONTRACT.md. action_required_by: YYYY-MM-DD oder None."""
+    """Bedeutung nach CONTRACT.md Fassung 2. Stichtag ist der Tag des Laufs. action_required_by: YYYY-MM-DD oder None."""
     today = today or dt.date.today().isoformat()
     tagset = {t.strip().lower() for t in (tags or [])}
-    if action_required_by and action_required_by >= today:
-        return "hoch", "Frist in der Zukunft"
+    if action_required_by:
+        if action_required_by >= today:
+            return "hoch", "Frist in der Zukunft"
+        return "niedrig", "Frist abgelaufen"
     if tagset & {"retirement", "breaking change"}:
-        return "hoch", "Tag Retirement oder Breaking change"
+        return "hoch", "Tag Retirement oder Breaking change ohne Frist"
     if category == "preventOrFixIssue":
-        return "hoch", "Kategorie preventOrFixIssue"
+        return "hoch", "Kategorie preventOrFixIssue ohne Frist"
     if category == "planForChange":
         return "mittel", "Kategorie planForChange"
     if "admin impact" in tagset:
         return "mittel", "Tag Admin impact"
     return "niedrig", "Kategorie stayInformed oder ohne Handlungsbezug"
-
 
 GROUP_RULES = [  # (Gruppe, Suchbegriffe in Diensten und Originaltitel, kleingeschrieben)
     ("power-apps", ("power apps",)),
@@ -99,6 +105,8 @@ def validate_item(it):
         err.append("start_date Format")
     if not ISO_RE.match(str(it["last_modified"])):
         err.append("last_modified Format")
+    if "start_date_approx" in it and not isinstance(it["start_date_approx"], bool):
+        err.append("start_date_approx muss bool sein")
     a = it["action_required_by"]
     if a is not None and not DATE_RE.match(str(a)):
         err.append("action_required_by Format")
@@ -155,6 +163,7 @@ def render_file(it, lang):
         ("category", it.get("category")),
         ("tags", it.get("tags") or []),
         ("start_date", it["start_date"]),
+        ("start_date_approx", True if it.get("start_date_approx") else None),
         ("last_modified", it["last_modified"]),
         ("action_required_by", it["action_required_by"]),
         ("importance", it["importance"]),
@@ -180,6 +189,18 @@ def _existing_last_modified(path):
         return None
     m = re.search(r'^last_modified: "([^"]+)"', path.read_text(encoding="utf-8"), re.M)
     return m.group(1) if m else None
+
+
+def set_fm(text, key, value):
+    """Setzt oder entfernt (value None) ein Front-Matter-Feld im Dateitext."""
+    pat = re.compile(r"^%s: .*\n" % re.escape(key), re.M)
+    line = "" if value is None else "%s: %s\n" % (key, _q(value))
+    if pat.search(text):
+        return pat.sub(lambda m: line, text, count=1)
+    if not line:
+        return text
+    idx = text.index("\n---", 4)
+    return text[:idx + 1] + line + text[idx + 1:]
 
 
 def write_item(it, root=None):

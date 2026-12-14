@@ -1,0 +1,60 @@
+{
+ "bestanden": 30,
+ "dateien": {
+  "created": 30,
+  "unchanged": 0,
+  "updated": 0
+ },
+ "dateien_neu_berechnet": 6,
+ "datum": "2026-12-14",
+ "durchgefallen": 12,
+ "foundry": {
+  "deckel": 140,
+  "http_versuche": 119,
+  "je_deployment": {
+   "gpt-62-astra": {
+    "calls": 49,
+    "kosten_usd": 0.687656,
+    "raus": 5776,
+    "rein": 57077
+   },
+   "gpt-62-sol": {
+    "calls": 70,
+    "kosten_usd": 0.5592096,
+    "raus": 26494,
+    "rein": 100534
+   }
+  },
+  "kosten_usd_geschaetzt": 1.247
+ },
+ "je_bedeutung": {
+  "hoch": 13,
+  "mittel": 3,
+  "niedrig": 14
+ },
+ "je_quelle": {
+  "learn": 11,
+  "message-center": 19
+ },
+ "learn_abschnitte": 103,
+ "learn_blame_ok": true,
+ "learn_erstimport_gefiltert": 14,
+ "mc_gefiltert": 74,
+ "mc_gesamt": 781,
+ "mc_tenants_abgerufen": {
+  "MC_KMU": 780,
+  "MC_LWS": 429
+ },
+ "nicht_verarbeitet_deckel": [],
+ "out_of_scope_entfernt": [
+  "MC1502773",
+  "MC1528937",
+  "MC1538980",
+  "MC1552365",
+  "MC1588605",
+  "MC1536059",
+  "MC1557570",
+  "MC1557671"
+ ],
+ "zu_verarbeiten": 42
+}

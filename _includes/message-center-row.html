@@ -1,10 +1,13 @@
 {%- assign e = include.e -%}
+{%- assign eimp = e.importance -%}
+{%- assign expired = false -%}
+{%- if e.action_required_by and e.action_required_by < include.today -%}{%- assign expired = true -%}{%- assign eimp = 'niedrig' -%}{%- endif -%}
 {%- if include.lang == 'de' -%}
-  {%- assign imp = e.importance | replace: 'hoch', 'Hoch' | replace: 'mittel', 'Mittel' | replace: 'niedrig', 'Niedrig' -%}
+  {%- assign imp = eimp | replace: 'hoch', 'Hoch' | replace: 'mittel', 'Mittel' | replace: 'niedrig', 'Niedrig' -%}
 {%- else -%}
-  {%- if e.importance == 'hoch' -%}{%- assign imp = 'High' -%}{%- elsif e.importance == 'mittel' -%}{%- assign imp = 'Medium' -%}{%- else -%}{%- assign imp = 'Low' -%}{%- endif -%}
+  {%- if eimp == 'hoch' -%}{%- assign imp = 'High' -%}{%- elsif eimp == 'mittel' -%}{%- assign imp = 'Medium' -%}{%- else -%}{%- assign imp = 'Low' -%}{%- endif -%}
 {%- endif -%}
-<li class="mc-row mc-imp-{{ e.importance }}" data-products="{{ e.product_groups | join: ' ' }}" data-importance="{{ e.importance }}" data-source="{{ e.source }}" data-deadline="{% if include.deadline %}1{% else %}0{% endif %}">
+<li class="mc-row mc-imp-{{ eimp }}" data-products="{{ e.product_groups | join: ' ' }}" data-importance="{{ eimp }}" data-source="{{ e.source }}" data-deadline="{% if include.deadline %}1{% else %}0{% endif %}">
   <div class="mc-when">
     {%- if include.deadline -%}
       <span class="mc-label">{% if include.lang == 'de' %}Frist{% else %}Deadline{% endif %}</span> <strong>{{ e.action_required_by | date: include.date_fmt }}</strong>
@@ -14,7 +17,7 @@
   </div>
   <div class="mc-main">
     <a class="mc-title" href="{{ e.url | relative_url }}">{{ e.title }}</a>
-    <div class="mc-meta">{{ e.msg_id }} · {{ e.products | join: ', ' }} · {% if include.lang == 'de' %}Bedeutung{% else %}Importance{% endif %} <span class="mc-imp mc-imp-{{ e.importance }}">{{ imp }}</span></div>
+    <div class="mc-meta">{{ e.msg_id }} · {{ e.products | join: ', ' }} · {% if include.lang == 'de' %}Bedeutung{% else %}Importance{% endif %} <span class="mc-imp mc-imp-{{ eimp }}">{{ imp }}</span>{% if expired %} · {% if include.lang == 'de' %}Frist abgelaufen{% else %}deadline passed{% endif %}{% endif %}</div>
     <p class="mc-what">{{ e.what | truncate: 230 }}</p>
   </div>
 </li>

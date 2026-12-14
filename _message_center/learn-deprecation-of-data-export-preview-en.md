@@ -14,7 +14,6 @@ product_groups: ["power-platform"]
 tags: ["Retirement"]
 start_date: "2026-11-23"
 last_modified: "2026-11-23T16:38:45Z"
-action_required_by: "2026-12-01"
 importance: "hoch"
 importance_reason: "Switch by the deadline to keep receiving inventory data after the export ends."
 who: "This affects Power Platform admins who use the preview export for inventory."
@@ -22,4 +21,5 @@ what: "Microsoft is retiring the admin center's preview export feature in stages
 how: "Compare the preview export with the Power Platform inventory API before migrating. Switch to the API by December 1, 2026, if you still need inventory data."
 review_model: "gpt-62-astra"
 sitemap: true
+start_date_approx: true
 ---

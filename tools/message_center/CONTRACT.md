@@ -29,13 +29,23 @@ Gilt für den Seitenbau (Branch feat/message-center, Repo MarceLehmann/powerplat
 | how_de / how_en | string | ja | Was tun (konkrete Schritte, max. 600 Zeichen) |
 | review | `{ "model": "...", "passed": true, "notes": "..." }` | ja | KI-Prüfschritt, nur `passed: true` wird gesendet |
 
-## Bedeutung
-- hoch: `action_required_by` gesetzt und in der Zukunft, oder Tag Retirement/Breaking change, oder category preventOrFixIssue
-- mittel: category planForChange ohne Frist, oder Admin impact
-- niedrig: sonst (stayInformed)
+## Bedeutung (Fassung 2, Koordinator 14.12.2026 abends)
+Stichtag ist der Tag des Laufs.
+- hoch: `action_required_by` in der Zukunft; oder Tag Retirement/Breaking change bzw. category preventOrFixIssue, sofern keine Frist gesetzt ist oder die Frist in der Zukunft liegt
+- mittel: category planForChange oder Tag Admin impact, ohne abgelaufene Frist
+- niedrig: sonst (stayInformed) und alle Einträge mit abgelaufener Frist (Anzeige «Frist abgelaufen»)
+Der Flow berechnet die Bedeutung beim Senden. Die Neuberechnung aller veröffentlichten Einträge (Frist kann ablaufen) macht die Website selbst: die Action `publish-message-center.yml` hat zusätzlich einen täglichen Zeitplan (05:30 UTC), der alle Dateien in `_message_center/` aus action_required_by, category und tags neu einstuft und nur bei Änderung committet. Kein Modellaufruf.
 
-## Filter Message Center
-services enthält eines von: Power Platform, Microsoft Copilot (Power Platform), Microsoft Dataverse, Power Apps, Power Apps in Microsoft 365, Microsoft Power Automate, Microsoft Power Automate in Microsoft 365, Power BI, Dynamics 365 Apps; oder Titel nennt Power Apps, Power Automate, Power Platform, Power Pages, Dataverse oder Copilot Studio. Beide Tenants (MC_KMU_*, MC_LWS_*), Dedup über id.
+## Filter Message Center (Fassung 2)
+services enthält eines von: Power Platform, Microsoft Copilot (Power Platform), Microsoft Dataverse, Power Apps, Power Apps in Microsoft 365, Microsoft Power Automate, Microsoft Power Automate in Microsoft 365, Power BI; oder Titel nennt Power Apps, Power Automate, Power Platform, Power Pages, Dataverse oder Copilot Studio. «Dynamics 365 Apps» zählt nur zusammen mit einem der genannten Dienste oder einem dieser Titelwörter. Beide Tenants (MC_KMU_*, MC_LWS_*), Dedup über id. Gleichlautende Meldungen mit verschiedener id bleiben getrennte Einträge.
+
+## Learn-Regeln
+- id `LEARN-<slug-des-H2>`, products aus dem Abschnitt (sonst `Power Platform`), category leer.
+- tags: `Retirement`, wenn die Überschrift retire, deprecat, end of support, removal oder «no longer» enthält.
+- Quelle (Fassung 2.2): https://learn.microsoft.com/en-us/power-platform/important-changes-coming?accept=text/markdown (Markdown mit Front Matter, gleiche H2 wie die frühere Rohdatei). Slug aus `<a name=...>`, sonst aus der Überschrift; doppelte Überschriften bekommen -2, -3. Das GitHub-Repo MicrosoftDocs/power-platform liefert seit 14.12. ca. 21:50 HTTP 404 (vom Koordinator nachgeprüft), darum kein Raw, kein Blame, keine Commits.
+- start_date: erstes ausgeschriebenes Datum im Abschnitt, das vor der Frist liegt; sonst das Datum, an dem der Abschnitt bei uns zum ersten Mal gesehen wurde, mit Feld `start_date_approx: true`.
+- last_modified: Hash des Abschnittstexts ändert sich, dann Laufdatum. Seitenweites `ms.date`/«Last updated» der Learn-Seite nur als Zusatzhinweis.
+- action_required_by: nur ein eindeutig als Frist genanntes Datum (by, until, on or after, starting, effective), sonst null.
 
 ## Texte
 Deutsch mit Schweizer ss, keine Gedankenstriche, keine Floskeln, keine Originalsätze kopieren.

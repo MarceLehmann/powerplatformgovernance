@@ -1,8 +1,63 @@
 {
  "items": {
+  "LEARN-deprecation-of-ai-generated-descriptions-for-canvas-apps": {
+   "body_hash": "5925319e8fa808db",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "status": "published"
+  },
+  "LEARN-deprecation-of-ai-generated-descriptions-for-model-driven-apps": {
+   "body_hash": "1c5fa7d5f20921a9",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "status": "published"
+  },
+  "LEARN-deprecation-of-cross-environment-comment-import-and-export": {
+   "body_hash": "cf51441351b71398",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "status": "published"
+  },
   "LEARN-deprecation-of-data-export-preview": {
-   "body_hash": "99f19a231d815ae9",
+   "body_hash": "7caf3ac6a27386ec",
    "last_modified": "2026-11-23T16:38:45Z",
+   "status": "published"
+  },
+  "LEARN-deprecation-of-formula-generation-and-power-apps-ideas-in-canvas-apps": {
+   "body_hash": "45a0df75eec5748b",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "status": "published"
+  },
+  "LEARN-deprecation-of-help-chatbot-in-power-automate-maker-portal": {
+   "body_hash": "0277a025594f0819",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "status": "published"
+  },
+  "LEARN-deprecation-of-power-automate-export-from-microsoft-visio": {
+   "body_hash": "64200a8fa90f6473",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "status": "published"
+  },
+  "LEARN-deprecation-of-proactive-control-rename-in-canvas-apps": {
+   "body_hash": "4b1cb09ccf59d170",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "status": "published"
+  },
+  "LEARN-deprecation-of-record-level-copresence-in-model-driven-apps": {
+   "body_hash": "aad116cde5cd54ca",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "status": "published"
+  },
+  "LEARN-deprecation-of-the-power-automate-mobile-app": {
+   "body_hash": "d9f0f58d2bc0d667",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "status": "published"
+  },
+  "LEARN-retirement-of-copilot-in-the-designer-for-cloud-flows-and-agent-flows": {
+   "body_hash": "aa6ccc4aa0f1d3b1",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "status": "published"
+  },
+  "LEARN-retirement-of-describe-it-to-design-it-in-power-automate": {
+   "body_hash": "f2d209f373fa16ad",
+   "last_modified": "2026-12-14T21:12:33Z",
    "status": "published"
   },
   "MC1218421": {
@@ -20,6 +75,11 @@
    "last_modified": "2026-05-28T21:29:56.61Z",
    "status": "published"
   },
+  "MC1385583": {
+   "body_hash": "1f68dbab424e8fd7",
+   "last_modified": "2026-12-02T19:17:45.41Z",
+   "status": "published"
+  },
   "MC1402304": {
    "body_hash": "5c6a8a91c257870c",
    "last_modified": "2026-06-23T22:04:52.347Z",
@@ -28,6 +88,11 @@
   "MC1454393": {
    "body_hash": "bd612f484d909eca",
    "last_modified": "2026-08-14T00:07:39.323Z",
+   "status": "published"
+  },
+  "MC1458282": {
+   "body_hash": "fe538900645a5186",
+   "last_modified": "2026-08-24T23:15:51.443Z",
    "status": "published"
   },
   "MC1461529": {
@@ -73,6 +138,11 @@
   "MC1502773": {
    "body_hash": "2621bdbff46bbdf3",
    "last_modified": "2026-12-10T20:15:40.773Z",
+   "status": "out_of_scope"
+  },
+  "MC1505609": {
+   "body_hash": "230247347be70150",
+   "last_modified": "2026-12-09T22:20:41.237Z",
    "status": "published"
   },
   "MC1506229": {
@@ -83,6 +153,11 @@
   "MC1510951": {
    "body_hash": "a7c5cbb5e46f26a3",
    "last_modified": "2026-10-27T21:03:37.547Z",
+   "status": "published"
+  },
+  "MC1515841": {
+   "body_hash": "338582a492532b65",
+   "last_modified": "2026-10-20T18:42:26.597Z",
    "status": "published"
   },
   "MC1515917": {
@@ -108,7 +183,7 @@
   "MC1528937": {
    "body_hash": "2098a95ec398d64e",
    "last_modified": "2026-10-28T15:31:45.453Z",
-   "status": "published"
+   "status": "out_of_scope"
   },
   "MC1530697": {
    "body_hash": "85374d794e160e5c",
@@ -145,9 +220,28 @@
    "last_modified": "2026-10-31T03:56:54.7Z",
    "status": "published"
   },
+  "MC1535676": {
+   "body_hash": "9566f2885f629d8c",
+   "last_modified": "2026-11-02T18:10:25.183Z",
+   "status": "published"
+  },
+  "MC1536059": {
+   "last_modified": "2026-11-03T00:12:45.553Z",
+   "status": "out_of_scope"
+  },
+  "MC1536836": {
+   "body_hash": "4ebfc68c8ba15ce6",
+   "last_modified": "2026-11-03T14:28:34.32Z",
+   "status": "published"
+  },
   "MC1538980": {
    "body_hash": "52c8a3c41be8d6a6",
    "last_modified": "2026-11-04T23:42:05.57Z",
+   "status": "out_of_scope"
+  },
+  "MC1538998": {
+   "body_hash": "6016a984e3afd167",
+   "last_modified": "2026-11-05T00:07:36.897Z",
    "status": "published"
   },
   "MC1542062": {
@@ -168,12 +262,20 @@
   "MC1552365": {
    "body_hash": "fc7f579c00768899",
    "last_modified": "2026-11-14T03:40:17.39Z",
-   "status": "published"
+   "status": "out_of_scope"
   },
   "MC1557509": {
    "body_hash": "1aaef5d330cbc3a6",
    "last_modified": "2026-11-17T16:04:22.61Z",
    "status": "published"
+  },
+  "MC1557570": {
+   "last_modified": "2026-11-17T17:13:12.383Z",
+   "status": "out_of_scope"
+  },
+  "MC1557671": {
+   "last_modified": "2026-11-17T17:47:02.367Z",
+   "status": "out_of_scope"
   },
   "MC1558020": {
    "body_hash": "e8e2917f88cd145b",
@@ -183,6 +285,16 @@
   "MC1559394": {
    "body_hash": "c7dc14ef95cb3c08",
    "last_modified": "2026-12-09T20:47:11.597Z",
+   "status": "published"
+  },
+  "MC1560402": {
+   "body_hash": "5f23cf7455f0186b",
+   "last_modified": "2026-11-19T13:39:17.99Z",
+   "status": "published"
+  },
+  "MC1560499": {
+   "body_hash": "7b910827e8341a85",
+   "last_modified": "2026-11-19T15:15:39.533Z",
    "status": "published"
   },
   "MC1560951": {
@@ -195,6 +307,11 @@
    "last_modified": "2026-11-20T00:57:54.65Z",
    "status": "published"
   },
+  "MC1560996": {
+   "body_hash": "6c5592d89a65709d",
+   "last_modified": "2026-11-20T01:57:14.003Z",
+   "status": "published"
+  },
   "MC1561859": {
    "body_hash": "ba2583082f546fb6",
    "last_modified": "2026-11-20T15:22:06.233Z",
@@ -205,6 +322,11 @@
    "last_modified": "2026-11-20T15:26:54.303Z",
    "status": "published"
   },
+  "MC1566261": {
+   "body_hash": "7bfa5a3976d57acb",
+   "last_modified": "2026-12-11T17:31:49.02Z",
+   "status": "published"
+  },
   "MC1567221": {
    "body_hash": "20ebc6897e1f0e33",
    "last_modified": "2026-11-30T14:18:42.213Z",
@@ -213,6 +335,16 @@
   "MC1567320": {
    "body_hash": "b1a1b960d3a8ecb1",
    "last_modified": "2026-11-25T00:23:25.277Z",
+   "status": "published"
+  },
+  "MC1568574": {
+   "body_hash": "5a1b1f6676b6a62b",
+   "last_modified": "2026-11-25T21:05:20.567Z",
+   "status": "published"
+  },
+  "MC1572205": {
+   "body_hash": "2b5c778048029517",
+   "last_modified": "2026-11-28T22:15:38.307Z",
    "status": "published"
   },
   "MC1575196": {
@@ -240,9 +372,19 @@
    "last_modified": "2026-12-02T01:06:53.353Z",
    "status": "published"
   },
+  "MC1577303": {
+   "body_hash": "d54d1caad5bb616b",
+   "last_modified": "2026-12-03T00:41:08.807Z",
+   "status": "published"
+  },
   "MC1579698": {
    "body_hash": "9d15289bae57602d",
    "last_modified": "2026-12-04T18:51:39.543Z",
+   "status": "published"
+  },
+  "MC1579699": {
+   "body_hash": "9d15289bae57602d",
+   "last_modified": "2026-12-04T18:52:24.683Z",
    "status": "published"
   },
   "MC1582700": {
@@ -250,15 +392,660 @@
    "last_modified": "2026-12-07T14:20:11.317Z",
    "status": "published"
   },
+  "MC1586949": {
+   "body_hash": "bea926d04de18eea",
+   "last_modified": "2026-12-10T22:00:32Z",
+   "status": "published"
+  },
   "MC1586980": {
    "body_hash": "9853dc22cbec385d",
    "last_modified": "2026-12-10T17:45:34.893Z",
    "status": "published"
   },
+  "MC1588395": {
+   "body_hash": "e7af46b81463f425",
+   "last_modified": "2026-12-11T16:33:21.423Z",
+   "status": "published"
+  },
   "MC1588605": {
    "body_hash": "11ba45c263cbfef9",
    "last_modified": "2026-12-11T21:46:58.733Z",
+   "status": "out_of_scope"
+  },
+  "MC1591842": {
+   "body_hash": "4bea47e4a2c3d644",
+   "last_modified": "2026-12-14T13:38:44.22Z",
    "status": "published"
+  },
+  "MC1592076": {
+   "body_hash": "150857a4c40e0ebb",
+   "last_modified": "2026-12-14T17:31:46.417Z",
+   "status": "published"
+  }
+ },
+ "learn_seen": {
+  "LEARN-activity-editor-was-removed-in-model-driven-apps": {
+   "body_hash": "85b90ebf267f58bb",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-admin-mode-custom-message-deprecated": {
+   "body_hash": "8dbbc9efcb397dc3",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-ai-builder-image-classification-model-by-lobe-is-deprecated": {
+   "body_hash": "ad9895ac9a9bd283",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-ai-builder-text-classification-models-are-deprecated": {
+   "body_hash": "52fc3abd457972de",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-announcements-are-deprecated": {
+   "body_hash": "fb5398b4d9c5bbbc",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-automatic-record-creation-rules-and-sla-items-in-web-client-are-deprecated": {
+   "body_hash": "633b04f9f1bc1931",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-canvas-apps": {
+   "body_hash": "f56be1c8f002a9a1",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:19:43Z",
+   "src": "md"
+  },
+  "LEARN-canvas-apps-2": {
+   "body_hash": "f56be1c8f002a9a1",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z"
+  },
+  "LEARN-classic-app-form-and-view-designers-are-deprecated": {
+   "body_hash": "d9f0de3ed17dccf3",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-company-news-timeline-solution-is-deprecated": {
+   "body_hash": "0822dfeadc53500d",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-connector-certification-portal-deprecation": {
+   "body_hash": "e03ff523a6bc3931",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-data-export-service-deprecation": {
+   "body_hash": "f261c2515347dccb",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-data-policy-resource-exemption-feature": {
+   "body_hash": "3592dbcafa6e9509",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-dataverse-odata-v20-service-removal": {
+   "body_hash": "56f68016b8120add",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-ai-generated-descriptions-for-canvas-apps": {
+   "body_hash": "5925319e8fa808db",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-ai-generated-descriptions-for-model-driven-apps": {
+   "body_hash": "1c5fa7d5f20921a9",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-ask-a-virtual-agent": {
+   "body_hash": "a6e0d38c25fd805d",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-bring-your-own-key-byok-dataverse-service": {
+   "body_hash": "1d9bae58cd8e99dc",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-cards-for-power-apps": {
+   "body_hash": "0cd1004adb9cb895",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-copilot-chat-in-model-driven-apps": {
+   "body_hash": "a912ca927db04421",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-copresence-in-power-apps-plans": {
+   "body_hash": "5335849368186086",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-create-an-app-from-an-image-or-figma-file": {
+   "body_hash": "6d65a47a2610c641",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-cross-environment-comment-import-and-export": {
+   "body_hash": "cf51441351b71398",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-data-export-preview": {
+   "body_hash": "7caf3ac6a27386ec",
+   "first_seen": "2026-11-23",
+   "last_modified": "2026-11-23T16:38:45Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-editable-grid-and-power-apps-read-only-grid-controls": {
+   "body_hash": "f9ee7d155598629c",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-formula-generation-and-power-apps-ideas-in-canvas-apps": {
+   "body_hash": "45a0df75eec5748b",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-help-chatbot-in-power-automate-maker-portal": {
+   "body_hash": "0277a025594f0819",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-hierarchy-control-in-model-driven-apps": {
+   "body_hash": "172586c052200c78",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-legacy-advanced-find": {
+   "body_hash": "81487beb55dd8f6d",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-microsoft-dataverse-for-teams-environments": {
+   "body_hash": "90fb1a824d8a864c",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-office365-authentication-type-and-organizationserviceproxy-class": {
+   "body_hash": "138a7d769db6bc8d",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-organization-insights-dashboard": {
+   "body_hash": "2f57eb6efcd19825",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-power-automate-export-from-microsoft-visio": {
+   "body_hash": "64200a8fa90f6473",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-proactive-control-rename-in-canvas-apps": {
+   "body_hash": "4b1cb09ccf59d170",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-record-level-copresence-in-model-driven-apps": {
+   "body_hash": "aad116cde5cd54ca",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-rich-text-editor-classic-experience": {
+   "body_hash": "de07761937c37b92",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-schema-for-data-policy-activity-logging": {
+   "body_hash": "d0af9cafb2a34802",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-schema-for-lockbox-audit-events": {
+   "body_hash": "9f524cdffbdbf8f7",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-snowflake-connector-deprecated": {
+   "body_hash": "6b5fb39c56c5d51d",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-sql-server-connectors-v1-actions": {
+   "body_hash": "6c5e54ce34057439",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-support-for-multitenant-apps-without-a-service-principal-in-the-m": {
+   "body_hash": "7365aae789b1be30",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-support-for-personal-microsoft-service-accounts-in-power-automate": {
+   "body_hash": "f9bc10758d4cfcc6",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-support-for-the-contact-tracking-feature-in-dynamics-365-app-for": {
+   "body_hash": "e3501d4b10d4af5c",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-support-of-unregistered-msa-and-external-microsoft-entra-users-in": {
+   "body_hash": "5eb63cc8c0c1704a",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-test-engine": {
+   "body_hash": "dac7bdc212d23d76",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-the-classic-look-for-model-driven-apps": {
+   "body_hash": "32f4f137c7f71160",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-the-format-data-by-examples-feature-in-power-automate": {
+   "body_hash": "5f9f43e9befe16b9",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-the-microsoft-power-automate-for-excel-add-in-appsource": {
+   "body_hash": "60dda5270a64ffc3",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-the-power-automate-mobile-app": {
+   "body_hash": "d9f0f58d2bc0d667",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-train-with-examples-to-transform-examples-to-power-fx-formulas": {
+   "body_hash": "6094523a83b0a55f",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-unmanaged-developer-environments-and-the-power-apps-developer-pla": {
+   "body_hash": "504163bf0f9ad8a1",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-deprecation-of-viva-engage-yammer-connector-support-for-open-authorization-conne": {
+   "body_hash": "b8948a353a3bd930",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-document-suggestions-for-all-entities-except-case-are-deprecated": {
+   "body_hash": "173b0fa75993dd21",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-dynamic-365-for-outlook-is-deprecated": {
+   "body_hash": "77d463e97e2cb379",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-dynamic-365-sales-bot-is-deprecated": {
+   "body_hash": "0586fef92b6318fa",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-dynamics-365-connector-is-deprecated": {
+   "body_hash": "f385864c7fc4d32d",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-dynamics-365-for-blackberry-is-deprecated": {
+   "body_hash": "f2be2f8684169b8a",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-dynamics-365-for-phones-and-tablets-is-deprecated-for-online-users-and-replaced": {
+   "body_hash": "7c2bdd982a24b3a4",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-dynamics-365-gamification-is-deprecated": {
+   "body_hash": "dbfd020892751a36",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-dynamics-365-home-is-deprecated": {
+   "body_hash": "7e1c25ccf424a44e",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-dynamics-365-preview-app-for-windows-is-deprecated": {
+   "body_hash": "a0e41feffb45bbe2",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-entitymetadataisinteractioncentricenabled-property-is-deprecated": {
+   "body_hash": "4943106bf9947e22",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-form-footers-in-model-driven-apps-arent-supported-as-of-the-october-2021-release": {
+   "body_hash": "6dc715f58e69e04d",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-form-processing-and-object-detection-preview-models-in-ai-builder-are-deprecated": {
+   "body_hash": "ac415f06ca12a4a3",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-gateways-for-desktop-flows-are-deprecated": {
+   "body_hash": "586ce776b3cb9300",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-internet-explorer-11-support-for-dynamics-365-and-microsoft-power-platform-is-de": {
+   "body_hash": "90800b310cff448a",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-isv-studio-removed": {
+   "body_hash": "5291ac012fdf0f72",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-jquery-211-was-removed-in-model-driven-apps": {
+   "body_hash": "cc6e3d40f026b8f7",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-legacy-process-related-attributes-in-entities-are-deprecated": {
+   "body_hash": "45e5ded0f1c15f1b",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-legacy-web-client-is-deprecated": {
+   "body_hash": "3cbd70eb449ecab6",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-low-density-headers-in-model-driven-apps-arent-supported-as-of-the-october-2021": {
+   "body_hash": "351fd59af51d912f",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-mail-merge-is-deprecated": {
+   "body_hash": "f97a1da80e10a30f",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-microsoft-dataverse-legacy-connector-for-azure-logic-apps-will-be-deprecated-and": {
+   "body_hash": "89f93db1a4469829",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-microsoft-dataverse-legacy-connector-for-power-automate-flows-is-deprecated": {
+   "body_hash": "fe34e336b98d1660",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-microsoft-dynamics-365-email-router-is-deprecated": {
+   "body_hash": "40a7c23f0f6a438e",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-model-driven-app-controls-deprecation": {
+   "body_hash": "28019c362cbc4e7e",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-model-driven-app-controls-deprecation-april-2021": {
+   "body_hash": "d1a175624f98af43",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-old-dataverse-environment-url-redirector-service-is-deprecated": {
+   "body_hash": "f8516c784c19a7b4",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-online-management-api-powershell-module-and-rest-api-are-deprecated": {
+   "body_hash": "b34ba0aa177d0817",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-organization-data-download-filters-for-mobile-offline-are-deprecated": {
+   "body_hash": "f5bd681388ffc00a",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-power-apps-for-windows-8-will-be-deprecated-and-replaced-with-a-new-app": {
+   "body_hash": "1772df2f370e2a0a",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-power-pages": {
+   "body_hash": "93b38d833abc75e8",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-process-dialogs-are-deprecated": {
+   "body_hash": "2348df8c7d22d00a",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-project-service-finder-app-is-deprecated": {
+   "body_hash": "4582c65e8130996d",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-ready-to-use-business-processes-available-through-add-ready-to-use-business-proc": {
+   "body_hash": "b30ae70b6a1a21f2",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-regional-discovery-service-is-deprecated": {
+   "body_hash": "b22c78bce58ca214",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-relationship-roles-are-deprecated": {
+   "body_hash": "cc15a0da5d84477f",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-removal-of-before-and-after-field-change-values-in-audit-events-sent-to-microsof": {
+   "body_hash": "81883e01b93d29e0",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-retirement-of-copilot-in-the-designer-for-cloud-flows-and-agent-flows": {
+   "body_hash": "aa6ccc4aa0f1d3b1",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-retirement-of-describe-it-to-design-it-in-power-automate": {
+   "body_hash": "f2d209f373fa16ad",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-silverlight-xap-web-resource-is-deprecated": {
+   "body_hash": "b0dac93347b6f779",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-skype-integration-with-customer-engagement-apps-is-deprecated": {
+   "body_hash": "6f3d3d03354951ef",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-some-client-apis-are-deprecated": {
+   "body_hash": "7e6791623c228042",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-support-for-microsoft-365-groups-and-yammer-in-dynamics-365-is-deprecated": {
+   "body_hash": "abd7394dc441e8dc",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-support-for-viewing-and-managing-application-users-in-legacy-web-client-is-depre": {
+   "body_hash": "311022d8c4ca2da5",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-task-flows-are-deprecated": {
+   "body_hash": "4ccb741360c7a220",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-the-analyze-section-in-mobile-offline-profiles-is-deprecated": {
+   "body_hash": "1c9f17e5bbe4f03a",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-the-legacy-read-only-grid-in-model-driven-apps-is-deprecated": {
+   "body_hash": "dd8bd7704177c74b",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-the-microsoft-dynamics-365-application-for-windows-is-deprecated": {
+   "body_hash": "683afc644a479059",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-timezonerule-entity-and-some-attributes-of-timezonedefinition-entity-are-depreca": {
+   "body_hash": "95e317dcf5ce56d4",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-tls-rsa-cipher-suites-are-deprecated": {
+   "body_hash": "4d32a784cf02a7d3",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-usage-of-parature-knowledgebase-as-the-knowledge-management-solution-is-deprecat": {
+   "body_hash": "3a862cd4b1e15500",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-voice-of-the-customer-is-deprecated": {
+   "body_hash": "5983b10adb3fbeec",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
+  },
+  "LEARN-what-action-do-i-need-to-take": {
+   "body_hash": "a89220c450979fc8",
+   "first_seen": "2026-12-14",
+   "last_modified": "2026-12-14T21:12:33Z",
+   "src": "md"
   }
  }
 }

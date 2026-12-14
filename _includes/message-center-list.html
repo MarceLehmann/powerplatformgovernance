@@ -48,7 +48,7 @@
   {% if with_deadline.size > 0 %}
   <h2 class="mc-h" data-mc-group>{% if de %}Offene Fristen{% else %}Open deadlines{% endif %}</h2>
   <ol class="mc-list" data-mc-group>
-    {% for e in with_deadline %}{% include message-center-row.html e=e lang=include.lang date_fmt=date_fmt deadline=true %}{% endfor %}
+    {% for e in with_deadline %}{% include message-center-row.html e=e lang=include.lang date_fmt=date_fmt deadline=true today=today %}{% endfor %}
   </ol>
   {% endif %}
 
@@ -56,7 +56,7 @@
   <ol class="mc-list" data-mc-group>
     {% for e in entries %}
       {% if e.action_required_by and e.action_required_by >= today %}{% continue %}{% endif %}
-      {% include message-center-row.html e=e lang=include.lang date_fmt=date_fmt deadline=false %}
+      {% include message-center-row.html e=e lang=include.lang date_fmt=date_fmt deadline=false today=today %}
     {% endfor %}
   </ol>
 
