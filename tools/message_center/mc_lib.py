@@ -152,13 +152,45 @@ def _q(v):
     return json.dumps(v, ensure_ascii=False)
 
 
+_DESC_MAX = 200
+_MONTHS = (
+    "januar|februar|märz|maerz|april|mai|juni|juli|august|september|oktober|november|dezember|"
+    "january|february|march|may|june|july|october|december"
+)
+# Wörter, Zahlen und Datumsteile, nach denen eine Kürzung nicht enden darf
+_DANGLING = re.compile(
+    r"^(?:\d[\d.,:'/-]*|" + _MONTHS + r"|der|die|das|dem|den|des|ein|eine|einen|am|im|um|vom|zum|zur|ab|bis|seit|nach|vor|"
+    r"und|oder|von|mit|für|auf|in|an|bei|the|a|an|of|on|by|in|at|to|from|until|since|and|or|for|with|than|"
+    r"bis zu|up|utc|uhr)$",
+    re.IGNORECASE,
+)
+
+
+def make_description(text, limit=_DESC_MAX):
+    """Kurzfassung für <meta description>: bevorzugt am Satzende, sonst an einer Wortgrenze,
+    nie nach einer Ziffer, mitten in einem Datum oder nach einem hängenden Füllwort."""
+    text = text.strip()
+    if len(text) <= limit:
+        return text
+    head = text[: limit - 3]
+    # 1. letztes echtes Satzende (kein Punkt hinter einer Ziffer, z. B. «1. Februar»)
+    ends = [m.end() for m in re.finditer(r"(?<![\d])[.!?](?=\s)", head + " ")]
+    if ends and ends[-1] >= 60:
+        return head[: ends[-1]].strip()
+    # 2. Wortgrenze, danach hängende Zahlen, Monate und Füllwörter entfernen
+    words = head.rsplit(" ", 1)[0].split(" ")
+    while len(words) > 1 and _DANGLING.match(words[-1].rstrip(".,;:–-")):
+        words.pop()
+    return " ".join(words).rstrip(" ,;:–-") + "..."
+
+
 def render_file(it, lang):
     other = "en" if lang == "de" else "de"
     slug = slug_of(it["id"])
     base = "/de/message-center/" if lang == "de" else "/message-center/"
     other_base = "/message-center/" if lang == "de" else "/de/message-center/"
     what = it[f"what_{lang}"].strip()
-    desc = what if len(what) <= 200 else what[:197].rsplit(" ", 1)[0] + "..."
+    desc = make_description(what)
     fm = [
         ("layout", "message-center-entry"),
         ("lang", lang),

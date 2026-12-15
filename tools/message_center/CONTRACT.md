@@ -36,6 +36,8 @@ Stichtag ist der Tag des Laufs.
 - hoch: `action_required_by` in der Zukunft; oder Tag Retirement/Breaking change bzw. category preventOrFixIssue, sofern keine Frist gesetzt ist und `no_action_needed` nicht `true` ist
 - mittel: category planForChange oder Tag Admin impact, ohne abgelaufene Frist; ausserdem Retirement/Breaking change/preventOrFixIssue ohne Frist, wenn die Quelle ausdrücklich sagt, dass nichts zu tun ist (`no_action_needed: true`)
 - niedrig: sonst (stayInformed) und alle Einträge mit abgelaufener Frist (Anzeige «Frist abgelaufen»)
+`no_action_needed` geht in die Berechnung ein (Regel a von 2.3): Bei `true` wird ein Eintrag ohne Frist, der nur wegen Tag Retirement/Breaking change oder category preventOrFixIssue hoch wäre, mittel eingestuft. Eine Frist in der Zukunft macht den Eintrag unabhängig von `no_action_needed` hoch.
+Änderungsnotiz 2.3.1 (15.12.2026): nur Klarstellung dieses Abschnitts, die Regeln und die Fassung 2.3 bleiben unverändert.
 Der Flow berechnet die Bedeutung beim Senden. Die Neuberechnung aller veröffentlichten Einträge (Frist kann ablaufen) macht die Website selbst: die Action `publish-message-center.yml` hat zusätzlich einen täglichen Zeitplan (05:30 UTC), der alle Dateien in `_message_center/` aus action_required_by, category und tags neu einstuft und nur bei Änderung committet. Kein Modellaufruf.
 
 ## Filter Message Center (Fassung 2)
