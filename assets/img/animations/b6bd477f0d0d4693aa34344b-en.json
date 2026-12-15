@@ -1,0 +1,52 @@
+{
+ "title": "Set a dynamic Timeout expression",
+ "subtitle": "Use a typed expression in Timeout, add fallback, verify in code view, then test it.",
+ "steps": [
+  {
+   "product": "powerautomate",
+   "icon": "code",
+   "productLabel": "Power Automate",
+   "title": "Type expression into Timeout",
+   "actions": [
+    "Timeout",
+    "typed expression",
+    "trigger"
+   ],
+   "evidence": "Click into settings that show no dynamic content icon, type an expression sourced from your trigger"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "filter",
+   "productLabel": "Power Automate",
+   "title": "Add a coalesce fallback",
+   "actions": [
+    "coalesce fallback",
+    "missing values"
+   ],
+   "evidence": "add a coalesce fallback for missing values"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "doc",
+   "productLabel": "Power Automate",
+   "title": "Check code view",
+   "actions": [
+    "code view"
+   ],
+   "evidence": "then check code view"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "play",
+   "productLabel": "Power Automate",
+   "title": "Run a test",
+   "actions": [
+    "run a test"
+   ],
+   "evidence": "and run a test."
+  }
+ ],
+ "punchline": [
+  "One flow, varied values"
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "title": "Dynamischen Timeout Ausdruck setzen",
+ "subtitle": "Getippten Ausdruck in Timeout nutzen, Fallback hinzufuegen, Codeansicht pruefen, dann testen.",
+ "steps": [
+  {
+   "product": "powerautomate",
+   "icon": "code",
+   "productLabel": "Power Automate",
+   "title": "Ausdruck in Timeout eintippen",
+   "actions": [
+    "Timeout",
+    "getippter Ausdruck",
+    "Trigger"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "filter",
+   "productLabel": "Power Automate",
+   "title": "Coalesce Fallback hinzufuegen",
+   "actions": [
+    "Coalesce Fallback",
+    "fehlende Werte"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "doc",
+   "productLabel": "Power Automate",
+   "title": "Codeansicht pruefen",
+   "actions": [
+    "Codeansicht"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "play",
+   "productLabel": "Power Automate",
+   "title": "Testlauf ausfuehren",
+   "actions": [
+    "Testlauf ausfuehren"
+   ]
+  }
+ ],
+ "punchline": [
+  "Ein Flow, variable Werte"
+ ]
+}

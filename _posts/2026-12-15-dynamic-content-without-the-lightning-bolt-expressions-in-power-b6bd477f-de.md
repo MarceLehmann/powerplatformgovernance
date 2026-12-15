@@ -43,6 +43,12 @@ faq:
   answer: Im Trigger ein Zeichenkettenfeld wie cardTimeoutIso ergänzen, im Feld Timeout
     darauf verweisen und den Wert mit Coalesce als Fallback und einer Prüfung absichern.
 publisher_disclosure: Beide Publikationen werden von Marcel Lehmann herausgegeben.
+animation:
+  video: /assets/img/animations/b6bd477f0d0d4693aa34344b-de.mp4
+  poster: /assets/img/animations/b6bd477f0d0d4693aa34344b-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ein Power Automate Flow wird konfiguriert, indem ein triggerbasierter Ausdruck in Timeout eingetippt, ein Coalesce Fallback hinzugefuegt, die Codeansicht geprueft und dann ein Testlauf ausgefuehrt wird."
 ---
 
 ## TL;DR

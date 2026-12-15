@@ -44,6 +44,12 @@ faq:
   answer: Expose a string field such as cardTimeoutIso in the trigger body, reference
     it in the Timeout setting, then add a coalesce fallback and validate the value.
 publisher_disclosure: Both publications are edited by Marcel Lehmann.
+animation:
+  video: /assets/img/animations/b6bd477f0d0d4693aa34344b-en.mp4
+  poster: /assets/img/animations/b6bd477f0d0d4693aa34344b-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A Power Automate flow is configured by typing a trigger based expression into Timeout, adding a coalesce fallback, checking code view, and then running a test."
 ---
 
 ## TL;DR

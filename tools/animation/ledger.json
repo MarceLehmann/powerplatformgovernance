@@ -1598,5 +1598,21 @@
       "Use API key or Microsoft Entra ID authentication",
       "The workflow should verify order ownership so one customer cannot access another customer’s orders."
     ]
+  },
+  "82b6c833495496fa7fc0eccc": {
+    "gif": false,
+    "reason": "This post gives governance guidance and contrasts publishing routes, but it does not state a concrete 3 to 5 step procedure to follow.",
+    "at": "2026-12-15"
+  },
+  "b6bd477f0d0d4693aa34344b": {
+    "gif": true,
+    "reason": "The post gives a concrete 4 step maker procedure: type an expression, add a coalesce fallback, check code view, and run a test.",
+    "at": "2026-12-15",
+    "evidence": [
+      "Click into settings that show no dynamic content icon, type an expression sourced from your trigger",
+      "add a coalesce fallback for missing values",
+      "then check code view",
+      "and run a test."
+    ]
   }
 }
