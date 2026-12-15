@@ -1455,5 +1455,11 @@
     "text": "Copilot Studio Evaluations: Automated Agent Testing Before Deployment\n\nCopilot Studio evaluations test an agent automatically before deployment. Write test questions and expected responses in a CSV, import it under the Evaluate menu, select the compare meaning method that grades answers on semantic similarity, set a passing score of 70 out of 100, choose a runner account, and review the report showing which questions passed and failed.\n\nSource: Matthew Devaney\n\nFull summary: https://powerplatformgovernance.com/en/posts/copilot-studio-evaluations-automated-agent-testing-before-deployment-f015aa44/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
     "bufferPostId": "6b2039cbca9be59ed7c59f94",
     "dueAt": "2026-12-15T14:00:00.000Z"
+  },
+  "f1088481319f07475edc729d": {
+    "status": "expired",
+    "day": "2026-12-14",
+    "title": "Agent 365 registry is not legal evidence: use Microsoft Purview eDiscovery for agent content",
+    "expiredAt": "2026-12-15"
   }
 }
