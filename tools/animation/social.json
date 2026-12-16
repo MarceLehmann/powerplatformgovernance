@@ -1479,5 +1479,11 @@
     "text": "Duplicate Copilot Studio agents in Copilot: maker sharing and org publishing both create listings\n\nPublishing a Copilot Studio agent to the Teams and Microsoft 365 channel creates a maker-shared listing, and a separate ZIP upload to the admin center creates an org-published one, so users see two identical cards. The integrated Studio-to-Agent 365 approval workflow keeps one registry entry. Decide between maker-distributed and admin-distributed rollout before publishing.\n\nSource: The Custom Engine (Microsoft Copilot Studio CAT team blog)\n\nFull summary: https://powerplatformgovernance.com/en/posts/duplicate-copilot-studio-agents-in-copilot-maker-sharing-and-org-82b6c833/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
     "bufferPostId": "6b218b8a93c5b5ab8e471f2c",
     "dueAt": "2026-12-16T11:00:00.000Z"
+  },
+  "23df00f71e5877f056bb10a1": {
+    "status": "expired",
+    "day": "2026-12-15",
+    "title": "Dataverse Search vs Relevance Search: Search Behaviour and Configuration in Dynamics 365",
+    "expiredAt": "2026-12-16"
   }
 }
