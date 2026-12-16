@@ -42,6 +42,12 @@ faq:
   answer: Möglicherweise fehlt die Tabelle im Suchindex, Track changes oder Appear
     in search results ist deaktiviert, oder der Quick Find-Ansicht fehlen die passenden
     Suchspalten.
+animation:
+  video: /assets/img/animations/23df00f71e5877f056bb10a1-de.mp4
+  poster: /assets/img/animations/23df00f71e5877f056bb10a1-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Die Abfolge zeigt: Umgebung im Power Platform Admin Center oeffnen, zu Einstellungen, Produkt, Funktionen, Dataverse Search gehen, Indexierung und globale Suchleiste pruefen und speichern."
 ---
 
 ## TL;DR

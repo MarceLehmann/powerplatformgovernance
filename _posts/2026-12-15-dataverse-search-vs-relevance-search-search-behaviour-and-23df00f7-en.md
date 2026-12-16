@@ -41,6 +41,12 @@ faq:
 - question: Why is my custom table missing from Dataverse Search results?
   answer: The table may not be added to the search index, or Track changes and Appear
     in search results are off, or its Quick Find view lacks the needed Find columns.
+animation:
+  video: /assets/img/animations/23df00f71e5877f056bb10a1-en.mp4
+  poster: /assets/img/animations/23df00f71e5877f056bb10a1-en.poster.webp
+  width: 800
+  height: 450
+  alt: "Open the environment in the Power Platform admin center, go to Settings, Product, Features, Dataverse Search, review indexing and global search bar options, and save."
 ---
 
 ## TL;DR

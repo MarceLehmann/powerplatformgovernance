@@ -1,0 +1,59 @@
+{
+ "title": "Dataverse Search aktivieren",
+ "subtitle": "Dataverse Search einschalten und zugehoerige Optionen pruefen.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "cloud",
+   "productLabel": "Power Platform Admin",
+   "title": "Die Umgebung oeffnen",
+   "actions": [
+    "Power Platform Admin Center",
+    "Umgebung oeffnen"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "gear",
+   "productLabel": "Power Platform Admin",
+   "title": "Zu Einstellungen gehen",
+   "actions": [
+    "Einstellungen"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "arrow",
+   "productLabel": "Power Platform Admin",
+   "title": "Produkt und Funktionen oeffnen",
+   "actions": [
+    "Produkt",
+    "Funktionen"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "search",
+   "productLabel": "Dataverse Search",
+   "title": "Dataverse Search oeffnen",
+   "actions": [
+    "Dataverse Search"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "check",
+   "productLabel": "Dataverse Search",
+   "title": "Optionen pruefen und speichern",
+   "actions": [
+    "Indexierung",
+    "globale Suchleiste",
+    "speichern"
+   ]
+  }
+ ],
+ "punchline": [
+  "Suche kann",
+  "in der Umgebung laufen"
+ ]
+}

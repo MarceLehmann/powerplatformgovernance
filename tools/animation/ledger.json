@@ -1614,5 +1614,17 @@
       "then check code view",
       "and run a test."
     ]
+  },
+  "23df00f71e5877f056bb10a1": {
+    "gif": true,
+    "reason": "The post gives a concrete 5 stage settings path to enable Dataverse Search for an environment.",
+    "at": "2026-12-16",
+    "evidence": [
+      "In the Power Platform admin center open the environment",
+      "go to Settings",
+      "Product, Features",
+      "Dataverse Search",
+      "then review the indexing and global search bar options and save."
+    ]
   }
 }

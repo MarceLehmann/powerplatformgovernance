@@ -1,0 +1,64 @@
+{
+ "title": "Enable Dataverse Search",
+ "subtitle": "Turn on Dataverse Search and review related options.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "cloud",
+   "productLabel": "Power Platform admin",
+   "title": "Open the environment",
+   "actions": [
+    "Power Platform admin center",
+    "open the environment"
+   ],
+   "evidence": "In the Power Platform admin center open the environment"
+  },
+  {
+   "product": "admin",
+   "icon": "gear",
+   "productLabel": "Power Platform admin",
+   "title": "Go to Settings",
+   "actions": [
+    "Settings"
+   ],
+   "evidence": "go to Settings"
+  },
+  {
+   "product": "admin",
+   "icon": "arrow",
+   "productLabel": "Power Platform admin",
+   "title": "Open Product and Features",
+   "actions": [
+    "Product",
+    "Features"
+   ],
+   "evidence": "Product, Features"
+  },
+  {
+   "product": "dataverse",
+   "icon": "search",
+   "productLabel": "Dataverse Search",
+   "title": "Open Dataverse Search",
+   "actions": [
+    "Dataverse Search"
+   ],
+   "evidence": "Dataverse Search"
+  },
+  {
+   "product": "dataverse",
+   "icon": "check",
+   "productLabel": "Dataverse Search",
+   "title": "Review options and save",
+   "actions": [
+    "indexing",
+    "global search bar",
+    "save"
+   ],
+   "evidence": "then review the indexing and global search bar options and save."
+  }
+ ],
+ "punchline": [
+  "Search can work",
+  "for the environment"
+ ]
+}
