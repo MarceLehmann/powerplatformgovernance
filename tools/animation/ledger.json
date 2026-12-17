@@ -1626,5 +1626,10 @@
       "Dataverse Search",
       "then review the indexing and global search bar options and save."
     ]
+  },
+  "ceeacbbb0427250f2a09be33": {
+    "gif": false,
+    "reason": "The post compares three transcript capture patterns and governance advice, but it does not present one concrete 3 to 5 stage procedure to follow.",
+    "at": "2026-12-17"
   }
 }
