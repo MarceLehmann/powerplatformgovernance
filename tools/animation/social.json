@@ -1491,5 +1491,14 @@
     "day": "2026-12-16",
     "title": "Capturing Copilot Studio agent conversations at runtime: three patterns for full transcripts",
     "expiredAt": "2026-12-17"
+  },
+  "9a8c9e6b18f3041e78cb8029": {
+    "status": "queued",
+    "day": "2026-12-17",
+    "kind": "image",
+    "title": "Add a flow co-owner with an admin flow and know what it cannot change",
+    "text": "Add a flow co-owner with an admin flow and know what it cannot change\n\nBuild one admin flow with the Power Automate for Admins connector: read owners with Get Flow Owner Role as Admin, add the successor as CanEdit via Edit Flow Owner Role as Admin, then read the owners again. Use a dryRun switch and protect the premium HTTP trigger. Testing showed the co-owner is added, the primary Owner stays, and deleting the Owner returns Forbidden.\n\nSource: PowerPlatformTip\n\nFull summary: https://powerplatformgovernance.com/en/posts/add-a-flow-co-owner-with-an-admin-flow-and-know-what-it-cannot-change-9a8c9e6b/\n\n#PowerPlatformGovernanceDaily #PowerAutomate",
+    "bufferPostId": "6b243dee22e2ae60a185aa9a",
+    "dueAt": "2026-12-18T08:00:00.000Z"
   }
 }
