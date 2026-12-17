@@ -1485,5 +1485,11 @@
     "day": "2026-12-15",
     "title": "Dataverse Search vs Relevance Search: Search Behaviour and Configuration in Dynamics 365",
     "expiredAt": "2026-12-16"
+  },
+  "ceeacbbb0427250f2a09be33": {
+    "status": "expired",
+    "day": "2026-12-16",
+    "title": "Capturing Copilot Studio agent conversations at runtime: three patterns for full transcripts",
+    "expiredAt": "2026-12-17"
   }
 }
