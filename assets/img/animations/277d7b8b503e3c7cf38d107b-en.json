@@ -1,0 +1,50 @@
+{
+ "title": "Set up version 2 for Dataverse",
+ "subtitle": "Use version 2, sign assemblies, bind each environment, then grant Azure access.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "gear",
+   "productLabel": "Dataverse",
+   "title": "Use managed identity version 2",
+   "actions": [
+    "Version 2"
+   ],
+   "evidence": "Use version 2 for new and existing plug-ins"
+  },
+  {
+   "product": "dataverse",
+   "icon": "check",
+   "productLabel": "Dataverse",
+   "title": "Sign production assemblies",
+   "actions": [
+    "sign production assemblies"
+   ],
+   "evidence": "sign production assemblies"
+  },
+  {
+   "product": "admin",
+   "icon": "link",
+   "productLabel": "Microsoft Entra",
+   "title": "Create environment identity bindings",
+   "actions": [
+    "federated identity credential",
+    "managed identity record"
+   ],
+   "evidence": "create one federated identity credential and managed identity record per environment"
+  },
+  {
+   "product": "admin",
+   "icon": "shield",
+   "productLabel": "Azure",
+   "title": "Grant Azure access with RBAC",
+   "actions": [
+    "RBAC"
+   ],
+   "evidence": "then grant Azure access with RBAC."
+  }
+ ],
+ "punchline": [
+  "No stored credentials"
+ ]
+}

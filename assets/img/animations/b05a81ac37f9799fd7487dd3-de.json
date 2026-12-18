@@ -1,0 +1,52 @@
+{
+ "title": "Deaktivierte Flows bereinigen",
+ "subtitle": "Inventar lesen, Kandidaten filtern, Probelauf protokollieren, dann freigegebene Flows loeschen.",
+ "steps": [
+  {
+   "product": "powerautomate",
+   "icon": "search",
+   "productLabel": "Power Automate",
+   "title": "Cloud-Flow-Inventar lesen",
+   "actions": [
+    "Query Power Platform resources",
+    "SkipToken"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "filter",
+   "productLabel": "Power Automate",
+   "title": "Deaktivierte Kandidaten filtern",
+   "actions": [
+    "Deactivated",
+    "Alter",
+    "Praefix"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "doc",
+   "productLabel": "Power Automate",
+   "title": "Zuerst Probelauf protokollieren",
+   "actions": [
+    "Probelauf",
+    "Kandidatenliste"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Freigegebene Kandidaten loeschen",
+   "actions": [
+    "Remove Flow as Admin",
+    "Concurrency 1",
+    "Verzoegerung"
+   ]
+  }
+ ],
+ "punchline": [
+  "Loescht nur freigegebene Flows",
+  "Probelauf zuerst"
+ ]
+}

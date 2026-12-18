@@ -44,6 +44,12 @@ faq:
   answer: No. This sweep keeps no archive or copy of deleted flows, so export or back
     up every flow you might still need before switching dryRun to false.
 publisher_disclosure: Both publications are edited by Marcel Lehmann.
+animation:
+  video: /assets/img/animations/b05a81ac37f9799fd7487dd3-en.mp4
+  poster: /assets/img/animations/b05a81ac37f9799fd7487dd3-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A Power Automate admin flow reads cloud flow inventory page by page, filters deactivated flows by age and prefix, logs a dry run, then deletes approved candidates."
 ---
 
 ## TL;DR

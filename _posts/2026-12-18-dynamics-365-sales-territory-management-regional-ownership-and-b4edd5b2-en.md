@@ -41,6 +41,12 @@ faq:
     assignment?
   answer: When an account must be rejected at save if no valid territory matches,
     because only a synchronous plug-in can block the transaction.
+animation:
+  video: /assets/img/animations/b4edd5b20270f3c928a6d611-en.mp4
+  poster: /assets/img/animations/b4edd5b20270f3c928a6d611-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A Power Automate flow validates geographic data, matches a territory mapping table, updates the account Territory lookup, and then assigns the owner separately."
 ---
 
 ## TL;DR

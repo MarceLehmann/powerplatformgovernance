@@ -1,0 +1,56 @@
+{
+ "title": "Clean up deactivated flows",
+ "subtitle": "Read inventory, filter candidates, log a dry run, then delete approved flows.",
+ "steps": [
+  {
+   "product": "powerautomate",
+   "icon": "search",
+   "productLabel": "Power Automate",
+   "title": "Read cloud flow inventory",
+   "actions": [
+    "Query Power Platform resources",
+    "skip token"
+   ],
+   "evidence": "reads the cloud flow inventory page by page"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "filter",
+   "productLabel": "Power Automate",
+   "title": "Filter deactivated candidates",
+   "actions": [
+    "Deactivated",
+    "age",
+    "prefix"
+   ],
+   "evidence": "filters for Deactivated flows untouched for N days in approved environments"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "doc",
+   "productLabel": "Power Automate",
+   "title": "Log the dry run first",
+   "actions": [
+    "dry run",
+    "candidate list"
+   ],
+   "evidence": "logs a dry run first"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Delete approved candidates",
+   "actions": [
+    "Remove Flow as Admin",
+    "Concurrency 1",
+    "delay"
+   ],
+   "evidence": "The live run deletes only approved candidates with Remove Flow as Admin at concurrency 1 with a delay."
+  }
+ ],
+ "punchline": [
+  "Deletes approved flows only",
+  "Dry run comes first"
+ ]
+}

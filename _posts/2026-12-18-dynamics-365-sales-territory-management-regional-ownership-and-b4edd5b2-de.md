@@ -44,6 +44,12 @@ faq:
   answer: Wenn ein Konto ohne gültiges Territory nicht speicherbar sein soll, denn
     nur ein synchrones Plug-in kann den Speichervorgang bei fehlgeschlagener Validierung
     abweisen.
+animation:
+  video: /assets/img/animations/b4edd5b20270f3c928a6d611-de.mp4
+  poster: /assets/img/animations/b4edd5b20270f3c928a6d611-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ein Power Automate Flow pruift Geodaten, gleicht eine Territory Mappingtabelle ab, setzt das Territory Lookup des Kontos und weist danach den Owner separat zu."
 ---
 
 ## TL;DR

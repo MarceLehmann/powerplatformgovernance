@@ -42,6 +42,12 @@ faq:
   answer: AADSTS700213 means Entra ID found no federated credential matching the presented
     subject, commonly because an environment, certificate DN hash or other value is
     incorrect.
+animation:
+  video: /assets/img/animations/277d7b8b503e3c7cf38d107b-en.mp4
+  poster: /assets/img/animations/277d7b8b503e3c7cf38d107b-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A four step sequence shows using Dataverse plug-ins with version 2 managed identity: use version 2, sign production assemblies, create environment specific identity bindings, then grant Azure access with RBAC."
 ---
 
 ## TL;DR

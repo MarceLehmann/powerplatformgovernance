@@ -1,0 +1,46 @@
+{
+ "title": "Konten per Territory zuweisen",
+ "subtitle": "Geodaten pruifen, Territory finden, Lookup setzen, Owner danach separat zuweisen.",
+ "steps": [
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Geodaten pruifen",
+   "actions": [
+    "Geodaten pruifen"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "table",
+   "productLabel": "Dataverse",
+   "title": "Territory Mappingtabelle abgleichen",
+   "actions": [
+    "Mappingtabelle abgleichen"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "link",
+   "productLabel": "Dataverse",
+   "title": "Territory Lookup aktualisieren",
+   "actions": [
+    "Territory Lookup aktualisieren"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "user",
+   "productLabel": "Dataverse",
+   "title": "Owner separat zuweisen",
+   "actions": [
+    "Owner zuweisen"
+   ]
+  }
+ ],
+ "punchline": [
+  "Ownership bleibt getrennt",
+  "von Territory Mitgliedschaft"
+ ]
+}

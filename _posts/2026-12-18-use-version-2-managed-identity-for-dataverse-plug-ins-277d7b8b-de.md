@@ -44,6 +44,12 @@ faq:
   answer: AADSTS700213 bedeutet, dass Entra ID keine passende Federated Identity Credential
     für den präsentierten Betreff findet, etwa wegen einer falschen Umgebung oder
     eines falschen Zertifikat-Hashes.
+animation:
+  video: /assets/img/animations/277d7b8b503e3c7cf38d107b-de.mp4
+  poster: /assets/img/animations/277d7b8b503e3c7cf38d107b-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Eine Abfolge mit vier Schritten zeigt Managed Identity Version 2 fuer Dataverse-Plug-ins: Version 2 verwenden, Produktionsassemblies signieren, umgebungsspezifische Identitaetsbindungen erstellen und dann Azure-Zugriff per RBAC vergeben."
 ---
 
 ## TL;DR

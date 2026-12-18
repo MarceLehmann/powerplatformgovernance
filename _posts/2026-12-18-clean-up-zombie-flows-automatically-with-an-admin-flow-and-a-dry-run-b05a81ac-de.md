@@ -45,6 +45,12 @@ faq:
     Flows, deshalb exportiert oder sichert jeden Flow, der noch gebraucht werden könnte,
     bevor ihr dryRun auf false stellt.
 publisher_disclosure: Beide Publikationen werden von Marcel Lehmann herausgegeben.
+animation:
+  video: /assets/img/animations/b05a81ac37f9799fd7487dd3-de.mp4
+  poster: /assets/img/animations/b05a81ac37f9799fd7487dd3-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ein Power Automate Admin-Flow liest das Cloud-Flow-Inventar seitenweise, filtert deaktivierte Flows nach Alter und Praefix, protokolliert einen Probelauf und loescht dann freigegebene Kandidaten."
 ---
 
 ## TL;DR

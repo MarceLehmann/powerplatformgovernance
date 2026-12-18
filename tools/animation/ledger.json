@@ -1631,5 +1631,38 @@
     "gif": false,
     "reason": "The post compares three transcript capture patterns and governance advice, but it does not present one concrete 3 to 5 stage procedure to follow.",
     "at": "2026-12-17"
+  },
+  "b05a81ac37f9799fd7487dd3": {
+    "gif": true,
+    "reason": "The post gives a clear 4 stage automation sequence: read inventory, filter candidates, log a dry run, then delete approved flows.",
+    "at": "2026-12-18",
+    "evidence": [
+      "reads the cloud flow inventory page by page",
+      "filters for Deactivated flows untouched for N days in approved environments",
+      "logs a dry run first",
+      "The live run deletes only approved candidates with Remove Flow as Admin at concurrency 1 with a delay."
+    ]
+  },
+  "b4edd5b20270f3c928a6d611": {
+    "gif": true,
+    "reason": "The post describes a concrete 4 stage automation pipeline for account assignment with Power Automate.",
+    "at": "2026-12-18",
+    "evidence": [
+      "validates geographic data",
+      "matches a mapping table",
+      "updates the Territory lookup",
+      "separately assigns the owner"
+    ]
+  },
+  "277d7b8b503e3c7cf38d107b": {
+    "gif": true,
+    "reason": "The post gives a concrete 4 stage setup path for version 2 managed identity in Dataverse plug-ins.",
+    "at": "2026-12-18",
+    "evidence": [
+      "Use version 2 for new and existing plug-ins",
+      "sign production assemblies",
+      "create one federated identity credential and managed identity record per environment",
+      "then grant Azure access with RBAC."
+    ]
   }
 }

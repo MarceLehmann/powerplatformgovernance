@@ -1,0 +1,47 @@
+{
+ "title": "Version 2 fuer Dataverse einrichten",
+ "subtitle": "Version 2 nutzen, Assemblies signieren, je Umgebung binden, dann Azure-Zugriff vergeben.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "gear",
+   "productLabel": "Dataverse",
+   "title": "Managed Identity Version 2 nutzen",
+   "actions": [
+    "Version 2"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "check",
+   "productLabel": "Dataverse",
+   "title": "Produktionsassemblies signieren",
+   "actions": [
+    "Assemblies signieren"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "link",
+   "productLabel": "Microsoft Entra",
+   "title": "Identitaetsbindungen je Umgebung",
+   "actions": [
+    "Federated Identity Credential",
+    "Managed-Identity-Datensatz"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "shield",
+   "productLabel": "Azure",
+   "title": "Azure-Zugriff per RBAC vergeben",
+   "actions": [
+    "RBAC"
+   ]
+  }
+ ],
+ "punchline": [
+  "Keine gespeicherten",
+  "Zugangsdaten"
+ ]
+}

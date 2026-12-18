@@ -1,0 +1,50 @@
+{
+ "title": "Automate account territory assignment",
+ "subtitle": "Validate data, match territory, update lookup, then assign owner separately.",
+ "steps": [
+  {
+   "product": "powerautomate",
+   "icon": "bolt",
+   "productLabel": "Power Automate",
+   "title": "Validate geographic data",
+   "actions": [
+    "Validate geographic data"
+   ],
+   "evidence": "validates geographic data"
+  },
+  {
+   "product": "dataverse",
+   "icon": "table",
+   "productLabel": "Dataverse",
+   "title": "Match the territory mapping table",
+   "actions": [
+    "Match a mapping table"
+   ],
+   "evidence": "matches a mapping table"
+  },
+  {
+   "product": "dataverse",
+   "icon": "link",
+   "productLabel": "Dataverse",
+   "title": "Update the Territory lookup",
+   "actions": [
+    "Update Territory lookup"
+   ],
+   "evidence": "updates the Territory lookup"
+  },
+  {
+   "product": "dataverse",
+   "icon": "user",
+   "productLabel": "Dataverse",
+   "title": "Assign the owner separately",
+   "actions": [
+    "Assign owner"
+   ],
+   "evidence": "separately assigns the owner"
+  }
+ ],
+ "punchline": [
+  "Ownership stays separate",
+  "from territory membership"
+ ]
+}
