@@ -1500,5 +1500,32 @@
     "text": "Add a flow co-owner with an admin flow and know what it cannot change\n\nBuild one admin flow with the Power Automate for Admins connector: read owners with Get Flow Owner Role as Admin, add the successor as CanEdit via Edit Flow Owner Role as Admin, then read the owners again. Use a dryRun switch and protect the premium HTTP trigger. Testing showed the co-owner is added, the primary Owner stays, and deleting the Owner returns Forbidden.\n\nSource: PowerPlatformTip\n\nFull summary: https://powerplatformgovernance.com/en/posts/add-a-flow-co-owner-with-an-admin-flow-and-know-what-it-cannot-change-9a8c9e6b/\n\n#PowerPlatformGovernanceDaily #PowerAutomate",
     "bufferPostId": "6b243dee22e2ae60a185aa9a",
     "dueAt": "2026-12-18T08:00:00.000Z"
+  },
+  "277d7b8b503e3c7cf38d107b": {
+    "status": "queued",
+    "day": "2026-12-18",
+    "kind": "video",
+    "title": "Use Version 2 Managed Identity for Dataverse Plug-ins",
+    "text": "Use Version 2 Managed Identity for Dataverse Plug-ins\n\nDataverse plug-ins can call Azure resources such as Key Vault through IManagedIdentityService and Microsoft Entra workload identity federation, without stored credentials. Use version 2 for new and existing plug-ins, sign production assemblies, create one federated identity credential and managed identity record per environment, then grant Azure access with RBAC.\n\nSource: Practical AI, Copilot & Modern Development Insights\n\nFull summary: https://powerplatformgovernance.com/en/posts/use-version-2-managed-identity-for-dataverse-plug-ins-277d7b8b/\n\n#PowerPlatformGovernanceDaily #Dataverse",
+    "bufferPostId": "6b257f0f81f4f96425e11853",
+    "dueAt": "2026-12-19T08:00:00.000Z"
+  },
+  "b05a81ac37f9799fd7487dd3": {
+    "status": "queued",
+    "day": "2026-12-18",
+    "kind": "video",
+    "title": "Clean up zombie flows automatically with an admin flow and a dry run first",
+    "text": "Clean up zombie flows automatically with an admin flow and a dry run first\n\nBuild a Power Automate admin flow that reads the cloud flow inventory page by page, filters for Deactivated flows untouched for N days in approved environments, and logs a dry run first. The live run deletes only approved candidates with Remove Flow as Admin at concurrency 1 with a delay. A dev test read 8 flows, found 3 candidates and deleted exactly those.\n\nSource: PowerPlatformTip\n\nFull summary: https://powerplatformgovernance.com/en/posts/clean-up-zombie-flows-automatically-with-an-admin-flow-and-a-dry-run-b05a81ac/\n\n#PowerPlatformGovernanceDaily #PowerAutomate",
+    "bufferPostId": "6b257f106fd6c774bcc13acc",
+    "dueAt": "2026-12-19T11:00:00.000Z"
+  },
+  "b4edd5b20270f3c928a6d611": {
+    "status": "queued",
+    "day": "2026-12-18",
+    "kind": "video",
+    "title": "Dynamics 365 Sales Territory Management: Regional Ownership and Account Assignment Rules",
+    "text": "Dynamics 365 Sales Territory Management: Regional Ownership and Account Assignment Rules\n\nDynamics 365 Sales territories support hierarchies, a manager and members, but territory membership never makes a user owner of the accounts inside it. Account assignment runs through the territoryid lookup, automated by a Power Automate flow that validates geographic data, matches a mapping table, updates the Territory lookup and separately assigns the owner. Unmatched accounts go to a queue; one user cannot manage multiple territories.\n\nSource: Softchief\n\nFull summary: https://powerplatformgovernance.com/en/posts/dynamics-365-sales-territory-management-regional-ownership-and-b4edd5b2/\n\n#PowerPlatformGovernanceDaily #Dataverse #PowerAutomate",
+    "bufferPostId": "6b257f11e7c97fdf6b2aa247",
+    "dueAt": "2026-12-19T14:00:00.000Z"
   }
 }
