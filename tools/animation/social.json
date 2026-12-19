@@ -1536,5 +1536,23 @@
     "text": "Governance answers in the AI assistant you already use\n\nRencore Governance's MCP server, in private preview and included in all plans, connects Microsoft 365 Copilot, Claude and ChatGPT to Rencore Governance data. Admins ask in plain language for inventory counts, top policy findings, orphaned Copilot Studio agents, inactive SharePoint sites or overdue reviews, and get answers with numbers. Policy and automation previews stay pending until the user approves creation.\n\nSource: Rencore Blog\n\nFull summary: https://powerplatformgovernance.com/en/posts/governance-answers-in-the-ai-assistant-you-already-use-b12028df/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
     "bufferPostId": "6b2627ae4d1fecd24a8f978b",
     "dueAt": "2026-12-20T08:00:00.000Z"
+  },
+  "3a2739ffd808c2304cfa32c2": {
+    "status": "queued",
+    "day": "2026-12-19",
+    "kind": "video",
+    "title": "Power Platform Component Libraries: Standardize Reusable UI Across Canvas Apps",
+    "text": "Power Platform Component Libraries: Standardize Reusable UI Across Canvas Apps\n\nPower Apps component libraries keep reusable Canvas App UI components in one central repository instead of separate copies per app. Consuming apps are notified when a library version is published, so saving and publishing are separate steps. Component libraries do not support PCF code components or embedded Power Automate flows, and libraries plus dependent apps move between environments as Dataverse solutions.\n\nSource: Softchief Technologies\n\nFull summary: https://powerplatformgovernance.com/en/posts/power-platform-component-libraries-standardize-reusable-ui-across-3a2739ff/\n\n#PowerPlatformGovernanceDaily #PowerApps",
+    "bufferPostId": "6b26d068544619e160b509f0",
+    "dueAt": "2026-12-20T11:00:00.000Z"
+  },
+  "044865a7138c3654757ed1c1": {
+    "status": "queued",
+    "day": "2026-12-19",
+    "kind": "video",
+    "title": "Filter your Dataverse prompt column: stop paying credits for rows that need no AI",
+    "text": "Filter your Dataverse prompt column: stop paying credits for rows that need no AI\n\nAdd a filter condition to a Dataverse prompt column via Apply filter on the table variable so the prompt runs only for matching records, such as feedback rows with free text. Skipped rows get status 2000, unchanged inputs get 2001, and neither makes an AI call. Credit use per execution shows in Automation center, AI Builder activity, under Estimated consumption.\n\nSource: PowerPlatformTip\n\nFull summary: https://powerplatformgovernance.com/en/posts/filter-your-dataverse-prompt-column-stop-paying-credits-for-rows-that-044865a7/\n\n#PowerPlatformGovernanceDaily #Dataverse #PowerApps",
+    "bufferPostId": "6b26d069ba690c34a1f0eaa8",
+    "dueAt": "2026-12-20T14:00:00.000Z"
   }
 }
