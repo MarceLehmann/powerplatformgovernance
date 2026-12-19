@@ -1664,5 +1664,10 @@
       "create one federated identity credential and managed identity record per environment",
       "then grant Azure access with RBAC."
     ]
+  },
+  "b12028df6872da0bdda58ad8": {
+    "gif": false,
+    "reason": "The post is a governance announcement and FAQ without a concrete 3 to 5 stage procedure explicitly described in order.",
+    "at": "2026-12-19"
   }
 }
