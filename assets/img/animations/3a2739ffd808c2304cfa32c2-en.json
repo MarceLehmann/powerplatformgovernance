@@ -1,0 +1,44 @@
+{
+ "title": "Component library update path",
+ "subtitle": "Saved changes reach apps only after publish and app review.",
+ "steps": [
+  {
+   "product": "powerapps",
+   "icon": "file",
+   "productLabel": "Power Apps",
+   "title": "Save library changes",
+   "actions": [
+    "Save",
+    "component library"
+   ],
+   "evidence": "saving and publishing are separate steps"
+  },
+  {
+   "product": "powerapps",
+   "icon": "bell",
+   "productLabel": "Power Apps",
+   "title": "Publish a library version",
+   "actions": [
+    "Publish",
+    "versioning"
+   ],
+   "evidence": "Consuming apps are notified when a library version is published"
+  },
+  {
+   "product": "powerapps",
+   "icon": "check",
+   "productLabel": "Power Apps",
+   "title": "Review and incorporate updates",
+   "actions": [
+    "review",
+    "incorporate changes",
+    "Power Apps Studio"
+   ],
+   "evidence": "must review and incorporate the changes themselves through Power Apps Studio"
+  }
+ ],
+ "punchline": [
+  "Save does not update apps",
+  "Publish and review do"
+ ]
+}

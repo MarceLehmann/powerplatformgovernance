@@ -45,6 +45,12 @@ faq:
     the Estimated consumption column shows credits per execution and whether AI Builder
     or Copilot Credits were used.
 publisher_disclosure: Both publications are edited by Marcel Lehmann.
+animation:
+  video: /assets/img/animations/044865a7138c3654757ed1c1-en.mp4
+  poster: /assets/img/animations/044865a7138c3654757ed1c1-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A Dataverse prompt column is filtered with Apply filter, nonmatching rows are skipped with status 2000 or 2001, and credit use is checked in Automation center."
 ---
 
 ## TL;DR

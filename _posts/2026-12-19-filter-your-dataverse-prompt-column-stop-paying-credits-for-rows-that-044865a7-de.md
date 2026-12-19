@@ -45,6 +45,12 @@ faq:
     zeigt die Spalte Estimated consumption den Verbrauch pro Ausführung und ob AI
     Builder oder Copilot Credits genutzt wurden.
 publisher_disclosure: Beide Publikationen werden von Marcel Lehmann herausgegeben.
+animation:
+  video: /assets/img/animations/044865a7138c3654757ed1c1-de.mp4
+  poster: /assets/img/animations/044865a7138c3654757ed1c1-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Eine Dataverse Prompt-Spalte wird mit Apply filter gefiltert, unpassende Zeilen werden mit Status 2000 oder 2001 uebersprungen, und der Verbrauch wird im Automation center geprueft."
 ---
 
 ## TL;DR

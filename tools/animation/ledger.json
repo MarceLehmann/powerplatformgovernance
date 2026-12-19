@@ -1669,5 +1669,25 @@
     "gif": false,
     "reason": "The post is a governance announcement and FAQ without a concrete 3 to 5 stage procedure explicitly described in order.",
     "at": "2026-12-19"
+  },
+  "044865a7138c3654757ed1c1": {
+    "gif": true,
+    "reason": "The post describes a concrete 3 stage path: add a filter in the prompt column, observe skipped statuses, then check consumption in Automation center.",
+    "at": "2026-12-19",
+    "evidence": [
+      "Add a filter condition to a Dataverse prompt column via Apply filter on the table variable",
+      "Skipped rows get status 2000, unchanged inputs get 2001, and neither makes an AI call.",
+      "In Power Automate, open Automation center, Monitor, AI Builder activity; the Estimated consumption column shows credits per execution"
+    ]
+  },
+  "3a2739ffd808c2304cfa32c2": {
+    "gif": true,
+    "reason": "The post names a concrete 3 stage lifecycle: save, publish, then dependent apps review and incorporate updates.",
+    "at": "2026-12-19",
+    "evidence": [
+      "saving and publishing are separate steps",
+      "Consuming apps are notified when a library version is published",
+      "must review and incorporate the changes themselves through Power Apps Studio"
+    ]
   }
 }

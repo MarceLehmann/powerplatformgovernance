@@ -1,0 +1,46 @@
+{
+ "title": "Filter a Dataverse prompt column",
+ "subtitle": "Run AI only for matching records and verify skipped rows and consumption.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "filter",
+   "productLabel": "Dataverse",
+   "title": "Add a filter to the prompt column",
+   "actions": [
+    "Apply filter",
+    "table variable",
+    "prompt column"
+   ],
+   "evidence": "Add a filter condition to a Dataverse prompt column via Apply filter on the table variable"
+  },
+  {
+   "product": "dataverse",
+   "icon": "check",
+   "productLabel": "Dataverse",
+   "title": "Skip rows that do not qualify",
+   "actions": [
+    "status 2000",
+    "status 2001",
+    "AI call"
+   ],
+   "evidence": "Skipped rows get status 2000, unchanged inputs get 2001, and neither makes an AI call."
+  },
+  {
+   "product": "powerautomate",
+   "icon": "search",
+   "productLabel": "Power Automate",
+   "title": "Check estimated consumption",
+   "actions": [
+    "Automation center",
+    "AI Builder activity",
+    "Estimated consumption"
+   ],
+   "evidence": "In Power Automate, open Automation center, Monitor, AI Builder activity; the Estimated consumption column shows credits per execution"
+  }
+ ],
+ "punchline": [
+  "No AI call for skips",
+  "Consumption is visible"
+ ]
+}

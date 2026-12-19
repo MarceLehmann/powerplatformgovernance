@@ -44,6 +44,12 @@ faq:
 - question: How do you move a Power Apps component library to a production environment?
   answer: Package the library and its dependent Canvas Apps in Dataverse solutions
     and deploy them through your development, test and production environments.
+animation:
+  video: /assets/img/animations/3a2739ffd808c2304cfa32c2-en.mp4
+  poster: /assets/img/animations/3a2739ffd808c2304cfa32c2-en.poster.webp
+  width: 800
+  height: 450
+  alt: "The animation shows a component library change being saved, then published as a version, then reviewed and incorporated by dependent Canvas Apps in Power Apps Studio."
 ---
 
 ## TL;DR

@@ -1,0 +1,41 @@
+{
+ "title": "Ablauf fuer Bibliothek Updates",
+ "subtitle": "Gespeicherte Aenderungen erreichen Apps erst nach Veroeffentlichen und Pruefung.",
+ "steps": [
+  {
+   "product": "powerapps",
+   "icon": "file",
+   "productLabel": "Power Apps",
+   "title": "Bibliotheksaenderungen speichern",
+   "actions": [
+    "Speichern",
+    "Komponentenbibliothek"
+   ]
+  },
+  {
+   "product": "powerapps",
+   "icon": "bell",
+   "productLabel": "Power Apps",
+   "title": "Bibliotheksversion veroeffentlichen",
+   "actions": [
+    "Veroeffentlichen",
+    "Versionierung"
+   ]
+  },
+  {
+   "product": "powerapps",
+   "icon": "check",
+   "productLabel": "Power Apps",
+   "title": "Updates pruefen und uebernehmen",
+   "actions": [
+    "pruefen",
+    "Aenderungen uebernehmen",
+    "Power Apps Studio"
+   ]
+  }
+ ],
+ "punchline": [
+  "Speichern aktualisiert nicht",
+  "Veroeffentlichen und pruefen"
+ ]
+}

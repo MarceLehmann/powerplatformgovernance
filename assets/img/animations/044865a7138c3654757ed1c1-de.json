@@ -1,0 +1,43 @@
+{
+ "title": "Dataverse Prompt-Spalte filtern",
+ "subtitle": "KI nur fuer passende Datensaetze ausfuehren und uebersprungene Zeilen sowie Verbrauch pruefen.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "filter",
+   "productLabel": "Dataverse",
+   "title": "Filter zur Prompt-Spalte hinzufuegen",
+   "actions": [
+    "Apply filter",
+    "Tabellenvariable",
+    "Prompt-Spalte"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "check",
+   "productLabel": "Dataverse",
+   "title": "Nicht passende Zeilen ueberspringen",
+   "actions": [
+    "Status 2000",
+    "Status 2001",
+    "KI-Aufruf"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "search",
+   "productLabel": "Power Automate",
+   "title": "Estimated consumption pruefen",
+   "actions": [
+    "Automation center",
+    "AI Builder activity",
+    "Estimated consumption"
+   ]
+  }
+ ],
+ "punchline": [
+  "Kein KI-Aufruf bei Skip",
+  "Verbrauch ist sichtbar"
+ ]
+}

@@ -44,6 +44,12 @@ faq:
 - question: Wie verschiebe ich eine Power Apps Komponentenbibliothek in die Produktivumgebung?
   answer: Packen Sie die Bibliothek samt abhängiger Canvas Apps in Dataverse Solutions
     und deployen Sie sie über Entwicklungs-, Test- und Produktivumgebungen.
+animation:
+  video: /assets/img/animations/3a2739ffd808c2304cfa32c2-de.mp4
+  poster: /assets/img/animations/3a2739ffd808c2304cfa32c2-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Die Animation zeigt, wie eine Aenderung an der Komponentenbibliothek gespeichert, dann als Version veroeffentlicht und danach von abhaengigen Canvas Apps in Power Apps Studio geprueft und uebernommen wird."
 ---
 
 ## TL;DR
