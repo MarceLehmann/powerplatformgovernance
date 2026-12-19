@@ -1527,5 +1527,14 @@
     "text": "Dynamics 365 Sales Territory Management: Regional Ownership and Account Assignment Rules\n\nDynamics 365 Sales territories support hierarchies, a manager and members, but territory membership never makes a user owner of the accounts inside it. Account assignment runs through the territoryid lookup, automated by a Power Automate flow that validates geographic data, matches a mapping table, updates the Territory lookup and separately assigns the owner. Unmatched accounts go to a queue; one user cannot manage multiple territories.\n\nSource: Softchief\n\nFull summary: https://powerplatformgovernance.com/en/posts/dynamics-365-sales-territory-management-regional-ownership-and-b4edd5b2/\n\n#PowerPlatformGovernanceDaily #Dataverse #PowerAutomate",
     "bufferPostId": "6b257f11e7c97fdf6b2aa247",
     "dueAt": "2026-12-19T14:00:00.000Z"
+  },
+  "b12028df6872da0bdda58ad8": {
+    "status": "queued",
+    "day": "2026-12-19",
+    "kind": "image",
+    "title": "Governance answers in the AI assistant you already use",
+    "text": "Governance answers in the AI assistant you already use\n\nRencore Governance's MCP server, in private preview and included in all plans, connects Microsoft 365 Copilot, Claude and ChatGPT to Rencore Governance data. Admins ask in plain language for inventory counts, top policy findings, orphaned Copilot Studio agents, inactive SharePoint sites or overdue reviews, and get answers with numbers. Policy and automation previews stay pending until the user approves creation.\n\nSource: Rencore Blog\n\nFull summary: https://powerplatformgovernance.com/en/posts/governance-answers-in-the-ai-assistant-you-already-use-b12028df/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
+    "bufferPostId": "6b2627ae4d1fecd24a8f978b",
+    "dueAt": "2026-12-20T08:00:00.000Z"
   }
 }
