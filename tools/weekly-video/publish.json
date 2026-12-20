@@ -94,5 +94,8 @@
       "since": "2026-06-01",
       "titleMatch": "^Portals Community Call - "
     }
+  ],
+  "youtubeLangs": [
+    "en"
   ]
 }
