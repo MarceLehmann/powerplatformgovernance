@@ -137,6 +137,8 @@ test("Zeitzone: Zurich-Tag, Sommer- und Winterzeit, Slots", () => {
   assert.equal(nextFreeSlot(new Date("2026-10-20T10:30:00Z"), slots).toISOString(), "2026-10-20T13:00:00.000Z");
   assert.equal(nextFreeSlot(new Date("2026-10-20T14:00:00Z"), slots).toISOString(), "2026-10-21T07:00:00.000Z");
   assert.equal(nextFreeSlot(new Date("2026-10-20T05:00:00Z"), slots, new Set(["2026-10-20T07:00:00.000Z"])).toISOString(), "2026-10-20T10:00:00.000Z");
+  // Sonntag 12:00 ist fuer das Wochenvideo reserviert: 10:00 Zuerich -> 15:00 statt 12:00
+  assert.equal(nextFreeSlot(new Date("2026-12-20T09:00:00Z"), slots).toISOString(), "2026-12-20T14:00:00.000Z");
 });
 
 test("Rangfolge: Video vor Bild, innerhalb neueste zuerst", () => {
