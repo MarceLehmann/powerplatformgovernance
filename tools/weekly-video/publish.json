@@ -37,6 +37,34 @@
       "playlist": "PLBXYSFfED5kI",
       "since": "2026-06-01",
       "titleMatch": "^M365 News - .* \\(#\\d+\\)$"
+    },
+    {
+      "name": "Büro-Kaizen digital",
+      "channelId": "UCRPXslr3yFtApQkUnT49RKQ",
+      "playlist": "PLBXYSFfED5kI",
+      "since": "2026-06-01",
+      "titleMatch": "(Was ist neu in Teams & Microsoft 365\\?|Copilot-Update: Die \\d+ wichtigsten neuen Funktionen).*\\(\\S+ \\d{4}\\)"
+    },
+    {
+      "name": "365 Akademie",
+      "channelId": "UCfmod5bOtmmTTFi5rYfGr2g",
+      "playlist": "PLBXYSFfED5kI",
+      "since": "2026-06-01",
+      "titleMatch": "^Microsoft 365 News - Q\\d/\\d{4}"
+    },
+    {
+      "name": "Daten-WG",
+      "channelId": "UC2zFYomv_AvOfn6huwHwSPg",
+      "playlist": "PLBXYSFfED5kI",
+      "since": "2026-06-01",
+      "titleMatch": "^Power BI Update \\S+ \\d{4}$"
+    },
+    {
+      "name": "Copilot Akademie (Jörg Janßen)",
+      "channelId": "UC4nbW7NJ198QfeIpTtiCU7w",
+      "playlist": "PLBXYSFfED5kI",
+      "since": "2026-06-01",
+      "titleMatch": "^(Copilot Update \\S+ \\d{4}|Microsoft Copilot \\S+ Update)"
     }
   ]
 }
