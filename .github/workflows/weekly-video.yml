@@ -112,6 +112,17 @@ jobs:
           dir=$(ls -d out/20*-W*/ 2>/dev/null | sort | tail -1 || true)
           if [ -z "$dir" ]; then echo "Kein Video diese Woche (weniger als 3 Beitraege), nichts hochzuladen."; exit 0; fi
           node youtube.mjs --dir "$dir" --apply
+      - name: Post to LinkedIn page Power Platform Governance (EN, Sunday 12:00, replaces the GIF slot)
+        if: steps.chk.outputs.posted != 'true' && (github.event_name == 'schedule' || (inputs.dry_run != true && inputs.publish == true))
+        working-directory: tools/weekly-video
+        env:
+          BUFFER_API_KEY_LINKEDIN: ${{ secrets.BUFFER_API_KEY }}
+          GH_TOKEN: ${{ secrets.LINKEDIN_ASSETS_TOKEN }}
+        run: |
+          set -euo pipefail
+          dir=$(ls -d out/20*-W*/ 2>/dev/null | sort | tail -1 || true)
+          if [ -z "$dir" ]; then echo "Kein Video diese Woche, kein LinkedIn-Beitrag."; exit 0; fi
+          node linkedin.mjs --dir "$dir" --apply
       - name: Alert on failure (GitHub issue, notifies Marcel by mail)
         if: failure()
         env:
