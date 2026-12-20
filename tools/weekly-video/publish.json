@@ -29,5 +29,13 @@
   "playlists": {
     "de": "PLBXYSFfED5kI",
     "en": "PLLMgRIZjHpps"
-  }
+  },
+  "playlistFeeds": [
+    {
+      "name": "M365 News",
+      "channelId": "UChQA0q-3qPe7_RbsT1lHQRQ",
+      "playlist": "PLBXYSFfED5kI",
+      "since": "2026-06-01"
+    }
+  ]
 }
