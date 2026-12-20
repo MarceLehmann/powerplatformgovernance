@@ -2,7 +2,7 @@
 name: Playlist Sync
 on:
   schedule:
-    - cron: "0 6 * * *"
+    - cron: "0 10 * * *"   # 11:00 CH, nach dem Quota-Reset (09:00 CH) und nach den Wochenvideo-Uploads
   workflow_dispatch:
 permissions:
   contents: read
