@@ -47,10 +47,15 @@ export function parseSlots(s) {
   return String(s || "").split(",").map((x) => x.trim()).filter((x) => /^\d{1,2}:\d{2}$/.test(x)).map((x) => x.padStart(5, "0"));
 }
 /** Naechster freier Slot nach `now` (heute, sonst die Folgetage); `taken` = Menge schon belegter ISO-Zeiten. */
+// Sonntag 12:00 gehoert dem Wochenvideo (weekly-video, linkedin.mjs), dort kein GIF (Rat 20.12.2026).
+export const RESERVED = [{ weekday: 0, time: "12:00" }];
 export function nextFreeSlot(now, slots, taken = new Set(), daysAhead = 4) {
   for (let i = 0; i < daysAhead; i++) {
     const day = zurichDay(new Date(now.getTime() + i * 86400000));
+    const [yy, mo, dd] = day.split("-").map(Number);
+    const wd = new Date(Date.UTC(yy, mo - 1, dd)).getUTCDay();
     for (const hhmm of slots) {
+      if (RESERVED.some((r) => r.weekday === wd && r.time === hhmm)) continue;
       const at = zurichToUtc(day, hhmm);
       if (at.getTime() > now.getTime() + 120000 && !taken.has(at.toISOString())) return at;
     }
