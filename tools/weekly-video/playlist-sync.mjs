@@ -42,7 +42,9 @@ for (const f of feeds) {
   const have = new Set((await allItems(tok, f.playlist)).map((i) => i.contentDetails.videoId));
   const uploads = 'UU' + f.channelId.slice(2);
   const vids = (await allItems(tok, uploads))
-    .filter((i) => (i.contentDetails.videoPublishedAt || '') >= (f.since || '') && i.status?.privacyStatus !== 'private')
+    .filter((i) => (i.contentDetails.videoPublishedAt || '') >= (f.since || ''))
+    // Gleiche Folge erscheint doppelt (Video und Podcast-Kopie): titleMatch waehlt eine Fassung.
+    .filter((i) => !f.titleMatch || new RegExp(f.titleMatch).test(i.snippet.title))
     .sort((a, b) => (a.contentDetails.videoPublishedAt || '').localeCompare(b.contentDetails.videoPublishedAt || ''));
   let added = 0;
   for (const v of vids) {
