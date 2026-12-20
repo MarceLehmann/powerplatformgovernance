@@ -79,6 +79,20 @@
       "playlist": "PLLMgRIZjHpps",
       "since": "2026-06-01",
       "titleMatch": "^\\d+ New .*Copilot.*\\((January|February|March|April|May|June|July|August|September|October|November|December) \\d{4}\\)$"
+    },
+    {
+      "name": "Microsoft Community Learning (Calls)",
+      "channelId": "UC_mKdhw-V6CeCM7gTo_Iy7w",
+      "playlist": "PLX6fTgCcF94g",
+      "since": "2026-06-01",
+      "titleMatch": "(Power Platform (community|weekly) call|Copilot Studio & Power Platform community call)"
+    },
+    {
+      "name": "Engineered Code (Portals Community Call)",
+      "channelId": "UCjMKJ6REvhhVgFGUq8BSwAw",
+      "playlist": "PLX6fTgCcF94g",
+      "since": "2026-06-01",
+      "titleMatch": "^Portals Community Call - "
     }
   ]
 }
