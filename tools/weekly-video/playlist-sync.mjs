@@ -38,24 +38,27 @@ async function allItems(tok, playlistId) {
 const feeds = cfg.playlistFeeds || [];
 if (!feeds.length) { console.log('Keine playlistFeeds in publish.json.'); process.exit(0); }
 const tok = await accessToken();
+// Alle Kanaele sammeln, dann gemeinsam nach Datum einfuegen (aelteste zuerst, je oben), damit die neuesten oben stehen.
+const haveBy = new Map();
+const todo = [];
 for (const f of feeds) {
-  const have = new Set((await allItems(tok, f.playlist)).map((i) => i.contentDetails.videoId));
-  const uploads = 'UU' + f.channelId.slice(2);
-  const vids = (await allItems(tok, uploads))
+  if (!haveBy.has(f.playlist)) haveBy.set(f.playlist, new Set((await allItems(tok, f.playlist)).map((i) => i.contentDetails.videoId)));
+  const have = haveBy.get(f.playlist);
+  const vids = (await allItems(tok, 'UU' + f.channelId.slice(2)))
     .filter((i) => (i.contentDetails.videoPublishedAt || '') >= (f.since || ''))
-    // Gleiche Folge erscheint doppelt (Video und Podcast-Kopie): titleMatch waehlt eine Fassung.
+    // Gleiche Folge erscheint teils doppelt (Video und Podcast-Kopie): titleMatch waehlt eine Fassung.
     .filter((i) => !f.titleMatch || new RegExp(f.titleMatch).test(i.snippet.title))
-    .sort((a, b) => (a.contentDetails.videoPublishedAt || '').localeCompare(b.contentDetails.videoPublishedAt || ''));
-  let added = 0;
-  for (const v of vids) {
-    const id = v.contentDetails.videoId;
-    if (have.has(id)) continue;
-    console.log(`${f.name || f.channelId}: ${id} ${v.snippet.title} ${apply ? 'einfuegen' : '(Trockenlauf)'}`);
-    if (apply) {
-      await yt(tok, 'playlistItems?part=snippet', { method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ snippet: { playlistId: f.playlist, position: 0, resourceId: { kind: 'youtube#video', videoId: id } } }) });
-    }
-    added++;
-  }
-  console.log(`${f.name || f.channelId} -> ${f.playlist}: ${added} neu, ${have.size} schon drin`);
+    .filter((i) => !have.has(i.contentDetails.videoId));
+  console.log(`${f.name || f.channelId} -> ${f.playlist}: ${vids.length} neu`);
+  for (const v of vids) todo.push({ f, v });
 }
+todo.sort((a, b) => (a.v.contentDetails.videoPublishedAt || '').localeCompare(b.v.contentDetails.videoPublishedAt || ''));
+for (const { f, v } of todo) {
+  const id = v.contentDetails.videoId;
+  console.log(`  ${v.contentDetails.videoPublishedAt.slice(0, 10)} ${f.name}: ${id} ${v.snippet.title} ${apply ? 'einfuegen' : '(Trockenlauf)'}`);
+  if (!apply) continue;
+  await yt(tok, 'playlistItems?part=snippet', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ snippet: { playlistId: f.playlist, position: 0, resourceId: { kind: 'youtube#video', videoId: id } } }) });
+  haveBy.get(f.playlist).add(id);
+}
+console.log(`Fertig: ${todo.length} ${apply ? 'eingefuegt' : 'wuerden eingefuegt'}.`);
