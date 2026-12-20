@@ -1,0 +1,34 @@
+# Fremdkanaele (publish.json "playlistFeeds") taeglich in die eigenen YouTube-Playlists uebernehmen (Marcel 20.12.2026).
+name: Playlist Sync
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: playlist-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Sync playlists
+        working-directory: tools/weekly-video
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: node playlist-sync.mjs --apply
+      - name: Alert on failure (GitHub issue, notifies Marcel by mail)
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create -R "${{ github.repository }}" --title "Playlist-Sync fehlgeschlagen $(date -u +%Y-%m-%d)" --body "Log: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || echo "Issue konnte nicht angelegt werden"
