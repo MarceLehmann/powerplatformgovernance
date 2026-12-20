@@ -121,7 +121,16 @@ const input = {
   assets: [{ video: { url } }],
   metadata: { linkedin: { firstComment } },
 };
-const res = (await gql(CREATE, { i: input })).createPost;
+let res = (await gql(CREATE, { i: input })).createPost;
+// Buffer Free erlaubt keinen ersten Kommentar (seit 20.12.2026): dann ohne ihn posten,
+// Kommentartext an den Beitrag anhaengen, wenn LinkedIns 3000-Zeichen-Grenze reicht.
+if (res.__typename !== 'PostActionSuccess' && /first comment/i.test(res.message || '')) {
+  delete input.metadata;
+  const lang = `${text}\n\n${firstComment}`;
+  if (firstComment && lang.length <= 3000) input.text = lang;
+  console.log(`  erster Kommentar nicht erlaubt, neuer Versuch ohne (${input.text === text ? 'Kommentar weggelassen' : 'an Text angehaengt'})`);
+  res = (await gql(CREATE, { i: input })).createPost;
+}
 if (res.__typename !== 'PostActionSuccess') throw new Error(`Buffer LinkedIn: ${JSON.stringify(res)}`);
 console.log(`  Post ${res.post.id} ${res.post.status} ${res.post.dueAt} auf ${ch.name}`);
 fs.writeFileSync(path.join(dir, 'linkedin-post.json'), JSON.stringify({ id: res.post.id, dueAt: res.post.dueAt, channel: ch.name, url }, null, 2));
