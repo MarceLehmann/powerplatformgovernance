@@ -65,6 +65,20 @@
       "playlist": "PLBXYSFfED5kI",
       "since": "2026-06-01",
       "titleMatch": "^(Copilot Update \\S+ \\d{4}|Microsoft Copilot \\S+ Update)"
+    },
+    {
+      "name": "Microsoft Power BI",
+      "channelId": "UCy--PYvwBwAeuYaR8JLmrfg",
+      "playlist": "PLLMgRIZjHpps",
+      "since": "2026-06-01",
+      "titleMatch": "^Power BI Update - \\S+ \\d{4}$"
+    },
+    {
+      "name": "Mike Tholfsen",
+      "channelId": "UC2dSE9W3lGYbFi_CPmVtA-A",
+      "playlist": "PLLMgRIZjHpps",
+      "since": "2026-06-01",
+      "titleMatch": "^\\d+ New .*Copilot.*\\((January|February|March|April|May|June|July|August|September|October|November|December) \\d{4}\\)$"
     }
   ]
 }
