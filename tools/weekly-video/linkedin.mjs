@@ -117,7 +117,8 @@ if (existing) { console.log(`  schon in Buffer (${existing.id}, ${existing.statu
 const url = await hostVideo(video);
 console.log('  Video-URL:', url);
 const input = {
-  channelId: ch.id, schedulingType: 'automatic', mode: 'customScheduled', dueAt: when, text, aiAssisted: true,
+  // Marcel 20.12.2026: nicht einplanen, sondern beim Lauf sofort posten.
+  channelId: ch.id, schedulingType: 'automatic', mode: 'shareNow', text, aiAssisted: true,
   assets: [{ video: { url } }],
   metadata: { linkedin: { firstComment } },
 };
