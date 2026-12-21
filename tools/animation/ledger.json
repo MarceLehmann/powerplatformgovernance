@@ -1689,5 +1689,10 @@
       "Consuming apps are notified when a library version is published",
       "must review and incorporate the changes themselves through Power Apps Studio"
     ]
+  },
+  "a5b0ad1307a95c661d163cff": {
+    "gif": false,
+    "reason": "This post is primarily a governance and announcement update, and the only actionable item is a single setting change rather than a concrete 3 to 5 stage sequence.",
+    "at": "2026-12-21"
   }
 }
