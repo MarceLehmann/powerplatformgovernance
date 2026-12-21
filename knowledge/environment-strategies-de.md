@@ -181,3 +181,5 @@ Die fünf Strategien:
 Wer Maker in Stufen einordnen will, findet den Ablauf im Guide [Citizen-Developer im Unternehmen](/de/knowledge/citizen-developer-guide/).
 
 Orientierungshilfe, keine Rechts- oder Lizenzberatung. Prüfe Lizenz- und Produktdetails vor der Umsetzung.
+
+{% include umsetzung-hilfe.html %}

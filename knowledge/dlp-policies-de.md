@@ -217,3 +217,5 @@ Alle Aussagen geprüft am 15.10.2026 gegen Microsoft Learn. Als «Empfehlung aus
 - [Microsoft Learn: Configure data policies for agents in Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-data-loss-prevention)
 
 Orientierungshilfe, keine Rechts- oder Lizenzberatung. Prüfe Lizenz- und Produktdetails vor der Umsetzung.
+
+{% include umsetzung-hilfe.html training=true %}

@@ -122,3 +122,5 @@ Weiter geht es mit dem [Fragenkatalog mit 25 Fragen](/de/knowledge/governance-qu
 
 - [Microsoft Learn: Role-based security roles for Dataverse](https://learn.microsoft.com/en-us/power-platform/admin/database-security)
 - [Microsoft Learn: Security roles and privileges for Dataverse](https://learn.microsoft.com/en-us/power-platform/admin/security-roles-privileges)
+
+{% include umsetzung-hilfe.html %}
