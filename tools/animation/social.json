@@ -1554,5 +1554,14 @@
     "text": "Filter your Dataverse prompt column: stop paying credits for rows that need no AI\n\nAdd a filter condition to a Dataverse prompt column via Apply filter on the table variable so the prompt runs only for matching records, such as feedback rows with free text. Skipped rows get status 2000, unchanged inputs get 2001, and neither makes an AI call. Credit use per execution shows in Automation center, AI Builder activity, under Estimated consumption.\n\nSource: PowerPlatformTip\n\nFull summary: https://powerplatformgovernance.com/en/posts/filter-your-dataverse-prompt-column-stop-paying-credits-for-rows-that-044865a7/\n\n#PowerPlatformGovernanceDaily #Dataverse #PowerApps",
     "bufferPostId": "6b26d069ba690c34a1f0eaa8",
     "dueAt": "2026-12-20T14:00:00.000Z"
+  },
+  "a5b0ad1307a95c661d163cff": {
+    "status": "queued",
+    "day": "2026-12-21",
+    "kind": "image",
+    "title": "Copilot Credit indicator goes live: prepare for usage-based billing before January 2027",
+    "text": "Copilot Credit indicator goes live: prepare for usage-based billing before January 2027\n\nMicrosoft is rolling out a Copilot Credit usage indicator in Copilot Chat, Cowork, Code and Microsoft 365 apps, showing when credits are consumed. Users on advanced models can switch back to Auto; Basic users see an upgrade option. Credit requests appear in more places, and from the end of January 2027 usage-based billing discovery cannot be disabled. Admins need a communication and request plan now.\n\nSource: Bright Ideas Agency\n\nFull summary: https://powerplatformgovernance.com/en/posts/copilot-credit-indicator-goes-live-prepare-for-usage-based-billing-a5b0ad13/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
+    "bufferPostId": "6b29736e559f09b033cb8052",
+    "dueAt": "2026-12-22T08:00:00.000Z"
   }
 }
