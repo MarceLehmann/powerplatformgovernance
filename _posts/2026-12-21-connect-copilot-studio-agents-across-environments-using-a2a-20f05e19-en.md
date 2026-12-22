@@ -40,6 +40,12 @@ faq:
 - question: Is the Copilot Studio A2A channel still in preview?
   answer: Yes, the A2A exposure experience shown in the walkthrough was in preview
     as of December 2026, so labels and availability may change.
+animation:
+  video: /assets/img/animations/20f05e19321a44620a6898c8-en.mp4
+  poster: /assets/img/animations/20f05e19321a44620a6898c8-en.poster.webp
+  width: 800
+  height: 450
+  alt: "The animation shows copying the remote agent card URL, adding an A2A agent in Build, setting OAuth 2.0, creating the Entra app permission, and testing delegation."
 ---
 
 ## TL;DR

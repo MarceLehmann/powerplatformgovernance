@@ -40,6 +40,12 @@ faq:
 - question: Ist der A2A-Kanal in Copilot Studio noch als Preview gekennzeichnet?
   answer: Ja, die gezeigte A2A-Freigabe war im Dezember 2026 eine Preview, Verfügbarkeit
     und Bezeichnungen können sich ändern.
+animation:
+  video: /assets/img/animations/20f05e19321a44620a6898c8-de.mp4
+  poster: /assets/img/animations/20f05e19321a44620a6898c8-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Die Animation zeigt das Kopieren der Agent-Card-URL, das Hinzufuegen eines A2A-Agenten in Build, das Einrichten von OAuth 2.0, die Entra-App-Berechtigung und den Test."
 ---
 
 ## TL;DR

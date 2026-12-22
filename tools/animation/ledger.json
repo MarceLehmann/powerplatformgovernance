@@ -1694,5 +1694,17 @@
     "gif": false,
     "reason": "This post is primarily a governance and announcement update, and the only actionable item is a single setting change rather than a concrete 3 to 5 stage sequence.",
     "at": "2026-12-21"
+  },
+  "20f05e19321a44620a6898c8": {
+    "gif": true,
+    "reason": "The post gives a concrete 5 stage walkthrough for connecting a Copilot Studio agent across environments.",
+    "at": "2026-12-22",
+    "evidence": [
+      "copying the remote agent card URL",
+      "In the primary agent, open Build, select Connected agents, then Add A2A agent, and paste the remote agent's agent card URL.",
+      "adding the A2A agent with OAuth 2.0",
+      "creating an Entra app registration with the delegated MCS.InvokeAsA2A permission, registering the redirect URL",
+      "and testing delegation."
+    ]
   }
 }

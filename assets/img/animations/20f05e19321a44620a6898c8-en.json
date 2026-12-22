@@ -1,0 +1,64 @@
+{
+ "title": "Connect A2A agents across environments",
+ "subtitle": "Add a remote Copilot Studio agent with OAuth and Entra app setup.",
+ "steps": [
+  {
+   "product": "copilotstudio",
+   "icon": "link",
+   "productLabel": "Copilot Studio",
+   "title": "Copy the remote agent card URL",
+   "actions": [
+    "agent card URL"
+   ],
+   "evidence": "copying the remote agent card URL"
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "chat",
+   "productLabel": "Copilot Studio",
+   "title": "Add the A2A agent in Build",
+   "actions": [
+    "Build",
+    "Connected agents",
+    "Add A2A agent"
+   ],
+   "evidence": "In the primary agent, open Build, select Connected agents, then Add A2A agent, and paste the remote agent's agent card URL."
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "key",
+   "productLabel": "Copilot Studio",
+   "title": "Set OAuth 2.0 for the connection",
+   "actions": [
+    "OAuth 2.0"
+   ],
+   "evidence": "adding the A2A agent with OAuth 2.0"
+  },
+  {
+   "product": "admin",
+   "icon": "shield",
+   "productLabel": "Entra",
+   "title": "Create the Entra app permission",
+   "actions": [
+    "app registration",
+    "MCS.InvokeAsA2A",
+    "redirect URL"
+   ],
+   "evidence": "creating an Entra app registration with the delegated MCS.InvokeAsA2A permission, registering the redirect URL"
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "check",
+   "productLabel": "Copilot Studio",
+   "title": "Test delegation",
+   "actions": [
+    "test delegation"
+   ],
+   "evidence": "and testing delegation."
+  }
+ ],
+ "punchline": [
+  "Primary agent calls remote",
+  "agent across environments"
+ ]
+}

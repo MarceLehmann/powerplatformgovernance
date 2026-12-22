@@ -1,0 +1,59 @@
+{
+ "title": "A2A-Agenten ueber Umgebungen verbinden",
+ "subtitle": "Einen entfernten Copilot Studio-Agenten mit OAuth und Entra-App-Einrichtung hinzufuegen.",
+ "steps": [
+  {
+   "product": "copilotstudio",
+   "icon": "link",
+   "productLabel": "Copilot Studio",
+   "title": "Agent-Card-URL des Zielagents kopieren",
+   "actions": [
+    "Agent-Card-URL"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "chat",
+   "productLabel": "Copilot Studio",
+   "title": "A2A-Agent in Build hinzufuegen",
+   "actions": [
+    "Build",
+    "Connected agents",
+    "A2A-Agent hinzufuegen"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "key",
+   "productLabel": "Copilot Studio",
+   "title": "OAuth 2.0 fuer die Verbindung einrichten",
+   "actions": [
+    "OAuth 2.0"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "shield",
+   "productLabel": "Entra",
+   "title": "Entra-App-Berechtigung erstellen",
+   "actions": [
+    "App-Registrierung",
+    "MCS.InvokeAsA2A",
+    "Redirect-URL"
+   ]
+  },
+  {
+   "product": "copilotstudio",
+   "icon": "check",
+   "productLabel": "Copilot Studio",
+   "title": "Delegierung testen",
+   "actions": [
+    "Delegierung testen"
+   ]
+  }
+ ],
+ "punchline": [
+  "Primaerer Agent ruft",
+  "entfernten Agenten auf"
+ ]
+}
