@@ -1706,5 +1706,10 @@
       "creating an Entra app registration with the delegated MCS.InvokeAsA2A permission, registering the redirect URL",
       "and testing delegation."
     ]
+  },
+  "76630173a294e56535cc7bd7": {
+    "gif": false,
+    "reason": "This is governance and policy guidance about a new option, not a concrete 3 to 5 stage procedure stated in the post text.",
+    "at": "2026-12-22"
   }
 }
