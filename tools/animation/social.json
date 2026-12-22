@@ -1563,5 +1563,17 @@
     "text": "Copilot Credit indicator goes live: prepare for usage-based billing before January 2027\n\nMicrosoft is rolling out a Copilot Credit usage indicator in Copilot Chat, Cowork, Code and Microsoft 365 apps, showing when credits are consumed. Users on advanced models can switch back to Auto; Basic users see an upgrade option. Credit requests appear in more places, and from the end of January 2027 usage-based billing discovery cannot be disabled. Admins need a communication and request plan now.\n\nSource: Bright Ideas Agency\n\nFull summary: https://powerplatformgovernance.com/en/posts/copilot-credit-indicator-goes-live-prepare-for-usage-based-billing-a5b0ad13/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
     "bufferPostId": "6b29736e559f09b033cb8052",
     "dueAt": "2026-12-22T08:00:00.000Z"
+  },
+  "20f05e19321a44620a6898c8": {
+    "status": "expired",
+    "day": "2026-12-21",
+    "title": "Connect Copilot Studio agents across environments using A2A",
+    "expiredAt": "2026-12-22"
+  },
+  "bae89f7c29c369ae73db5480": {
+    "status": "expired",
+    "day": "2026-12-21",
+    "title": "Copilot Studio Code Interpreter: Let Your Agent Calculate on Excel, CSV and PDF",
+    "expiredAt": "2026-12-22"
   }
 }
