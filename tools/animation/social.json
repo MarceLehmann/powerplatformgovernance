@@ -1575,5 +1575,14 @@
     "day": "2026-12-21",
     "title": "Copilot Studio Code Interpreter: Let Your Agent Calculate on Excel, CSV and PDF",
     "expiredAt": "2026-12-22"
+  },
+  "76630173a294e56535cc7bd7": {
+    "status": "queued",
+    "day": "2026-12-22",
+    "kind": "image",
+    "title": "Copilot spending policies now control credit use for advanced models in Chat and Office",
+    "text": "Copilot spending policies now control credit use for advanced models in Chat and Office\n\nThe spending policy option, Models with usage-based billing in Chat and Office, controls credit spend on advanced models: it lets users pay credits for usage-based-billing models like Fable 5.2 and keep using USL models like Opus 5.5 (MC1519122, MC1557754). Chat can consume credits when the policy allows, and the option is added automatically if Allow new Agents and services as they become available is on.\n\nSource: Bright Ideas Agency\n\nFull summary: https://powerplatformgovernance.com/en/posts/copilot-spending-policies-now-control-credit-use-for-advanced-models-76630173/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
+    "bufferPostId": "6b2ac50762a275bb1b0e3c0d",
+    "dueAt": "2026-12-23T08:00:00.000Z"
   }
 }
