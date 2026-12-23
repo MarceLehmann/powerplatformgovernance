@@ -48,6 +48,12 @@ faq:
     HTTPS host against an approved list per environment and use a separate API key
     per target.
 publisher_disclosure: Both publications are edited by Marcel Lehmann.
+animation:
+  video: /assets/img/animations/7990d794e35239c9397f608e-en.mp4
+  poster: /assets/img/animations/7990d794e35239c9397f608e-en.poster.webp
+  width: 800
+  height: 450
+  alt: "Sequence shows adding a hostUrl connection parameter, applying Set host URL with a connection parameter expression, entering the backend in each connection, and binding imports through a connection reference per environment."
 ---
 
 ## TL;DR

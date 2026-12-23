@@ -1,0 +1,55 @@
+{
+ "title": "Route host URL by environment",
+ "subtitle": "One custom connector uses each environment's backend through the connection.",
+ "steps": [
+  {
+   "product": "generic",
+   "icon": "link",
+   "productLabel": "Custom connector",
+   "title": "Add hostUrl as connection parameter",
+   "actions": [
+    "apiProperties.json",
+    "paconn",
+    "pac connector"
+   ],
+   "evidence": "add a hostUrl connection parameter in apiProperties.json via paconn or pac connector"
+  },
+  {
+   "product": "generic",
+   "icon": "gear",
+   "productLabel": "Custom connector",
+   "title": "Apply Set host URL policy",
+   "actions": [
+    "Set host URL",
+    "connection parameter"
+   ],
+   "evidence": "then the Set host URL policy with @connectionParameters('hostUrl')."
+  },
+  {
+   "product": "generic",
+   "icon": "link",
+   "productLabel": "Connection",
+   "title": "Enter backend in each connection",
+   "actions": [
+    "hostUrl",
+    "backend address"
+   ],
+   "evidence": "Whoever creates the connection enters the backend address."
+  },
+  {
+   "product": "powerautomate",
+   "icon": "arrow",
+   "productLabel": "Power Automate",
+   "title": "Bind import to connection reference",
+   "actions": [
+    "solution import",
+    "connection reference"
+   ],
+   "evidence": "on import, each connection reference gets the connection carrying that environment's host."
+  }
+ ],
+ "punchline": [
+  "One connector",
+  "Dev, test and prod"
+ ]
+}

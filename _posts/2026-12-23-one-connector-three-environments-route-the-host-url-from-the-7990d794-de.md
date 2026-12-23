@@ -48,6 +48,12 @@ faq:
     HTTPS-Host gegen eine freigegebene Liste je Umgebung und nutze pro Ziel einen
     eigenen API-Schlüssel.
 publisher_disclosure: Beide Publikationen werden von Marcel Lehmann herausgegeben.
+animation:
+  video: /assets/img/animations/7990d794e35239c9397f608e-de.mp4
+  poster: /assets/img/animations/7990d794e35239c9397f608e-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Die Abfolge zeigt hostUrl als Verbindungsparameter, Set host URL mit einem Ausdruck fuer Verbindungsparameter, die Backend-Adresse pro Verbindung und die Zuordnung per Verbindungsreferenz je Umgebung."
 ---
 
 ## TL;DR

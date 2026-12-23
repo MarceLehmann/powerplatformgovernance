@@ -1711,5 +1711,21 @@
     "gif": false,
     "reason": "This is governance and policy guidance about a new option, not a concrete 3 to 5 stage procedure stated in the post text.",
     "at": "2026-12-22"
+  },
+  "357c0ed8022255dd90b3b277": {
+    "gif": false,
+    "reason": "This post is governance guidance and access rules by product, not one concrete 3 to 5 stage procedure stated in order.",
+    "at": "2026-12-23"
+  },
+  "7990d794e35239c9397f608e": {
+    "gif": true,
+    "reason": "The post describes a concrete 4 stage setup and deployment path for one custom connector across environments.",
+    "at": "2026-12-23",
+    "evidence": [
+      "add a hostUrl connection parameter in apiProperties.json via paconn or pac connector",
+      "then the Set host URL policy with @connectionParameters('hostUrl').",
+      "Whoever creates the connection enters the backend address.",
+      "on import, each connection reference gets the connection carrying that environment's host."
+    ]
   }
 }

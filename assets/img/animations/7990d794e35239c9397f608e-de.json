@@ -1,0 +1,51 @@
+{
+ "title": "Host-URL je Umgebung steuern",
+ "subtitle": "Ein Connector nutzt je Umgebung das Backend aus der Verbindung.",
+ "steps": [
+  {
+   "product": "generic",
+   "icon": "link",
+   "productLabel": "Benutzerdef. Connector",
+   "title": "hostUrl als Parameter hinzufügen",
+   "actions": [
+    "apiProperties.json",
+    "paconn",
+    "pac connector"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "gear",
+   "productLabel": "Benutzerdef. Connector",
+   "title": "Richtlinie Set host URL setzen",
+   "actions": [
+    "Set host URL",
+    "Verbindungsparameter"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "link",
+   "productLabel": "Verbindung",
+   "title": "Backend je Verbindung eingeben",
+   "actions": [
+    "hostUrl",
+    "Backend-Adresse"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "arrow",
+   "productLabel": "Power Automate",
+   "title": "Import an Referenz binden",
+   "actions": [
+    "Lösungsimport",
+    "Verbindungsreferenz"
+   ]
+  }
+ ],
+ "punchline": [
+  "Ein Connector",
+  "Dev, Test und Prod"
+ ]
+}
