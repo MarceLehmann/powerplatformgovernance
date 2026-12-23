@@ -1,0 +1,15 @@
+{%- comment -%}
+  Ruhiger Nächster-Schritt-Block unter jedem Beitrag (Website-Check 22.12.2026, Punkt 6): reiner Text, keine Kachel.
+  Ausblenden je Beitrag mit «next_step: false» im Front Matter. Messung über utm_source=governance.
+{%- endcomment -%}
+{%- unless page.next_step == false -%}
+{%- assign _slug = page.slug | default: 'beitrag' | slice: 0, 40 -%}
+{%- assign _u = 'utm_source=governance&amp;utm_medium=post&amp;utm_campaign=naechster-schritt&amp;utm_content=' | append: _slug -%}
+<aside class="post-next-step mt-5 pt-3 border-top" aria-label="{% if page.lang == 'de' %}Nächster Schritt{% else %}Next step{% endif %}">
+  {%- if page.lang == 'de' %}
+  <p class="mb-0"><strong>Du verwaltest Power Platform in deiner Firma?</strong> Für das <a href="https://www.powerplatformacademy.online/kurse/power-platform-admin?{{ _u }}">Power Platform Admin Training</a> der Power Platform Academy ist die Warteliste offen. Wir melden uns, sobald die Termine stehen. Wer vorher sehen will, wie wir unterrichten: Die <a href="https://www.powerplatformacademy.online/workshops?{{ _u }}">Gratis-Workshops</a> laufen live online, auf Deutsch, in 30 bis 45 Minuten.</p>
+  {%- else %}
+  <p class="mb-0"><strong>Managing Power Platform in your organization?</strong> The waiting list for the <a href="https://www.powerplatformacademy.online/kurse/power-platform-admin?{{ _u }}">Power Platform Admin Training</a> by the Power Platform Academy is open. We will let you know as soon as dates are set. To see how we teach first, the <a href="https://www.powerplatformacademy.online/workshops?{{ _u }}">free live workshops</a> run online in German and take 30 to 45 minutes.</p>
+  {%- endif %}
+</aside>
+{%- endunless -%}
