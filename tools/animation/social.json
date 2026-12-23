@@ -1584,5 +1584,23 @@
     "text": "Copilot spending policies now control credit use for advanced models in Chat and Office\n\nThe spending policy option, Models with usage-based billing in Chat and Office, controls credit spend on advanced models: it lets users pay credits for usage-based-billing models like Fable 5.2 and keep using USL models like Opus 5.5 (MC1519122, MC1557754). Chat can consume credits when the policy allows, and the option is added automatically if Allow new Agents and services as they become available is on.\n\nSource: Bright Ideas Agency\n\nFull summary: https://powerplatformgovernance.com/en/posts/copilot-spending-policies-now-control-credit-use-for-advanced-models-76630173/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
     "bufferPostId": "6b2ac50762a275bb1b0e3c0d",
     "dueAt": "2026-12-23T08:00:00.000Z"
+  },
+  "7990d794e35239c9397f608e": {
+    "status": "queued",
+    "day": "2026-12-23",
+    "kind": "video",
+    "title": "One Connector, Three Environments: Route the Host URL From the Connection",
+    "text": "One Connector, Three Environments: Route the Host URL From the Connection\n\nA custom connector can call a different backend per environment if a hostUrl connection parameter feeds the Set host URL policy template via @connectionParameters('hostUrl'). Whoever creates the connection enters the backend address. Solution-aware flows bind to a connection reference, so the same solution ships to every stage and only the connection behind it changes. Custom connectors require a premium plan.\n\nSource: PowerPlatformTip\n\nFull summary: https://powerplatformgovernance.com/en/posts/one-connector-three-environments-route-the-host-url-from-the-7990d794/\n\n#PowerPlatformGovernanceDaily #PowerAutomate",
+    "bufferPostId": "6b2c1685071dcb71b370de75",
+    "dueAt": "2026-12-24T08:00:00.000Z"
+  },
+  "357c0ed8022255dd90b3b277": {
+    "status": "queued",
+    "day": "2026-12-23",
+    "kind": "image",
+    "title": "Copilot Managed Runtime goes GA: control app building access in Cowork, Code and Copilot Studio",
+    "text": "Copilot Managed Runtime goes GA: control app building access in Cowork, Code and Copilot Studio\n\nCowork offers a dedicated Build apps in Copilot setting for All, No or specific users, separate from spending policy access. Copilot Code access follows its Copilot spending policy only. Copilot Studio app building stays in preview, limited via Power Platform CLI. Build and use access differ: app users need a Managed Runtime spending policy or Power Apps Premium. Frontier graduation opens access to all.\n\nSource: Bright Ideas Agency\n\nFull summary: https://powerplatformgovernance.com/en/posts/copilot-managed-runtime-goes-ga-control-app-building-access-in-cowork-357c0ed8/\n\n#PowerPlatformGovernanceDaily #CopilotStudio #PowerApps",
+    "bufferPostId": "6b2c1686071dcb71b370de79",
+    "dueAt": "2026-12-24T11:00:00.000Z"
   }
 }
