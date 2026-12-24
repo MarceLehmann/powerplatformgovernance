@@ -1602,5 +1602,32 @@
     "text": "Copilot Managed Runtime goes GA: control app building access in Cowork, Code and Copilot Studio\n\nCowork offers a dedicated Build apps in Copilot setting for All, No or specific users, separate from spending policy access. Copilot Code access follows its Copilot spending policy only. Copilot Studio app building stays in preview, limited via Power Platform CLI. Build and use access differ: app users need a Managed Runtime spending policy or Power Apps Premium. Frontier graduation opens access to all.\n\nSource: Bright Ideas Agency\n\nFull summary: https://powerplatformgovernance.com/en/posts/copilot-managed-runtime-goes-ga-control-app-building-access-in-cowork-357c0ed8/\n\n#PowerPlatformGovernanceDaily #CopilotStudio #PowerApps",
     "bufferPostId": "6b2c1686071dcb71b370de79",
     "dueAt": "2026-12-24T11:00:00.000Z"
+  },
+  "4cadeb619765cb19d4a44e5f": {
+    "status": "queued",
+    "day": "2026-12-24",
+    "kind": "video",
+    "title": "An enforceable AI acceptable use policy: five steps from principles to checkable rules",
+    "text": "An enforceable AI acceptable use policy: five steps from principles to checkable rules\n\nAn AI acceptable use policy is enforceable only when each rule maps to something systems can check. Name approved tools and plan tiers, define three or four data categories reusing sensitivity labels, give every tool, deployment and agent an owner, verify each rule against sources like Entra ID sign-in or licence data, and review use quarterly, recording exceptions with an owner and end date.\n\nSource: Rencore Blog\n\nFull summary: https://powerplatformgovernance.com/en/posts/an-enforceable-ai-acceptable-use-policy-five-steps-from-principles-to-4cadeb61/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
+    "bufferPostId": "6b2cbfb42880381f193c87ac",
+    "dueAt": "2026-12-24T14:00:00.000Z"
+  },
+  "1c34d7e3df45ad31e1849f87": {
+    "status": "queued",
+    "day": "2026-12-24",
+    "kind": "video",
+    "title": "Clean up inactive and disabled Entra ID accounts: five steps to a repeatable sweep",
+    "text": "Clean up inactive and disabled Entra ID accounts: five steps to a repeatable sweep\n\nDisabled Entra ID accounts keep their licenses, group memberships and ownership of Teams, groups, sites and OneDrive. Set inactivity thresholds in days for internal users and guests separately, list accounts by last sign-in, which requires Entra ID P1 or P2, then hand over ownership, reclaim licenses and delete accounts on a monthly or quarterly schedule, keeping records as audit evidence.\n\nSource: Rencore Blog\n\nFull summary: https://powerplatformgovernance.com/en/posts/clean-up-inactive-and-disabled-entra-id-accounts-five-steps-to-a-1c34d7e3/\n\n#PowerPlatformGovernanceDaily",
+    "bufferPostId": "6b2cbfb52880381f193c889a",
+    "dueAt": "2026-12-25T08:00:00.000Z"
+  },
+  "2b048e55d48a37042220dccc": {
+    "status": "queued",
+    "day": "2026-12-24",
+    "kind": "video",
+    "title": "How to evaluate AI and agent governance software in your own tenant",
+    "text": "How to evaluate AI and agent governance software in your own tenant\n\nAI and agent governance software should deliver one inventory of assistants and agents, an accountable owner for each, policies that flag or fix risky cases such as ownerless agents, and evidence that controls work. Score only coverage testable in your own tenant, prefer tools that enforce over ones that only report, and run an identical pilot for every candidate.\n\nSource: Rencore Blog\n\nFull summary: https://powerplatformgovernance.com/en/posts/how-to-evaluate-ai-and-agent-governance-software-in-your-own-tenant-2b048e55/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
+    "bufferPostId": "6b2cbfb6a67e7d5caa7687a6",
+    "dueAt": "2026-12-25T11:00:00.000Z"
   }
 }
