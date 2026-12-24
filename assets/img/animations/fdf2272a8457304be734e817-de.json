@@ -1,0 +1,50 @@
+{
+ "title": "Power Platform-Datenrichtlinien",
+ "subtitle": "Connectoren sortieren, Basis setzen, Standard verschaerfen, dann Auswirkungen vor Zuweisung pruefen.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "filter",
+   "productLabel": "Power Platform-Admin",
+   "title": "Connectoren in Gruppen sortieren",
+   "actions": [
+    "Geschaeftlich",
+    "Nicht geschaeftlich",
+    "Blockiert"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "shield",
+   "productLabel": "Power Platform-Admin",
+   "title": "Eine mandantenweite Richtlinie",
+   "actions": [
+    "mandantenweite Richtlinie",
+    "als Basis festlegen"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "gear",
+   "productLabel": "Power Platform-Admin",
+   "title": "Standardumgebung streng schuetzen",
+   "actions": [
+    "Standardumgebung",
+    "strengste Regeln"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "search",
+   "productLabel": "Power Platform-Admin",
+   "title": "Betroffene Apps und Flows pruefen",
+   "actions": [
+    "betroffene Flows auflisten",
+    "Owner warnen"
+   ]
+  }
+ ],
+ "punchline": [
+  "Restriktivste Regel gilt"
+ ]
+}

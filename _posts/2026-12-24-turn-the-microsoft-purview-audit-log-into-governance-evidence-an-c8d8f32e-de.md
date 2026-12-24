@@ -43,6 +43,12 @@ faq:
   answer: Das Auditprotokoll ist die rohe Ereignisaufzeichnung. Der Audit-Trail ergänzt
     Owner, geprüfte Regel und Entscheidung, sodass ein Prüfer einem Ereignis von der
     Ursache bis zum Ergebnis folgen kann.
+animation:
+  video: /assets/img/animations/c8d8f32e0d9ac63c690fccf3-de.mp4
+  poster: /assets/img/animations/c8d8f32e0d9ac63c690fccf3-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Fuenf Schritte zeigen den Ablauf: Pruefungsfragen benennen, Auditing und Aufbewahrung pruefen, pro Frage eine Suche speichern, Ergebnisse mit schreibgeschuetztem Kontext exportieren und Owner sowie Entscheidungen ergaenzen."
 ---
 
 ## TL;DR

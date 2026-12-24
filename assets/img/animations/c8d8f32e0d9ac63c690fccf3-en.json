@@ -1,0 +1,62 @@
+{
+ "title": "Build an audit trail from Purview log",
+ "subtitle": "Turn raw Microsoft Purview events into evidence an auditor can follow.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "doc",
+   "productLabel": "Microsoft Purview",
+   "title": "Name the auditor's questions",
+   "actions": [
+    "named governance questions"
+   ],
+   "evidence": "name the auditor's questions"
+  },
+  {
+   "product": "admin",
+   "icon": "check",
+   "productLabel": "Microsoft Purview",
+   "title": "Confirm auditing and retention",
+   "actions": [
+    "confirm auditing is on",
+    "retention matches"
+   ],
+   "evidence": "confirm auditing is on and retention matches your obligation"
+  },
+  {
+   "product": "admin",
+   "icon": "search",
+   "productLabel": "Microsoft Purview",
+   "title": "Save one search per question",
+   "actions": [
+    "saved searches"
+   ],
+   "evidence": "save one search per question"
+  },
+  {
+   "product": "admin",
+   "icon": "file",
+   "productLabel": "Microsoft Purview",
+   "title": "Export with context read only",
+   "actions": [
+    "dated exports",
+    "read-only"
+   ],
+   "evidence": "export with its context read-only"
+  },
+  {
+   "product": "generic",
+   "icon": "link",
+   "productLabel": "Governance record",
+   "title": "Attach owners and decisions",
+   "actions": [
+    "owners",
+    "decisions"
+   ],
+   "evidence": "attach owners and decisions"
+  }
+ ],
+ "punchline": [
+  "Defensible audit evidence"
+ ]
+}

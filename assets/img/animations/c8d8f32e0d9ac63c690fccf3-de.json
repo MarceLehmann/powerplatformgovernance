@@ -1,0 +1,57 @@
+{
+ "title": "Audit-Trail aus Purview Log bauen",
+ "subtitle": "Machen Sie aus Microsoft Purview Ereignissen einen Nachweis, dem ein Pruefer folgen kann.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "doc",
+   "productLabel": "Microsoft Purview",
+   "title": "Pruefungsfragen benennen",
+   "actions": [
+    "benannte Governance-Fragen"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "check",
+   "productLabel": "Microsoft Purview",
+   "title": "Auditing und Aufbewahrung pruefen",
+   "actions": [
+    "Auditing bestaetigen",
+    "Aufbewahrung passt"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "search",
+   "productLabel": "Microsoft Purview",
+   "title": "Eine Suche pro Frage speichern",
+   "actions": [
+    "gespeicherte Suchen"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "file",
+   "productLabel": "Microsoft Purview",
+   "title": "Mit Kontext schreibgeschuetzt exportieren",
+   "actions": [
+    "datierte Exporte",
+    "schreibgeschuetzt"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "link",
+   "productLabel": "Governance-Nachweis",
+   "title": "Owner und Entscheidungen anhaengen",
+   "actions": [
+    "Owner",
+    "Entscheidungen"
+   ]
+  }
+ ],
+ "punchline": [
+  "Belastbarer Audit-Nachweis"
+ ]
+}

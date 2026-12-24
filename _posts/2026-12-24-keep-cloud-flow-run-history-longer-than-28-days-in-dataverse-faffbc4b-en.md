@@ -43,6 +43,12 @@ faq:
   answer: Zero stops the ingestion of new FlowRun records, so run history is no longer
     written for that environment.
 publisher_disclosure: Both publications are edited by Marcel Lehmann.
+animation:
+  video: /assets/img/animations/faffbc4bb122fe77086c952a-en.mp4
+  poster: /assets/img/animations/faffbc4bb122fe77086c952a-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A 3 step sequence shows where flow run history is stored, how to set FlowRunTimeToLiveInSeconds to 5184000 in Dataverse, and that only new runs use the new lifetime."
 ---
 
 ## TL;DR

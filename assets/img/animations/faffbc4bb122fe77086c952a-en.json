@@ -1,0 +1,44 @@
+{
+ "title": "Extend FlowRun retention in Dataverse",
+ "subtitle": "Set the Organization value beyond 28 days and note that it applies only to new runs.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "db",
+   "productLabel": "Dataverse",
+   "title": "Run history lives in FlowRun",
+   "actions": [
+    "FlowRun table",
+    "Organization table"
+   ],
+   "evidence": "Cloud flow run history for solution flows is stored in the Dataverse FlowRun table"
+  },
+  {
+   "product": "dataverse",
+   "icon": "gear",
+   "productLabel": "Dataverse",
+   "title": "Set FlowRunTimeToLiveInSeconds",
+   "actions": [
+    "FlowRunTimeToLiveInSeconds",
+    "table browser",
+    "Web API PATCH"
+   ],
+   "evidence": "for 60 days write 5,184,000 seconds via the table browser or a Web API PATCH"
+  },
+  {
+   "product": "powerautomate",
+   "icon": "check",
+   "productLabel": "Power Automate",
+   "title": "New runs get the new lifetime",
+   "actions": [
+    "new runs only",
+    "Dataverse capacity"
+   ],
+   "evidence": "The change affects only new runs, and FlowRun consumes Dataverse database capacity."
+  }
+ ],
+ "punchline": [
+  "60 days via 5184000",
+  "Only new runs change"
+ ]
+}

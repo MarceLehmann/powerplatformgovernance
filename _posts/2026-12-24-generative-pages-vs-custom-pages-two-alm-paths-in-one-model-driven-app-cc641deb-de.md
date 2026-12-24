@@ -48,6 +48,12 @@ faq:
   answer: Ja. Die Zustimmung gilt für alle Custom Pages der App, daher wird für jeden
     Connector gefragt, auch bei ungenutzten Seiten. Microsoft empfiehlt höchstens
     10 Connectors und 20 Verbindungsverweise.
+animation:
+  video: /assets/img/animations/cc641deb19a175e0ffe80fed-de.mp4
+  poster: /assets/img/animations/cc641deb19a175e0ffe80fed-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Dreistufige Abfolge fuer den Update-Weg einer Custom Page: Seite in Power Apps Studio veroeffentlichen, danach jede nutzende modellgesteuerte App neu publizieren, dann sehen Anwender die aktualisierte statt der alten Version."
 ---
 
 ## TL;DR

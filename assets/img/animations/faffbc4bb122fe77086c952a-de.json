@@ -1,0 +1,41 @@
+{
+ "title": "FlowRun-Aufbewahrung in Dataverse",
+ "subtitle": "Setzen Sie den Organization-Wert ueber 28 Tage und beachten Sie die Wirkung nur fuer neue Ausfuehrungen.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "db",
+   "productLabel": "Dataverse",
+   "title": "Verlauf liegt in FlowRun",
+   "actions": [
+    "FlowRun-Tabelle",
+    "Organization-Tabelle"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "gear",
+   "productLabel": "Dataverse",
+   "title": "FlowRunTimeToLiveInSeconds setzen",
+   "actions": [
+    "FlowRunTimeToLiveInSeconds",
+    "Tabellen-Browser",
+    "Web-API-PATCH"
+   ]
+  },
+  {
+   "product": "powerautomate",
+   "icon": "check",
+   "productLabel": "Power Automate",
+   "title": "Neue Ausfuehrungen nutzen den Wert",
+   "actions": [
+    "nur neue Ausfuehrungen",
+    "Dataverse-Kapazitaet"
+   ]
+  }
+ ],
+ "punchline": [
+  "60 Tage mit 5184000",
+  "Nur neue Ausfuehrungen"
+ ]
+}

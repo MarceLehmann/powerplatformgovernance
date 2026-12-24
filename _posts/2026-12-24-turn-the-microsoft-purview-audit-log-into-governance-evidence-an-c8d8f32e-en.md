@@ -42,6 +42,12 @@ faq:
   answer: The audit log is the raw record of events. An audit trail adds the workspace
     owner, the policy check and the decision, so an auditor can follow the event end
     to end.
+animation:
+  video: /assets/img/animations/c8d8f32e0d9ac63c690fccf3-en.mp4
+  poster: /assets/img/animations/c8d8f32e0d9ac63c690fccf3-en.poster.webp
+  width: 800
+  height: 450
+  alt: "Five stages show the process: define audit questions, confirm auditing and retention, save one search per question, export the results with read only context, and add owners and decisions."
 ---
 
 ## TL;DR

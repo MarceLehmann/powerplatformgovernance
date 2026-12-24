@@ -1,0 +1,40 @@
+{
+ "title": "Update a custom page in an app",
+ "subtitle": "Publishing the page alone is not enough for model-driven apps.",
+ "steps": [
+  {
+   "product": "powerapps",
+   "icon": "file",
+   "productLabel": "Power Apps",
+   "title": "Edit the custom page",
+   "actions": [
+    "Custom page"
+   ],
+   "evidence": "Does editing a custom page update it automatically inside a model-driven app?"
+  },
+  {
+   "product": "powerapps",
+   "icon": "play",
+   "productLabel": "Power Apps",
+   "title": "Publish in Power Apps Studio",
+   "actions": [
+    "Power Apps Studio",
+    "Publish the page"
+   ],
+   "evidence": "You publish the page in Power Apps Studio and then republish each app that uses it"
+  },
+  {
+   "product": "powerapps",
+   "icon": "arrow",
+   "productLabel": "Power Apps",
+   "title": "Republish each app that uses it",
+   "actions": [
+    "Republish each app"
+   ],
+   "evidence": "and then republish each app that uses it, or users keep seeing the old version."
+  }
+ ],
+ "punchline": [
+  "Users see the new version"
+ ]
+}

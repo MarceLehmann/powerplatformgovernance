@@ -1,0 +1,54 @@
+{
+ "title": "Set Power Platform data policies",
+ "subtitle": "Classify connectors, set the baseline, tighten default, then test impact before assignment.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "filter",
+   "productLabel": "Power Platform admin",
+   "title": "Classify connectors into groups",
+   "actions": [
+    "business",
+    "non-business",
+    "blocked"
+   ],
+   "evidence": "Power Platform data policies sort connectors into business, non-business and blocked groups;"
+  },
+  {
+   "product": "admin",
+   "icon": "shield",
+   "productLabel": "Power Platform admin",
+   "title": "Set one tenant wide policy",
+   "actions": [
+    "tenant-wide policy",
+    "set as the floor"
+   ],
+   "evidence": "Set one tenant-wide policy as the floor"
+  },
+  {
+   "product": "admin",
+   "icon": "gear",
+   "productLabel": "Power Platform admin",
+   "title": "Make default environment strict",
+   "actions": [
+    "default environment",
+    "strictest rules"
+   ],
+   "evidence": "give the default environment the strictest rules"
+  },
+  {
+   "product": "admin",
+   "icon": "search",
+   "productLabel": "Power Platform admin",
+   "title": "List affected apps and flows first",
+   "actions": [
+    "list affected flows",
+    "warn owners"
+   ],
+   "evidence": "list the apps and flows a change would suspend before assigning it"
+  }
+ ],
+ "punchline": [
+  "Most restrictive wins"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "title": "Custom Page in App aktualisieren",
+ "subtitle": "Nur die Seite zu publizieren reicht in modellgesteuerten Apps nicht.",
+ "steps": [
+  {
+   "product": "powerapps",
+   "icon": "file",
+   "productLabel": "Power Apps",
+   "title": "Custom Page bearbeiten",
+   "actions": [
+    "Custom Page"
+   ]
+  },
+  {
+   "product": "powerapps",
+   "icon": "play",
+   "productLabel": "Power Apps",
+   "title": "In Power Apps Studio publizieren",
+   "actions": [
+    "Power Apps Studio",
+    "Seite publizieren"
+   ]
+  },
+  {
+   "product": "powerapps",
+   "icon": "arrow",
+   "productLabel": "Power Apps",
+   "title": "Jede nutzende App neu publizieren",
+   "actions": [
+    "Jede App neu publizieren"
+   ]
+  }
+ ],
+ "punchline": [
+  "Neue Version sichtbar"
+ ]
+}

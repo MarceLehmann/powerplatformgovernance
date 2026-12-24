@@ -44,6 +44,12 @@ faq:
     tenant policy?
   answer: They only add extra rules for one environment. Where several policies apply,
     the most restrictive combination wins.
+animation:
+  video: /assets/img/animations/fdf2272a8457304be734e817-en.mp4
+  poster: /assets/img/animations/fdf2272a8457304be734e817-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A four step sequence shows how to set Power Platform data policies: classify connectors, set a tenant wide baseline, tighten the default environment, then test affected apps and flows before assignment."
 ---
 
 ## TL;DR

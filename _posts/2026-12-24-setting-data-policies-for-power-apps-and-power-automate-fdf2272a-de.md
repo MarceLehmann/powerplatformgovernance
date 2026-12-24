@@ -46,6 +46,12 @@ faq:
     Datenrichtlinie in Power Platform?
   answer: Sie ergänzen nur zusätzliche Regeln für eine Umgebung. Gelten mehrere Richtlinien,
     gewinnt die restriktivste Kombination.
+animation:
+  video: /assets/img/animations/fdf2272a8457304be734e817-de.mp4
+  poster: /assets/img/animations/fdf2272a8457304be734e817-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Eine Abfolge in vier Schritten zeigt Power Platform-Datenrichtlinien: Connectoren sortieren, mandantenweite Basis festlegen, Standardumgebung verschärfen, dann betroffene Apps und Flows vor der Zuweisung pruefen."
 ---
 
 ## TL;DR

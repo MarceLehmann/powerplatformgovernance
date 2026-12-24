@@ -43,6 +43,12 @@ faq:
   answer: Null stoppt das Schreiben neuer FlowRun-Datensätze, der Verlauf wird für
     diese Umgebung nicht mehr aufgezeichnet.
 publisher_disclosure: Beide Publikationen werden von Marcel Lehmann herausgegeben.
+animation:
+  video: /assets/img/animations/faffbc4bb122fe77086c952a-de.mp4
+  poster: /assets/img/animations/faffbc4bb122fe77086c952a-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Eine Abfolge mit 3 Schritten zeigt, wo der Flow-Verlauf gespeichert ist, wie FlowRunTimeToLiveInSeconds in Dataverse auf 5184000 gesetzt wird und dass nur neue Ausfuehrungen den neuen Wert nutzen."
 ---
 
 ## TL;DR

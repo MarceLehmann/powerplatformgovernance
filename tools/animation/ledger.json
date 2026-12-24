@@ -1812,5 +1812,48 @@
       "check identity, access and residency",
       "set the target governance baseline and compare it afterwards."
     ]
+  },
+  "cc641deb19a175e0ffe80fed": {
+    "gif": true,
+    "reason": "The post states a concrete 3 stage update path for custom pages: edit and publish the page, then republish each app, otherwise users see the old version.",
+    "at": "2026-12-24",
+    "evidence": [
+      "Does editing a custom page update it automatically inside a model-driven app?",
+      "You publish the page in Power Apps Studio and then republish each app that uses it",
+      "and then republish each app that uses it, or users keep seeing the old version."
+    ]
+  },
+  "faffbc4bb122fe77086c952a": {
+    "gif": true,
+    "reason": "The post gives a concrete 3 stage setup path to extend retention by setting a Dataverse value and understanding its effect.",
+    "at": "2026-12-24",
+    "evidence": [
+      "Cloud flow run history for solution flows is stored in the Dataverse FlowRun table",
+      "for 60 days write 5,184,000 seconds via the table browser or a Web API PATCH",
+      "The change affects only new runs, and FlowRun consumes Dataverse database capacity."
+    ]
+  },
+  "fdf2272a8457304be734e817": {
+    "gif": true,
+    "reason": "The post gives a concrete 4 stage governance sequence for setting and assigning data policies.",
+    "at": "2026-12-24",
+    "evidence": [
+      "Power Platform data policies sort connectors into business, non-business and blocked groups;",
+      "Set one tenant-wide policy as the floor",
+      "give the default environment the strictest rules",
+      "list the apps and flows a change would suspend before assigning it"
+    ]
+  },
+  "c8d8f32e0d9ac63c690fccf3": {
+    "gif": true,
+    "reason": "The TL;DR states a concrete five step sequence for turning the audit log into defensible evidence.",
+    "at": "2026-12-24",
+    "evidence": [
+      "name the auditor's questions",
+      "confirm auditing is on and retention matches your obligation",
+      "save one search per question",
+      "export with its context read-only",
+      "attach owners and decisions"
+    ]
   }
 }

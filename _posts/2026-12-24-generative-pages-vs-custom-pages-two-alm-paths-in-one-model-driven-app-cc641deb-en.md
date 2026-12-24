@@ -45,6 +45,12 @@ faq:
 - question: Do users get connector consent prompts for custom pages they never open?
   answer: Yes. Consent covers all custom pages in the app, so users are asked for
     every connector even on pages they never open; Microsoft suggests at most 10 connectors.
+animation:
+  video: /assets/img/animations/cc641deb19a175e0ffe80fed-en.mp4
+  poster: /assets/img/animations/cc641deb19a175e0ffe80fed-en.poster.webp
+  width: 800
+  height: 450
+  alt: "Three step sequence for a custom page update path: publish the page in Power Apps Studio, republish each model-driven app that uses it, then users see the updated version instead of the old one."
 ---
 
 ## TL;DR
