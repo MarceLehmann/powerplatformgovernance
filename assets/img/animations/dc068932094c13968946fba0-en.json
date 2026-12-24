@@ -1,0 +1,62 @@
+{
+ "title": "Map SAM coverage in governance",
+ "subtitle": "List needs by service, mark coverage, then assign owner and tool to open items.",
+ "steps": [
+  {
+   "product": "sharepoint",
+   "icon": "file",
+   "productLabel": "SharePoint",
+   "title": "List needs for each service",
+   "actions": [
+    "List governance needs"
+   ],
+   "evidence": "list governance needs per service"
+  },
+  {
+   "product": "sharepoint",
+   "icon": "check",
+   "productLabel": "SharePoint",
+   "title": "Mark SAM coverage",
+   "actions": [
+    "covered",
+    "partly covered",
+    "open"
+   ],
+   "evidence": "mark each covered, partly covered or open"
+  },
+  {
+   "product": "admin",
+   "icon": "search",
+   "productLabel": "Admin",
+   "title": "Identify open needs",
+   "actions": [
+    "mark open"
+   ],
+   "evidence": "give every open need an owner and a tool"
+  },
+  {
+   "product": "admin",
+   "icon": "user",
+   "productLabel": "Admin",
+   "title": "Assign an owner",
+   "actions": [
+    "give an owner"
+   ],
+   "evidence": "give every open need an owner and a tool"
+  },
+  {
+   "product": "generic",
+   "icon": "gear",
+   "productLabel": "Governance tool",
+   "title": "Assign a tool",
+   "actions": [
+    "give a tool"
+   ],
+   "evidence": "give every open need an owner and a tool"
+  }
+ ],
+ "punchline": [
+  "Open needs get",
+  "an owner and a tool"
+ ]
+}

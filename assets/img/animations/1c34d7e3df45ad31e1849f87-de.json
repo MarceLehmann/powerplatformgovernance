@@ -1,0 +1,61 @@
+{
+ "title": "Inaktive Entra-Konten bereinigen",
+ "subtitle": "Nutzen Sie einen wiederholbaren Fuenf Schritte Durchlauf fuer inaktive und deaktivierte Konten.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "filter",
+   "productLabel": "Entra ID",
+   "title": "Inaktivitaetsschwellen festlegen",
+   "actions": [
+    "Tage festlegen",
+    "Interne Nutzer",
+    "Gaeste"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "search",
+   "productLabel": "Entra ID",
+   "title": "Konten nach Anmeldung listen",
+   "actions": [
+    "letzte Anmeldung",
+    "Entra ID P1 oder P2"
+   ]
+  },
+  {
+   "product": "teams",
+   "icon": "user",
+   "productLabel": "Teams",
+   "title": "Teams und Gruppen uebergeben",
+   "actions": [
+    "Besitz uebertragen",
+    "Teams",
+    "Gruppen"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "key",
+   "productLabel": "Entra ID",
+   "title": "Lizenzen zurueckholen",
+   "actions": [
+    "Lizenzen zurueckholen"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "check",
+   "productLabel": "Entra ID",
+   "title": "Geplant deaktivieren oder loeschen",
+   "actions": [
+    "Konten deaktivieren",
+    "Konten loeschen",
+    "Monatlich oder quartalsweise"
+   ]
+  }
+ ],
+ "punchline": [
+  "Nachweise dokumentieren"
+ ]
+}

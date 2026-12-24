@@ -43,6 +43,12 @@ faq:
   answer: Die Administration. Die Berichte zeigen nur einen Zeitpunkt, die Entscheidung
     über Besitz, Bedarf und Änderungen bleibt bei Menschen, am besten mit Besitzern
     und festem Rhythmus.
+animation:
+  video: /assets/img/animations/dc068932094c13968946fba0-de.mp4
+  poster: /assets/img/animations/dc068932094c13968946fba0-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Fuenf Schritte zeigen einen Governance Ablauf: Beduerfnisse pro Dienst listen, Abdeckung durch SharePoint Advanced Management markieren, offene Punkte festhalten, Besitzer zuweisen und Tool zuweisen."
 ---
 
 ## TL;DR

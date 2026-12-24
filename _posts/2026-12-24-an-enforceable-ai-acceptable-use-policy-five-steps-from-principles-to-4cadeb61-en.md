@@ -46,6 +46,12 @@ faq:
   answer: Usually not. A blanket ban pushes use onto personal devices and accounts
     you cannot see, so name approved tools and plans and offer a quick route to request
     new ones.
+animation:
+  video: /assets/img/animations/4cadeb619765cb19d4a44e5f-en.mp4
+  poster: /assets/img/animations/4cadeb619765cb19d4a44e5f-en.poster.webp
+  width: 800
+  height: 450
+  alt: "Five stages show an enforceable AI acceptable use policy: approve tools and plans, define data categories, assign owners, map rules to checkable sources, and review use quarterly."
 ---
 
 ## TL;DR

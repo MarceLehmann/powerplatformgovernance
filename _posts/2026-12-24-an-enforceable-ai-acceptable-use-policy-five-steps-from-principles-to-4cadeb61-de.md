@@ -45,6 +45,12 @@ faq:
   answer: Meist nicht. Ein pauschales Verbot verschiebt die Nutzung auf private Geräte
     und Konten, die Sie nicht sehen; benennen Sie freigegebene Tools und bieten Sie
     einen schnellen Anforderungsweg an.
+animation:
+  video: /assets/img/animations/4cadeb619765cb19d4a44e5f-de.mp4
+  poster: /assets/img/animations/4cadeb619765cb19d4a44e5f-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Fuenf Schritte zeigen eine durchsetzbare KI-Nutzungsrichtlinie: Tools und Plaene freigeben, Datenkategorien definieren, Owner zuweisen, Regeln gegen Quellen pruefen und Nutzung quartalsweise kontrollieren."
 ---
 
 ## TL;DR

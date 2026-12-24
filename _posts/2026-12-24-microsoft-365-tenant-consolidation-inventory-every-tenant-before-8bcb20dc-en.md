@@ -46,6 +46,12 @@ faq:
   answer: Check which users exist in more than one tenant, which guests have access,
     and which apps and sharing links depend on the old domain, then sequence and test
     the identity merge.
+animation:
+  video: /assets/img/animations/8bcb20dc19660744bd9ab0b6-en.mp4
+  poster: /assets/img/animations/8bcb20dc19660744bd9ab0b6-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A five step sequence shows tenant consolidation planning: decide if consolidation fits, inventory tenant items with owners and activity, classify items, check identity access and residency, then set and compare the target governance baseline."
 ---
 
 ## TL;DR

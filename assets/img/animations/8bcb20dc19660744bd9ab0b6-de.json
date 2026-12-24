@@ -1,0 +1,62 @@
+{
+ "title": "Tenant-Konsolidierung planen",
+ "subtitle": "Fuenf Schritte von der Entscheidung bis zur geprueften Governance-Baseline.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "check",
+   "productLabel": "Microsoft 365 Admin",
+   "title": "Entscheiden, ob konsolidiert wird",
+   "actions": [
+    "entscheiden",
+    "konsolidieren"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "table",
+   "productLabel": "Microsoft 365 Admin",
+   "title": "Tenants und Eigentuemer erfassen",
+   "actions": [
+    "inventarisieren",
+    "Eigentuemer",
+    "Aktivitaet"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "filter",
+   "productLabel": "Microsoft 365 Admin",
+   "title": "Jedes Element klassifizieren",
+   "actions": [
+    "Move",
+    "Merge",
+    "Retire"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "shield",
+   "productLabel": "Entra ID",
+   "title": "Identitaet, Zugriff, Residency pruefen",
+   "actions": [
+    "Identitaet",
+    "Zugriff",
+    "Residency"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "gear",
+   "productLabel": "Microsoft 365 Admin",
+   "title": "Governance festlegen und vergleichen",
+   "actions": [
+    "Ziel-Governance-Baseline",
+    "danach vergleichen"
+   ]
+  }
+ ],
+ "punchline": [
+  "Gepruefte Baseline nach Move"
+ ]
+}

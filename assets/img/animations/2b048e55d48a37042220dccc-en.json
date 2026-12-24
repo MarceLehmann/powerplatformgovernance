@@ -1,0 +1,65 @@
+{
+ "title": "Evaluate AI governance tools",
+ "subtitle": "Use the post's five step sequence to compare tools in your own tenant.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "table",
+   "productLabel": "Admin",
+   "title": "Define the AI and agent estate",
+   "actions": [
+    "List every AI service",
+    "List agent platform"
+   ],
+   "evidence": "define the estate"
+  },
+  {
+   "product": "admin",
+   "icon": "check",
+   "productLabel": "Admin",
+   "title": "Score only testable coverage",
+   "actions": [
+    "score testable coverage",
+    "run an identical pilot"
+   ],
+   "evidence": "score testable coverage"
+  },
+  {
+   "product": "admin",
+   "icon": "user",
+   "productLabel": "Admin",
+   "title": "Verify ownership and identity",
+   "actions": [
+    "verify ownership",
+    "verify identity"
+   ],
+   "evidence": "verify ownership and identity"
+  },
+  {
+   "product": "admin",
+   "icon": "shield",
+   "productLabel": "Admin",
+   "title": "Check enforcement",
+   "actions": [
+    "check enforcement",
+    "flag risky cases",
+    "fix risky cases"
+   ],
+   "evidence": "check enforcement"
+  },
+  {
+   "product": "admin",
+   "icon": "doc",
+   "productLabel": "Admin",
+   "title": "Demand exportable evidence",
+   "actions": [
+    "demand evidence"
+   ],
+   "evidence": "demand exportable evidence"
+  }
+ ],
+ "punchline": [
+  "Prefer enforce over report",
+  "Test in your own tenant"
+ ]
+}

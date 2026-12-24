@@ -1,0 +1,66 @@
+{
+ "title": "Sweep inactive Entra ID accounts",
+ "subtitle": "Use a repeatable five step cleanup for inactive and disabled accounts.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "filter",
+   "productLabel": "Entra ID",
+   "title": "Define inactivity thresholds",
+   "actions": [
+    "Set day thresholds",
+    "Internal users",
+    "Guests"
+   ],
+   "evidence": "Define inactivity thresholds"
+  },
+  {
+   "product": "admin",
+   "icon": "search",
+   "productLabel": "Entra ID",
+   "title": "List accounts by last sign in",
+   "actions": [
+    "last sign-in",
+    "Entra ID P1 or P2"
+   ],
+   "evidence": "list accounts by last sign-in"
+  },
+  {
+   "product": "teams",
+   "icon": "user",
+   "productLabel": "Teams",
+   "title": "Hand over Teams and groups",
+   "actions": [
+    "Transfer ownership",
+    "Teams",
+    "Groups"
+   ],
+   "evidence": "hand over their Teams, groups"
+  },
+  {
+   "product": "admin",
+   "icon": "key",
+   "productLabel": "Entra ID",
+   "title": "Reclaim licences",
+   "actions": [
+    "Reclaim licenses"
+   ],
+   "evidence": "reclaim licenses"
+  },
+  {
+   "product": "admin",
+   "icon": "check",
+   "productLabel": "Entra ID",
+   "title": "Disable or delete on a schedule",
+   "actions": [
+    "Disable accounts",
+    "Delete accounts",
+    "Monthly or quarterly"
+   ],
+   "evidence": "delete accounts on a monthly or quarterly schedule"
+  }
+ ],
+ "punchline": [
+  "Keep records as evidence"
+ ]
+}

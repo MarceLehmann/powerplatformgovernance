@@ -45,6 +45,12 @@ faq:
   answer: Prüfen, welche Nutzer in mehreren Tenants existieren, welche Guests Zugriff
     haben und welche Apps und Freigabelinks von der alten Domain abhängen, dann die
     Identitätszusammenführung sequenziell testen.
+animation:
+  video: /assets/img/animations/8bcb20dc19660744bd9ab0b6-de.mp4
+  poster: /assets/img/animations/8bcb20dc19660744bd9ab0b6-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Eine Abfolge mit fuenf Schritten zeigt die Planung der Tenant-Konsolidierung: entscheiden, inventarisieren, klassifizieren, Identitaet und Zugriff pruefen, dann die Ziel-Governance festlegen und vergleichen."
 ---
 
 ## TL;DR

@@ -46,6 +46,12 @@ faq:
   answer: If most AI runs in Microsoft 365 and Copilot Studio, a single control plane
     with deep coverage beats several shallow ones, and accountability should not depend
     on the vendor.
+animation:
+  video: /assets/img/animations/2b048e55d48a37042220dccc-en.mp4
+  poster: /assets/img/animations/2b048e55d48a37042220dccc-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A five stage flow shows how to evaluate AI and agent governance software: define the estate, score testable coverage, verify ownership and identity, check enforcement, and require exportable evidence."
 ---
 
 ## TL;DR

@@ -1,0 +1,57 @@
+{
+ "title": "SAM Abdeckung in Governance",
+ "subtitle": "Beduerfnisse je Dienst listen, Abdeckung markieren, dann Besitzer und Tool fuer offene Punkte zuweisen.",
+ "steps": [
+  {
+   "product": "sharepoint",
+   "icon": "file",
+   "productLabel": "SharePoint",
+   "title": "Beduerfnisse je Dienst listen",
+   "actions": [
+    "Governance-Beduerfnisse listen"
+   ]
+  },
+  {
+   "product": "sharepoint",
+   "icon": "check",
+   "productLabel": "SharePoint",
+   "title": "SAM Abdeckung markieren",
+   "actions": [
+    "abgedeckt",
+    "teilweise",
+    "offen"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "search",
+   "productLabel": "Administration",
+   "title": "Offene Punkte erkennen",
+   "actions": [
+    "als offen markieren"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "user",
+   "productLabel": "Administration",
+   "title": "Besitzer zuweisen",
+   "actions": [
+    "Besitzer zuweisen"
+   ]
+  },
+  {
+   "product": "generic",
+   "icon": "gear",
+   "productLabel": "Governance-Tool",
+   "title": "Tool zuweisen",
+   "actions": [
+    "Tool zuweisen"
+   ]
+  }
+ ],
+ "punchline": [
+  "Offene Punkte erhalten",
+  "Besitzer und Tool"
+ ]
+}

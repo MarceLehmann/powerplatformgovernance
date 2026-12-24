@@ -1,0 +1,60 @@
+{
+ "title": "KI Governance Tools bewerten",
+ "subtitle": "Nutzen Sie die fuenf Schritte aus dem Beitrag fuer den Vergleich im eigenen Tenant.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "table",
+   "productLabel": "Admin",
+   "title": "Bestand an KI und Agenten definieren",
+   "actions": [
+    "Alle KI Dienste auflisten",
+    "Agent Plattform auflisten"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "check",
+   "productLabel": "Admin",
+   "title": "Nur testbare Abdeckung werten",
+   "actions": [
+    "testbare Abdeckung werten",
+    "identischen Piloten starten"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "user",
+   "productLabel": "Admin",
+   "title": "Verantwortung und Identitaet testen",
+   "actions": [
+    "Verantwortung testen",
+    "Identitaet testen"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "shield",
+   "productLabel": "Admin",
+   "title": "Durchsetzung pruefen",
+   "actions": [
+    "Durchsetzung pruefen",
+    "riskante Faelle markieren",
+    "riskante Faelle beheben"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "doc",
+   "productLabel": "Admin",
+   "title": "Exportierbare Nachweise fordern",
+   "actions": [
+    "Nachweise fordern"
+   ]
+  }
+ ],
+ "punchline": [
+  "Durchsetzung vor Berichten",
+  "Im eigenen Tenant testen"
+ ]
+}

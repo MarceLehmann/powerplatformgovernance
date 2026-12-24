@@ -46,6 +46,12 @@ faq:
   answer: Läuft die meiste KI in Microsoft 365 und Copilot Studio, schlägt eine Control
     Plane mit tiefer Abdeckung mehrere oberflächliche Tools, und Verantwortung darf
     nicht vom Anbieter abhängen.
+animation:
+  video: /assets/img/animations/2b048e55d48a37042220dccc-de.mp4
+  poster: /assets/img/animations/2b048e55d48a37042220dccc-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ein Ablauf in fuenf Schritten zeigt die Bewertung von KI und Agent Governance Software: Bestand definieren, testbare Abdeckung pruefen, Verantwortung und Identitaet testen, Durchsetzung pruefen und Nachweise fordern."
 ---
 
 ## TL;DR

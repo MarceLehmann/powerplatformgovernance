@@ -1,0 +1,61 @@
+{
+ "title": "KI-Richtlinie durchsetzbar machen",
+ "subtitle": "Grundsaetze in Regeln umsetzen, die Systeme pruefen koennen.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "check",
+   "productLabel": "Admin",
+   "title": "Freigegebene Tools und Plaene listen",
+   "actions": [
+    "Liste freigegebener Tools",
+    "Planstufen"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "file",
+   "productLabel": "Admin",
+   "title": "Datenkategorien definieren",
+   "actions": [
+    "Datenkategorien",
+    "Sensitivitaetslabels"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "user",
+   "productLabel": "Admin",
+   "title": "Jedem Element Owner zuweisen",
+   "actions": [
+    "Tool Owner",
+    "Deployment Owner",
+    "Agent Owner"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "search",
+   "productLabel": "Admin",
+   "title": "Regeln gegen Quellen pruefen",
+   "actions": [
+    "Entra ID sign-in",
+    "Lizenzdaten"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "calendar",
+   "productLabel": "Admin",
+   "title": "Nutzung quartalsweise kontrollieren",
+   "actions": [
+    "Nutzung quartalsweise",
+    "Ausnahmen erfassen",
+    "Enddatum"
+   ]
+  }
+ ],
+ "punchline": [
+  "Regeln werden pruefbar"
+ ]
+}

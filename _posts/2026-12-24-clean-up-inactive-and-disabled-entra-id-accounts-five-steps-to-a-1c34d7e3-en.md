@@ -43,6 +43,12 @@ faq:
     disabled?
   answer: Nothing is removed. Licenses keep being billed and the account can stay
     the only owner of a Team or site until ownership is transferred.
+animation:
+  video: /assets/img/animations/1c34d7e3df45ad31e1849f87-en.mp4
+  poster: /assets/img/animations/1c34d7e3df45ad31e1849f87-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A five step sweep shows setting inactivity thresholds, listing accounts by last sign in, handing over Teams and groups, reclaiming licenses, and disabling or deleting accounts on a monthly or quarterly schedule."
 ---
 
 ## TL;DR

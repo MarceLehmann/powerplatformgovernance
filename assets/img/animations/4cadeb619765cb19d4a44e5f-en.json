@@ -1,0 +1,66 @@
+{
+ "title": "Make AI policy enforceable",
+ "subtitle": "Turn policy principles into rules that systems can check.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "check",
+   "productLabel": "Admin",
+   "title": "List approved tools and plan tiers",
+   "actions": [
+    "approved tool list",
+    "plan tiers"
+   ],
+   "evidence": "an approved tool list, data categories, named owners, checkable rules and a quarterly use review."
+  },
+  {
+   "product": "admin",
+   "icon": "file",
+   "productLabel": "Admin",
+   "title": "Define data categories",
+   "actions": [
+    "data categories",
+    "sensitivity labels"
+   ],
+   "evidence": "define three or four data categories reusing sensitivity labels"
+  },
+  {
+   "product": "admin",
+   "icon": "user",
+   "productLabel": "Admin",
+   "title": "Give each item a named owner",
+   "actions": [
+    "tool owner",
+    "deployment owner",
+    "agent owner"
+   ],
+   "evidence": "give every tool, deployment and agent an owner"
+  },
+  {
+   "product": "admin",
+   "icon": "search",
+   "productLabel": "Admin",
+   "title": "Verify rules against data sources",
+   "actions": [
+    "Entra ID sign-in",
+    "licence data"
+   ],
+   "evidence": "verify each rule against sources like Entra ID sign-in or licence data"
+  },
+  {
+   "product": "admin",
+   "icon": "calendar",
+   "productLabel": "Admin",
+   "title": "Review use every quarter",
+   "actions": [
+    "review use quarterly",
+    "record exceptions",
+    "end date"
+   ],
+   "evidence": "review use quarterly, recording exceptions with an owner and end date."
+  }
+ ],
+ "punchline": [
+  "Rules become checkable"
+ ]
+}

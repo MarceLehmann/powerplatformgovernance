@@ -42,6 +42,12 @@ faq:
   answer: An administrator. SAM reports show a point in time, so deciding ownership,
     continued need and changes stays with people, best with named owners and a schedule
     at scale.
+animation:
+  video: /assets/img/animations/dc068932094c13968946fba0-en.mp4
+  poster: /assets/img/animations/dc068932094c13968946fba0-en.poster.webp
+  width: 800
+  height: 450
+  alt: "Five steps show a governance mapping flow: list needs by service, mark SharePoint Advanced Management coverage, note open items, assign an owner, and assign a tool."
 ---
 
 ## TL;DR

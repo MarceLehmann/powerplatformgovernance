@@ -1,0 +1,67 @@
+{
+ "title": "Plan tenant consolidation",
+ "subtitle": "Five steps from the decision to a checked governance baseline.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "check",
+   "productLabel": "Microsoft 365 admin",
+   "title": "Decide whether to consolidate",
+   "actions": [
+    "decide",
+    "consolidate"
+   ],
+   "evidence": "decide whether to consolidate"
+  },
+  {
+   "product": "admin",
+   "icon": "table",
+   "productLabel": "Microsoft 365 admin",
+   "title": "Inventory tenants and owners",
+   "actions": [
+    "inventory",
+    "owners",
+    "activity"
+   ],
+   "evidence": "inventory teams, sites, groups, apps, flows, guests and licences with owners and activity"
+  },
+  {
+   "product": "admin",
+   "icon": "filter",
+   "productLabel": "Microsoft 365 admin",
+   "title": "Classify each item",
+   "actions": [
+    "move",
+    "merge",
+    "retire"
+   ],
+   "evidence": "classify items as move, merge, retire or keep"
+  },
+  {
+   "product": "generic",
+   "icon": "shield",
+   "productLabel": "Entra ID",
+   "title": "Check identity, access, residency",
+   "actions": [
+    "identity",
+    "access",
+    "residency"
+   ],
+   "evidence": "check identity, access and residency"
+  },
+  {
+   "product": "admin",
+   "icon": "gear",
+   "productLabel": "Microsoft 365 admin",
+   "title": "Set and compare governance",
+   "actions": [
+    "target governance baseline",
+    "compare afterwards"
+   ],
+   "evidence": "set the target governance baseline and compare it afterwards."
+  }
+ ],
+ "punchline": [
+  "Checked baseline after move"
+ ]
+}

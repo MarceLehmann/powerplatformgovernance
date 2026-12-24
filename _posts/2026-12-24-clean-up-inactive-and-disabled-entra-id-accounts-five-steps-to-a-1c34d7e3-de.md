@@ -42,6 +42,12 @@ faq:
     deaktiviert wird?
   answer: Nichts wird automatisch entfernt. Die Lizenzen laufen weiter, und das Konto
     kann alleiniger Besitzer eines Teams bleiben, bis jemand den Besitz überträgt.
+animation:
+  video: /assets/img/animations/1c34d7e3df45ad31e1849f87-de.mp4
+  poster: /assets/img/animations/1c34d7e3df45ad31e1849f87-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Ein Fuenf Schritte Ablauf zeigt Schwellenwerte festlegen, Konten nach letzter Anmeldung listen, Teams und Gruppen uebergeben, Lizenzen zurueckholen und Konten monatlich oder quartalsweise deaktivieren oder loeschen."
 ---
 
 ## TL;DR

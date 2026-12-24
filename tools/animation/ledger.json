@@ -1727,5 +1727,90 @@
       "Whoever creates the connection enters the backend address.",
       "on import, each connection reference gets the connection carrying that environment's host."
     ]
+  },
+  "7340ed14b030dc2c8813a641": {
+    "gif": false,
+    "reason": "The post gives governance recommendations and review checks, but it does not state one concrete 3 to 5 stage procedure in a single ordered sequence.",
+    "at": "2026-12-24"
+  },
+  "cc99451b1e73d1a8d7803568": {
+    "gif": false,
+    "reason": "The post gives governance recommendations in a five-part model, but it does not describe a concrete ordered procedure or settings path to follow step by step.",
+    "at": "2026-12-24"
+  },
+  "49068ed31cfe31da3c3baa5c": {
+    "gif": false,
+    "reason": "This post gives governance guidance and review responsibilities, not a concrete 3 to 5 stage procedure stated in order.",
+    "at": "2026-12-24"
+  },
+  "73702270c683e9f95b3dd227": {
+    "gif": false,
+    "reason": "Although it mentions five steps, the post does not name a concrete 3 to 5 stage sequence precisely enough to animate without guessing the stages.",
+    "at": "2026-12-24"
+  },
+  "0cf1f62ce4b344627fde5cab": {
+    "gif": false,
+    "reason": "The post gives governance guidance and comparisons, but it does not state one concrete 3 to 5 stage procedure to animate without inventing steps.",
+    "at": "2026-12-24"
+  },
+  "4cadeb619765cb19d4a44e5f": {
+    "gif": true,
+    "reason": "The post states a concrete five step sequence from principles to checkable rules.",
+    "at": "2026-12-24",
+    "evidence": [
+      "an approved tool list, data categories, named owners, checkable rules and a quarterly use review.",
+      "define three or four data categories reusing sensitivity labels",
+      "give every tool, deployment and agent an owner",
+      "verify each rule against sources like Entra ID sign-in or licence data",
+      "review use quarterly, recording exceptions with an owner and end date."
+    ]
+  },
+  "1c34d7e3df45ad31e1849f87": {
+    "gif": true,
+    "reason": "The post gives a clear five step cleanup sequence from threshold setting to account removal on a recurring schedule.",
+    "at": "2026-12-24",
+    "evidence": [
+      "Define inactivity thresholds",
+      "list accounts by last sign-in",
+      "hand over their Teams, groups",
+      "reclaim licenses",
+      "delete accounts on a monthly or quarterly schedule"
+    ]
+  },
+  "2b048e55d48a37042220dccc": {
+    "gif": true,
+    "reason": "The post explicitly states a five step evaluation sequence for governance tools.",
+    "at": "2026-12-24",
+    "evidence": [
+      "define the estate",
+      "score testable coverage",
+      "verify ownership and identity",
+      "check enforcement",
+      "demand exportable evidence"
+    ]
+  },
+  "dc068932094c13968946fba0": {
+    "gif": true,
+    "reason": "The post explicitly describes a five step governance method that can be shown as an ordered flow.",
+    "at": "2026-12-24",
+    "evidence": [
+      "list governance needs per service",
+      "mark each covered, partly covered or open",
+      "give every open need an owner and a tool",
+      "give every open need an owner and a tool",
+      "give every open need an owner and a tool"
+    ]
+  },
+  "8bcb20dc19660744bd9ab0b6": {
+    "gif": true,
+    "reason": "The post explicitly gives a five step consolidation plan from decision to post move governance comparison.",
+    "at": "2026-12-24",
+    "evidence": [
+      "decide whether to consolidate",
+      "inventory teams, sites, groups, apps, flows, guests and licences with owners and activity",
+      "classify items as move, merge, retire or keep",
+      "check identity, access and residency",
+      "set the target governance baseline and compare it afterwards."
+    ]
   }
 }
