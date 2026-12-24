@@ -41,6 +41,10 @@ Sicherheitsrollen in Dataverse legen fest, wer was in einer Umgebung tun darf. R
 - Rollen für Umgebungen ohne Dataverse: Environment Admin und Environment Maker.
 - Dataverse-Sicherheitsrollen in Umgebungen mit Dataverse: System Administrator, System Customizer, Basic User und weitere.
 
+## Wozu weist man im Power Platform Admin Center eine Umgebungsrolle zu?
+
+Eine Umgebungsrolle legt fest, was jemand in genau dieser einen Umgebung tun darf. Sie gibt keine Rechte in anderen Umgebungen oder in Microsoft-365-Apps und macht niemanden zum Global Administrator. In Umgebungen mit Dataverse weist du Sicherheitsrollen wie Basic User oder System Customizer unter Settings > Users + permissions zu; die Rechte mehrerer Rollen addieren sich. In Umgebungen ohne Dataverse gibt es nur Environment Admin und Environment Maker.
+
 ## Top 5
 
 ### System Administrator
@@ -122,5 +126,6 @@ Weiter geht es mit dem [Fragenkatalog mit 25 Fragen](/de/knowledge/governance-qu
 
 - [Microsoft Learn: Role-based security roles for Dataverse](https://learn.microsoft.com/en-us/power-platform/admin/database-security)
 - [Microsoft Learn: Security roles and privileges for Dataverse](https://learn.microsoft.com/en-us/power-platform/admin/security-roles-privileges)
+- [Microsoft Learn: Configure user security in an environment](https://learn.microsoft.com/en-us/power-platform/admin/database-security-configure)
 
 {% include umsetzung-hilfe.html %}

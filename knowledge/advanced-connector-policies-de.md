@@ -80,6 +80,10 @@ Empfehlung aus der Praxis, abgeleitet aus den Eigenschaften oben.
 - **Laufzeit und Entwurf.** Die Prüfung schon beim Bauen kommt gestaffelt: zuerst im Maker-Portal von Power Automate, dann in Copilot Studio, dann in Power Apps. Bis dahin greift ACP dort erst zur Laufzeit. Mit der Entwurfsprüfung je Portal ist ACP laut Microsoft für diesen Bereich allgemein verfügbar.
 - **Zähler «Allowed» höher als die Liste.** Der Zähler enthält auch Einträge, die auf keinen aktuellen zertifizierten Connector mehr zeigen, etwa nach der Einstellung eines Connectors.
 
+## Was bedeutet «Request blocked due to data loss prevention (DLP) or advanced connector policies (ACP)»?
+
+Die App, der Flow oder der Agent nutzt einen Connector oder eine Aktion, die eine Richtlinie für diese Umgebung nicht erlaubt. In einer Advanced Connector Policy ist jeder zertifizierte Connector gesperrt, der nicht auf der Allowlist steht (Custom Connectors und HTTP regeln weiterhin die klassischen Richtlinien), und im Mixed Mode gilt das strengste Ergebnis aus ACP und klassischen Richtlinien. Prüfe den ACP-Status der Umgebung und ihre klassischen Richtlinien, dann gib den Connector oder die Aktion frei oder verschiebe die Lösung in eine Umgebung, deren Richtlinie ihn erlaubt. Richtlinien gelten je Umgebung oder Environment Group: Ein Team, das andere Connector-Regeln braucht, braucht eine eigene Umgebung, einzeln oder in einer Environment Group mit dieser Richtlinie.
+
 ## Weiterlesen
 
 - [DLP-Richtlinien: was ihr zwingend einstellen müsst](/de/knowledge/dlp-policies/)

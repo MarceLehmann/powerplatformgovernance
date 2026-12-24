@@ -41,6 +41,10 @@ Security roles in Dataverse define who may do what in an environment. Privileges
 - Roles for environments without Dataverse: Environment Admin and Environment Maker.
 - Dataverse security roles in environments with Dataverse: System Administrator, System Customizer, Basic User and others.
 
+## What is the purpose of assigning an environment role in the Power Platform admin center?
+
+An environment role determines what a user can do inside that one environment. It grants no rights in other environments or in Microsoft 365 apps, and it never makes anyone a Global administrator. In environments with Dataverse you assign security roles such as Basic User or System Customizer under Settings > Users + permissions; the privileges of several roles add up. In environments without Dataverse only Environment Admin and Environment Maker exist.
+
 ## Top 5
 
 ### System Administrator
@@ -122,3 +126,4 @@ Continue with the [question catalog with 25 questions](/knowledge/governance-que
 
 - [Microsoft Learn: Role-based security roles for Dataverse](https://learn.microsoft.com/en-us/power-platform/admin/database-security)
 - [Microsoft Learn: Security roles and privileges for Dataverse](https://learn.microsoft.com/en-us/power-platform/admin/security-roles-privileges)
+- [Microsoft Learn: Configure user security in an environment](https://learn.microsoft.com/en-us/power-platform/admin/database-security-configure)

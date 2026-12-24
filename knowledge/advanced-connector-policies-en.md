@@ -80,6 +80,10 @@ A recommendation from practice, derived from the properties above.
 - **Runtime and design time.** Enforcement while building arrives in stages: first in the Power Automate maker portal, then in Copilot Studio, then in Power Apps. Until then ACP only takes effect there at runtime. According to Microsoft, design-time enforcement in a portal marks general availability of ACP for that workload.
 - **"Allowed" counter higher than the list.** The counter also includes entries that no longer resolve to a current certified connector, for example after a connector was retired.
 
+## What does "Request blocked due to data loss prevention (DLP) or advanced connector policies (ACP)" mean?
+
+The app, flow or agent uses a connector or action that a policy for this environment does not allow. In an advanced connector policy every certified connector that is not on the allow list is blocked (custom connectors and HTTP are still governed by classic data policies), and in mixed mode the most restrictive result of ACP and classic data policies wins. Check the ACP status of the environment and its classic data policies, then allow the connector or action, or move the solution to an environment whose policy permits it. Policies apply per environment or environment group, so a team that needs different connector rules needs its own environment, on its own or in an environment group with that policy.
+
 ## Read on
 
 - [DLP policies: what you must configure](/knowledge/dlp-policies/)

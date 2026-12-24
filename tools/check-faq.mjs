@@ -46,7 +46,8 @@ let questionCount = 0;
 for (const file of walk(siteDir)) {
   const html = readFileSync(file, 'utf8');
   const label = file.replaceAll('\\', '/');
-  // The hand-maintained site FAQ page (_tabs/faq.md) is not an article FAQ and has no post-faq block.
+  // The site FAQ page (_tabs/faq.md) has its own FAQPage with any number of entries and a div.page-faq block;
+  // tools/check-site.rb checks it. This script covers the 3-question article FAQs only.
   if (label.endsWith('/faq/index.html')) continue;
 
   const faqMarkup = [];
