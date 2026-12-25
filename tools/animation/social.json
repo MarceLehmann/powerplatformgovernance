@@ -1629,5 +1629,71 @@
     "text": "How to evaluate AI and agent governance software in your own tenant\n\nAI and agent governance software should deliver one inventory of assistants and agents, an accountable owner for each, policies that flag or fix risky cases such as ownerless agents, and evidence that controls work. Score only coverage testable in your own tenant, prefer tools that enforce over ones that only report, and run an identical pilot for every candidate.\n\nSource: Rencore Blog\n\nFull summary: https://powerplatformgovernance.com/en/posts/how-to-evaluate-ai-and-agent-governance-software-in-your-own-tenant-2b048e55/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
     "bufferPostId": "6b2cbfb6a67e7d5caa7687a6",
     "dueAt": "2026-12-25T11:00:00.000Z"
+  },
+  "7340ed14b030dc2c8813a641": {
+    "status": "expired",
+    "day": "2026-12-24",
+    "title": "Control who builds agents in Copilot Studio: environments, DLP and ownership",
+    "expiredAt": "2026-12-25"
+  },
+  "cc99451b1e73d1a8d7803568": {
+    "status": "expired",
+    "day": "2026-12-24",
+    "title": "Enable citizen developers in Power Platform without losing control",
+    "expiredAt": "2026-12-25"
+  },
+  "cc641deb19a175e0ffe80fed": {
+    "status": "expired",
+    "day": "2026-12-24",
+    "title": "Generative Pages vs Custom Pages: Two ALM Paths in One Model-Driven App",
+    "expiredAt": "2026-12-25"
+  },
+  "49068ed31cfe31da3c3baa5c": {
+    "status": "expired",
+    "day": "2026-12-24",
+    "title": "Governing AI agents alongside Microsoft Agent 365: owners, environments and lifecycle",
+    "expiredAt": "2026-12-25"
+  },
+  "faffbc4bb122fe77086c952a": {
+    "status": "expired",
+    "day": "2026-12-24",
+    "title": "Keep Cloud Flow Run History Longer Than 28 Days in Dataverse",
+    "expiredAt": "2026-12-25"
+  },
+  "dc068932094c13968946fba0": {
+    "status": "expired",
+    "day": "2026-12-24",
+    "title": "Mapping what SharePoint Advanced Management covers in your governance",
+    "expiredAt": "2026-12-25"
+  },
+  "8bcb20dc19660744bd9ab0b6": {
+    "status": "expired",
+    "day": "2026-12-24",
+    "title": "Microsoft 365 tenant consolidation: inventory every tenant before anything moves",
+    "expiredAt": "2026-12-25"
+  },
+  "73702270c683e9f95b3dd227": {
+    "status": "expired",
+    "day": "2026-12-24",
+    "title": "Purview protects the data, not the workspace: find your governance gaps",
+    "expiredAt": "2026-12-25"
+  },
+  "fdf2272a8457304be734e817": {
+    "status": "expired",
+    "day": "2026-12-24",
+    "title": "Setting data policies for Power Apps and Power Automate",
+    "expiredAt": "2026-12-25"
+  },
+  "c8d8f32e0d9ac63c690fccf3": {
+    "status": "expired",
+    "day": "2026-12-24",
+    "title": "Turn the Microsoft Purview audit log into governance evidence an auditor can follow",
+    "expiredAt": "2026-12-25"
+  },
+  "0cf1f62ce4b344627fde5cab": {
+    "status": "expired",
+    "day": "2026-12-24",
+    "title": "Why Copilot and Copilot Studio agents need two separate governance programmes",
+    "expiredAt": "2026-12-25"
   }
 }
