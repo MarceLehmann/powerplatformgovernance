@@ -1,6 +1,7 @@
 ---
 layout: page
 title: "Message Center"
+seo_title: "Message Center auf Deutsch"
 description: "Power-Platform-Meldungen aus dem Microsoft-365-Message-Center und von Microsoft Learn (Important changes coming) als Kurzfassung: für wen, was ändert sich, was tun und wie wichtig."
 lang: de
 permalink: "/de/message-center/"

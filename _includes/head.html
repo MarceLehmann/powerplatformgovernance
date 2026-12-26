@@ -114,6 +114,9 @@
 
   {%- if page.robots -%}
     <meta name="robots" content="{{ page.robots }}">
+  {%- elsif page.layout != 'redirect' -%}
+    {%- comment -%} Snippet-Steuerung (Checkliste C16): volle Textlänge und grosse Bildvorschau im Suchergebnis erlaubt {%- endcomment -%}
+    <meta name="robots" content="max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   {%- endif -%}
 
   {%- if site.social.fediverse_handle %}
@@ -128,11 +131,13 @@
           {%- assign tab_key = page.title | downcase -%}
           {%- assign tab_t = site.data.locales[include.lang].tabs[tab_key] -%}{{- tab_t | default: page.title -}}
         {%- else -%}
-          {{- page.title -}}
+          {%- comment -%} seo_title im Front Matter ersetzt nur den Seitentitel, die H1 bleibt page.title (Katalog Nr. 45, B10) {%- endcomment -%}
+          {{- page.seo_title | default: page.title -}}
         {%- endif -%}
       {%- endcapture -%}
       {%- assign title = title | strip | strip_newlines -%}
       {%- assign title_full = title | append: ' | ' | append: site.title -%}
+      {%- if page.seo_title and title_full.size > 60 -%}{%- assign title_full = title -%}{%- endif -%}
       {%- comment -%} zu kurz (unter 30 Zeichen): kurzer Zusatz aus _config.yml (seo_title_pad), nur wenn das Ergebnis hoechstens 60 Zeichen hat {%- endcomment -%}
       {%- if title_full.size < 30 and site.seo_title_pad -%}
         {%- assign title_padded = title_full | append: ': ' | append: site.seo_title_pad -%}
