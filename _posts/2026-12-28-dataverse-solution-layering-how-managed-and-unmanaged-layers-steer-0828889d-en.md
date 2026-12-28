@@ -44,6 +44,12 @@ faq:
   answer: In See solution layers, select the unmanaged layer and use Remove active
     customizations. This cannot be undone and fails if the unmanaged layer is the
     base layer.
+animation:
+  video: /assets/img/animations/0828889d15a8ba1b09c1bdef-en.mp4
+  poster: /assets/img/animations/0828889d15a8ba1b09c1bdef-en.poster.webp
+  width: 800
+  height: 450
+  alt: "A Dataverse component is opened in its solution, the layer list is checked through Advanced and See solution layers, then the unmanaged layer is selected and Remove active customizations is used."
 ---
 
 ## TL;DR

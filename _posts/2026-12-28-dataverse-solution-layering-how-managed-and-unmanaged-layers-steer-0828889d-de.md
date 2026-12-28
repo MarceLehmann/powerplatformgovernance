@@ -46,6 +46,12 @@ faq:
   answer: In See solution layers den unmanaged Layer auswählen und Remove active customizations
     wählen. Das ist unwiderruflich und scheitert, wenn der unmanaged Layer der Basis
     Layer ist.
+animation:
+  video: /assets/img/animations/0828889d15a8ba1b09c1bdef-de.mp4
+  poster: /assets/img/animations/0828889d15a8ba1b09c1bdef-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Eine Dataverse Komponente wird in ihrer Loesung geoeffnet, die Layerliste wird ueber Advanced und See solution layers geprueft, dann wird der unmanaged Layer gewaehlt und Remove active customizations verwendet."
 ---
 
 ## TL;DR

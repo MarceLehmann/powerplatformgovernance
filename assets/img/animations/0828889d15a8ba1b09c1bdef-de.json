@@ -1,0 +1,39 @@
+{
+ "title": "Aktive Layer pruefen und entfernen",
+ "subtitle": "Komponente oeffnen, Layerreihenfolge pruefen und den unmanaged aktiven Layer mit Bedacht entfernen.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "table",
+   "productLabel": "Dataverse",
+   "title": "Betroffene Komponente oeffnen",
+   "actions": [
+    "Komponente oeffnen",
+    "In ihrer Loesung"
+   ]
+  },
+  {
+   "product": "powerapps",
+   "icon": "search",
+   "productLabel": "Power Apps",
+   "title": "Layerreihenfolge pruefen",
+   "actions": [
+    "Advanced",
+    "See solution layers"
+   ]
+  },
+  {
+   "product": "dataverse",
+   "icon": "filter",
+   "productLabel": "Dataverse",
+   "title": "Aktive Anpassungen entfernen",
+   "actions": [
+    "Unmanaged Layer waehlen",
+    "Remove active customizations"
+   ]
+  }
+ ],
+ "punchline": [
+  "Unmanaged Layer entfernt"
+ ]
+}

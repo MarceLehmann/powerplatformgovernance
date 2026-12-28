@@ -1,0 +1,42 @@
+{
+ "title": "Inspect and remove active layers",
+ "subtitle": "Open the component, review layer order, then remove the unmanaged active layer carefully.",
+ "steps": [
+  {
+   "product": "dataverse",
+   "icon": "table",
+   "productLabel": "Dataverse",
+   "title": "Open the affected component",
+   "actions": [
+    "Open component",
+    "In its solution"
+   ],
+   "evidence": "Open the component in its solution, choose Advanced, then See solution layers."
+  },
+  {
+   "product": "powerapps",
+   "icon": "search",
+   "productLabel": "Power Apps",
+   "title": "Check layer order",
+   "actions": [
+    "Advanced",
+    "See solution layers"
+   ],
+   "evidence": "Use See solution layers in Power Apps to inspect the order"
+  },
+  {
+   "product": "dataverse",
+   "icon": "filter",
+   "productLabel": "Dataverse",
+   "title": "Remove active customizations",
+   "actions": [
+    "Select unmanaged layer",
+    "Remove active customizations"
+   ],
+   "evidence": "In See solution layers, select the unmanaged layer and use Remove active customizations."
+  }
+ ],
+ "punchline": [
+  "Unmanaged layer removed"
+ ]
+}

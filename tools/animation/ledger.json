@@ -1855,5 +1855,15 @@
       "export with its context read-only",
       "attach owners and decisions"
     ]
+  },
+  "0828889d15a8ba1b09c1bdef": {
+    "gif": true,
+    "reason": "The post gives a concrete 3 step UI path to inspect solution layers and remove unmanaged customizations.",
+    "at": "2026-12-28",
+    "evidence": [
+      "Open the component in its solution, choose Advanced, then See solution layers.",
+      "Use See solution layers in Power Apps to inspect the order",
+      "In See solution layers, select the unmanaged layer and use Remove active customizations."
+    ]
   }
 }
