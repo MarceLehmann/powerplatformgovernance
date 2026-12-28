@@ -1695,5 +1695,14 @@
     "day": "2026-12-24",
     "title": "Why Copilot and Copilot Studio agents need two separate governance programmes",
     "expiredAt": "2026-12-25"
+  },
+  "0828889d15a8ba1b09c1bdef": {
+    "status": "queued",
+    "day": "2026-12-28",
+    "kind": "video",
+    "title": "Dataverse solution layering: how managed and unmanaged layers steer customizations",
+    "text": "Dataverse solution layering: how managed and unmanaged layers steer customizations\n\nDataverse stores customizations in layers: managed layers below, an unmanaged active layer on top that can override them. When an imported managed solution seems ignored, the cause is usually an unmanaged active layer, a higher managed solution, or merge behavior on forms and views. Use See solution layers in Power Apps to inspect the order, and Remove active customizations to strip the unmanaged layer.\n\nSource: Softchief Technologies\n\nFull summary: https://powerplatformgovernance.com/en/posts/dataverse-solution-layering-how-managed-and-unmanaged-layers-steer-0828889d/\n\n#PowerPlatformGovernanceDaily #Dataverse #PowerApps",
+    "bufferPostId": "6b32adf3fc98c371424669e5",
+    "dueAt": "2026-12-29T08:00:00.000Z"
   }
 }
