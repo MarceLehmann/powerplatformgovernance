@@ -1704,5 +1704,14 @@
     "text": "Dataverse solution layering: how managed and unmanaged layers steer customizations\n\nDataverse stores customizations in layers: managed layers below, an unmanaged active layer on top that can override them. When an imported managed solution seems ignored, the cause is usually an unmanaged active layer, a higher managed solution, or merge behavior on forms and views. Use See solution layers in Power Apps to inspect the order, and Remove active customizations to strip the unmanaged layer.\n\nSource: Softchief Technologies\n\nFull summary: https://powerplatformgovernance.com/en/posts/dataverse-solution-layering-how-managed-and-unmanaged-layers-steer-0828889d/\n\n#PowerPlatformGovernanceDaily #Dataverse #PowerApps",
     "bufferPostId": "6b32adf3fc98c371424669e5",
     "dueAt": "2026-12-29T08:00:00.000Z"
+  },
+  "00e5a3e6699e2be59fd869cc": {
+    "status": "queued",
+    "day": "2026-12-29",
+    "kind": "image",
+    "title": "Claude 5.6 in Copilot, Copilot Studio, Foundry and GitHub: four surfaces, four data rulebooks",
+    "text": "Claude 5.6 in Copilot, Copilot Studio, Foundry and GitHub: four surfaces, four data rulebooks\n\nClaude Opus 5.6 and Sonnet 5.6 run under different data protection terms across Microsoft 365 Copilot, Copilot Studio, Foundry and GitHub Copilot. Sonnet 5.6 uses Anthropic as subprocessor under the Microsoft DPA. Opus 5.6 needs a retention opt-in for non-eligible organizations. GitHub requires retention for Opus by default, with zero data retention for eligible enterprises. Enabling a model becomes a governed change with DPO sign-off.\n\nSource: Holger Imbery Blog\n\nFull summary: https://powerplatformgovernance.com/en/posts/claude-5-6-in-copilot-copilot-studio-foundry-and-github-four-surfaces-00e5a3e6/\n\n#PowerPlatformGovernanceDaily #CopilotStudio",
+    "bufferPostId": "6b33ff60ee76f8b08e171bc4",
+    "dueAt": "2026-12-30T08:00:00.000Z"
   }
 }
