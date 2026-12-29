@@ -1865,5 +1865,10 @@
       "Use See solution layers in Power Apps to inspect the order",
       "In See solution layers, select the unmanaged layer and use Remove active customizations."
     ]
+  },
+  "00e5a3e6699e2be59fd869cc": {
+    "gif": false,
+    "reason": "This post is governance and compliance guidance comparing data rules across products, not a concrete 3 to 5 step procedure stated in order.",
+    "at": "2026-12-29"
   }
 }
