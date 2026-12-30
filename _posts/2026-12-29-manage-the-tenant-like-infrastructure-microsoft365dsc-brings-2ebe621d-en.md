@@ -45,6 +45,12 @@ faq:
 - question: Which role do the new Graph APIs play in tenant configuration as code?
   answer: The new Graph APIs fit into the export, compare and deploy workflow for
     tenant configuration, complementing existing configuration-as-code practice.
+animation:
+  video: /assets/img/animations/2ebe621da01ec24777b6cbf5-en.mp4
+  poster: /assets/img/animations/2ebe621da01ec24777b6cbf5-en.poster.webp
+  width: 800
+  height: 450
+  alt: "Three steps show the Microsoft365DSC loop for a Microsoft 365 tenant: export configuration as code, compare it with the live tenant to find drift, then deploy it consistently."
 ---
 
 ## TL;DR

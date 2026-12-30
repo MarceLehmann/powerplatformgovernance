@@ -1,0 +1,41 @@
+{
+ "title": "Tenant Konfig exportieren und abgleichen",
+ "subtitle": "Microsoft365DSC haelt Tenant Einstellungen als Code und macht Drift sichtbar.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "doc",
+   "productLabel": "Microsoft 365",
+   "title": "Tenant Konfig als Code exportieren",
+   "actions": [
+    "Microsoft365DSC",
+    "exportieren"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "search",
+   "productLabel": "Microsoft 365",
+   "title": "Mit Live Zustand vergleichen",
+   "actions": [
+    "vergleichen",
+    "bereitgestellter Zustand",
+    "Drift erkennen"
+   ]
+  },
+  {
+   "product": "admin",
+   "icon": "arrow",
+   "productLabel": "Microsoft 365",
+   "title": "Konfiguration konsistent bereitstellen",
+   "actions": [
+    "bereitstellen",
+    "Configuration as Code"
+   ]
+  }
+ ],
+ "punchline": [
+  "Handgesetzte Drift sichtbar",
+  "Pruefung und Recovery"
+ ]
+}

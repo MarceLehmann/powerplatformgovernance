@@ -46,6 +46,12 @@ faq:
     Code?
   answer: Die neuen Graph APIs passen in den Ablauf aus Export, Vergleich und Bereitstellung
     der Tenant-Konfiguration und ergänzen den Configuration-as-Code-Ansatz.
+animation:
+  video: /assets/img/animations/2ebe621da01ec24777b6cbf5-de.mp4
+  poster: /assets/img/animations/2ebe621da01ec24777b6cbf5-de.poster.webp
+  width: 800
+  height: 450
+  alt: "Drei Schritte zeigen den Microsoft365DSC Ablauf fuer einen Microsoft 365 Tenant: Konfiguration als Code exportieren, mit dem Live Tenant vergleichen und danach konsistent bereitstellen."
 ---
 
 ## TL;DR

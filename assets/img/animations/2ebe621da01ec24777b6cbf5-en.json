@@ -1,0 +1,44 @@
+{
+ "title": "Export, compare, deploy tenant config",
+ "subtitle": "Use Microsoft365DSC to keep tenant settings as code and catch drift.",
+ "steps": [
+  {
+   "product": "admin",
+   "icon": "doc",
+   "productLabel": "Microsoft 365",
+   "title": "Export tenant config as code",
+   "actions": [
+    "Microsoft365DSC",
+    "export"
+   ],
+   "evidence": "with Microsoft365DSC you export tenant configuration as code"
+  },
+  {
+   "product": "admin",
+   "icon": "search",
+   "productLabel": "Microsoft 365",
+   "title": "Compare with deployed state",
+   "actions": [
+    "compare",
+    "deployed state",
+    "catch drift"
+   ],
+   "evidence": "compare it against the deployed state to catch drift"
+  },
+  {
+   "product": "admin",
+   "icon": "arrow",
+   "productLabel": "Microsoft 365",
+   "title": "Deploy configuration consistently",
+   "actions": [
+    "deploy",
+    "configuration as code"
+   ],
+   "evidence": "and deploy it consistently."
+  }
+ ],
+ "punchline": [
+  "Hand edited drift shows",
+  "Review and recovery"
+ ]
+}

@@ -1870,5 +1870,15 @@
     "gif": false,
     "reason": "This post is governance and compliance guidance comparing data rules across products, not a concrete 3 to 5 step procedure stated in order.",
     "at": "2026-12-29"
+  },
+  "2ebe621da01ec24777b6cbf5": {
+    "gif": true,
+    "reason": "The post describes a clear three stage workflow: export, compare, and deploy tenant configuration as code.",
+    "at": "2026-12-30",
+    "evidence": [
+      "with Microsoft365DSC you export tenant configuration as code",
+      "compare it against the deployed state to catch drift",
+      "and deploy it consistently."
+    ]
   }
 }
