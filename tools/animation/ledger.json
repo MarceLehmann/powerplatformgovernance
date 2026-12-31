@@ -1880,5 +1880,10 @@
       "compare it against the deployed state to catch drift",
       "and deploy it consistently."
     ]
+  },
+  "83b5438812fefe260d864374": {
+    "gif": false,
+    "reason": "This post explains concepts and monitoring advice about Dataverse capacity, but it does not state a concrete 3 to 5 stage procedure or ordered sequence.",
+    "at": "2026-12-31"
   }
 }
