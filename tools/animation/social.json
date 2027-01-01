@@ -1725,5 +1725,11 @@
     "day": "2026-12-30",
     "title": "Dataverse Capacity Explained: Database, File and Log Storage Limits",
     "expiredAt": "2026-12-31"
+  },
+  "6fadd18af8f1b1e50995d19d": {
+    "status": "expired",
+    "day": "2026-12-31",
+    "title": "CLI for Microsoft 365 v12 ships safer defaults for credentials and deletions",
+    "expiredAt": "2027-01-01"
   }
 }
